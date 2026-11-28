@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-28T04:46:24.888Z",
+  "generatedAt": "2026-11-28T13:41:06.827Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 176,
+    "usaArticles": 171,
     "potusArticles": 29
   },
   "version": 1,
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-11-28T00:46:24.888Z",
+          "label": "2026-11-28T09:41:06.827Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-28T01:46:24.888Z",
+          "label": "2026-11-28T10:41:06.827Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-28T02:46:24.888Z",
+          "label": "2026-11-28T11:41:06.827Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-28T03:46:24.888Z",
+          "label": "2026-11-28T12:41:06.827Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-11-28T00:46:24.888Z",
+          "label": "2026-11-28T09:41:06.827Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-28T01:46:24.888Z",
+          "label": "2026-11-28T10:41:06.827Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-28T02:46:24.888Z",
+          "label": "2026-11-28T11:41:06.827Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-28T03:46:24.888Z",
+          "label": "2026-11-28T12:41:06.827Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,39 +4555,32 @@
       }
     ],
     "sentiment": {
-      "pos": 7.8,
-      "neu": 81.66,
-      "neg": 10.54,
-      "count": 176
+      "pos": 7.49,
+      "neu": 81.6,
+      "neg": 10.9,
+      "count": 171
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 10.42,
-        "neu": 80.06,
-        "neg": 9.52,
-        "count": 43
+        "pos": 10.8,
+        "neu": 79.76,
+        "neg": 9.45,
+        "count": 42
       },
       {
         "source": "Fox News",
-        "pos": 7.42,
-        "neu": 80.67,
-        "neg": 11.92,
+        "pos": 7.08,
+        "neu": 80.39,
+        "neg": 12.53,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 4.18,
-        "neu": 84.26,
-        "neg": 11.56,
+        "pos": 4.24,
+        "neu": 83.8,
+        "neg": 11.96,
         "count": 25
-      },
-      {
-        "source": "NYT",
-        "pos": 8.18,
-        "neu": 80.44,
-        "neg": 11.39,
-        "count": 21
       },
       {
         "source": "WSJ",
@@ -4598,17 +4591,24 @@
       },
       {
         "source": "ABC News",
-        "pos": 9.38,
-        "neu": 82.61,
-        "neg": 8,
+        "pos": 7.6,
+        "neu": 84.84,
+        "neg": 7.56,
         "count": 20
       },
       {
+        "source": "NYT",
+        "pos": 6.08,
+        "neu": 78.53,
+        "neg": 15.39,
+        "count": 14
+      },
+      {
         "source": "Washington Post",
-        "pos": 5.87,
-        "neu": 88.18,
-        "neg": 5.96,
-        "count": 9
+        "pos": 7.1,
+        "neu": 86.02,
+        "neg": 6.87,
+        "count": 12
       },
       {
         "source": "NPR",
@@ -4636,8 +4636,8 @@
       "rows": [
         {
           "name": "Utilities",
-          "bias": -17,
-          "count": 1
+          "bias": -16.35,
+          "count": 4
         },
         {
           "name": "Manufacturing",
@@ -4646,38 +4646,38 @@
         },
         {
           "name": "Real Estate",
-          "bias": 7,
-          "count": 2
+          "bias": 5.9,
+          "count": 1
         },
         {
           "name": "Communication",
-          "bias": 6,
-          "count": 2
-        },
-        {
-          "name": "Healthcare",
-          "bias": -4.55,
-          "count": 8
+          "bias": -3.6,
+          "count": 3
         },
         {
           "name": "Materials",
-          "bias": 2.65,
-          "count": 4
+          "bias": 3.6,
+          "count": 2
         },
         {
           "name": "Technology",
-          "bias": -2.61,
-          "count": 132
+          "bias": -3.17,
+          "count": 128
         },
         {
-          "name": "Energy",
-          "bias": 1.41,
-          "count": 17
+          "name": "Healthcare",
+          "bias": -3.03,
+          "count": 10
         },
         {
           "name": "Finance",
-          "bias": 0.04,
+          "bias": 1.72,
           "count": 20
+        },
+        {
+          "name": "Energy",
+          "bias": 0.35,
+          "count": 15
         }
       ],
       "pos": [
@@ -4688,79 +4688,79 @@
         },
         {
           "name": "Real Estate",
-          "bias": 7,
-          "count": 2
+          "bias": 5.9,
+          "count": 1
         },
         {
-          "name": "Communication",
-          "bias": 6,
+          "name": "Materials",
+          "bias": 3.6,
           "count": 2
         }
       ],
       "neu": [
         {
-          "name": "Materials",
-          "bias": 2.65,
-          "count": 4
-        },
-        {
-          "name": "Energy",
-          "bias": 1.41,
-          "count": 17
+          "name": "Healthcare",
+          "bias": -3.03,
+          "count": 10
         },
         {
           "name": "Finance",
-          "bias": 0.04,
+          "bias": 1.72,
           "count": 20
+        },
+        {
+          "name": "Energy",
+          "bias": 0.35,
+          "count": 15
         }
       ],
       "neg": [
         {
           "name": "Utilities",
-          "bias": -17,
-          "count": 1
+          "bias": -16.35,
+          "count": 4
         },
         {
-          "name": "Healthcare",
-          "bias": -4.55,
-          "count": 8
+          "name": "Communication",
+          "bias": -3.6,
+          "count": 3
         },
         {
           "name": "Technology",
-          "bias": -2.61,
-          "count": 132
+          "bias": -3.17,
+          "count": 128
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-11-28T00:46:24.890Z",
+          "label": "2026-11-28T09:41:06.830Z",
           "pos": 4,
-          "neu": 87,
-          "neg": 9,
-          "count": 14
+          "neu": 84,
+          "neg": 12,
+          "count": 13
         },
         {
-          "label": "2026-11-28T01:46:24.890Z",
-          "pos": 9,
-          "neu": 85,
-          "neg": 7,
-          "count": 7
+          "label": "2026-11-28T10:41:06.830Z",
+          "pos": 12,
+          "neu": 83,
+          "neg": 5,
+          "count": 8
         },
         {
-          "label": "2026-11-28T02:46:24.890Z",
+          "label": "2026-11-28T11:41:06.830Z",
           "pos": 6,
-          "neu": 81,
-          "neg": 14,
-          "count": 6
+          "neu": 79,
+          "neg": 15,
+          "count": 13
         },
         {
-          "label": "2026-11-28T03:46:24.890Z",
-          "pos": 20,
-          "neu": 69,
-          "neg": 11,
-          "count": 2
+          "label": "2026-11-28T12:41:06.830Z",
+          "pos": 7,
+          "neu": 78,
+          "neg": 15,
+          "count": 12
         }
       ]
     }
@@ -4968,42 +4968,42 @@
         "category": "world"
       },
       {
-        "title": "Five Big Questions for the 2028 Presidential Race",
-        "link": "https://www.nytimes.com/2026/11/27/us/politics/2028-presidential-race-questions.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'",
+        "link": "https://www.foxnews.com/world/zelenskyy-compares-putin-hitler-trump-pushes-end-ukraine-war-aggressor-killer",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Will JD Vance and Marco Rubio run? What about Kamala Harris and Alexandria Ocasio-Cortez? And, of course, what role will President Trump play?",
+        "description": "Volodomyr Zelenskyy says Vladmir Putin is \"an aggressor and a killer,\" comparing him to Adolf Hitler and arguing he cannot be President Trump's friend.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-27T23:51:52.000Z",
+        "publishedAt": "2026-11-28T13:19:17.000Z",
         "sentiment": {
-          "posP": 8.9,
-          "negP": 0,
-          "neuP": 91.1,
-          "label": "positive",
-          "confidence": 0.45
+          "posP": 6.6,
+          "negP": 21.6,
+          "neuP": 71.8,
+          "label": "negative",
+          "confidence": 0.74
         },
         "category": "usa"
       },
       {
-        "title": "For One Stormy Moment, D.C. Reveled in a Blank Wall Where Trump’s Name Once Hung",
-        "link": "https://www.nytimes.com/2026/11/27/us/politics/kennedy-center-trump-name-tarp.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "Mamdani eyes 2028 kingmaker role as expert warns socialist movement could gain power even in defeat",
+        "link": "https://www.foxnews.com/politics/mamdani-eyes-2028-kingmaker-role-expert-warns-socialist-movement-could-gain-power-even-defeat",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "High winds dislodged a section of tarp obscuring the removal of the president’s name from the John F. Kennedy Center for the Performing Arts, whipping up some members of the capital.",
+        "description": "Zohran Mamdani is reportedly meeting with labor leaders to build a socialist coalition capable of winning the White House in the 2028 election.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-28T01:26:03.000Z",
+        "publishedAt": "2026-11-28T13:00:06.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
+          "posP": 20.1,
+          "negP": 9.4,
+          "neuP": 70.5,
+          "label": "positive",
+          "confidence": 0.72
         },
         "category": "usa"
       }
@@ -5210,62 +5210,62 @@
         "category": "world"
       },
       {
-        "title": "Five Big Questions for the 2028 Presidential Race",
-        "link": "https://www.nytimes.com/2026/11/27/us/politics/2028-presidential-race-questions.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'",
+        "link": "https://www.foxnews.com/world/zelenskyy-compares-putin-hitler-trump-pushes-end-ukraine-war-aggressor-killer",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Will JD Vance and Marco Rubio run? What about Kamala Harris and Alexandria Ocasio-Cortez? And, of course, what role will President Trump play?",
+        "description": "Volodomyr Zelenskyy says Vladmir Putin is \"an aggressor and a killer,\" comparing him to Adolf Hitler and arguing he cannot be President Trump's friend.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-27T23:51:52.000Z",
+        "publishedAt": "2026-11-28T13:19:17.000Z",
         "sentiment": {
-          "posP": 8.9,
-          "negP": 0,
-          "neuP": 91.1,
-          "label": "positive",
-          "confidence": 0.45
+          "posP": 6.6,
+          "negP": 21.6,
+          "neuP": 71.8,
+          "label": "negative",
+          "confidence": 0.74
         },
         "category": "usa"
       },
       {
-        "title": "For One Stormy Moment, D.C. Reveled in a Blank Wall Where Trump’s Name Once Hung",
-        "link": "https://www.nytimes.com/2026/11/27/us/politics/kennedy-center-trump-name-tarp.html",
+        "title": "Mamdani eyes 2028 kingmaker role as expert warns socialist movement could gain power even in defeat",
+        "link": "https://www.foxnews.com/politics/mamdani-eyes-2028-kingmaker-role-expert-warns-socialist-movement-could-gain-power-even-defeat",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Zohran Mamdani is reportedly meeting with labor leaders to build a socialist coalition capable of winning the White House in the 2028 election.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-11-28T13:00:06.000Z",
+        "sentiment": {
+          "posP": 20.1,
+          "negP": 9.4,
+          "neuP": 70.5,
+          "label": "positive",
+          "confidence": 0.72
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+        "link": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "High winds dislodged a section of tarp obscuring the removal of the president’s name from the John F. Kennedy Center for the Performing Arts, whipping up some members of the capital.",
+        "description": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-28T01:26:03.000Z",
+        "publishedAt": "2026-11-28T13:25:26.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Planning Board to Hold Last-Minute Meeting to Consider Trump’s D.C. Construction",
-        "link": "https://www.nytimes.com/2026/11/27/us/politics/planning-board-trump-construction-meeting.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Trump will lose control over the National Capital Planning Commission after Democrats take control of Congress in January. It could give final approval to some of his prized projects.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-28T02:33:52.000Z",
-        "sentiment": {
-          "posP": 13.8,
-          "negP": 5.7,
-          "neuP": 80.5,
-          "label": "positive",
-          "confidence": 0.59
+          "negP": 36.3,
+          "neuP": 63.7,
+          "label": "negative",
+          "confidence": 0.93
         },
         "category": "usa"
       },
@@ -5290,22 +5290,22 @@
         "category": "usa"
       },
       {
-        "title": "\"Face the Nation with Margaret Brennan\" guests for Nov. 29, 2026",
-        "link": "https://www.cbsnews.com/news/face-the-nation-guests-nov-29-2026/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
+        "title": "Zelenskyy questions Trump’s ‘strange’ reference to Putin as a ‘friend’",
+        "link": "https://www.nbcnews.com/world/ukraine/zelenskyy-questions-trumps-strange-reference-putin-friend-rcna611653",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "This week's guests include Democratic Sen. Chris Van Hollen of Maryland and Kevin Hassett, director of the White House National Economic Council.",
+        "description": "KYIV, Ukraine — Ukrainian President Volodymyr Zelenskyy expressed frustration with the U.S. stance toward Russian leader Vladimir Putin, in the latest sign of deepening tension between Kyiv and Washington, as new questions emerged about Europe’s future financial commitments to Ukraine.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-27T22:50:25.000Z",
+        "publishedAt": "2026-11-28T09:16:01.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
+          "posP": 2.9,
+          "negP": 10.4,
+          "neuP": 86.7,
+          "label": "negative",
+          "confidence": 0.6
         },
         "category": "usa"
       },
@@ -5491,25 +5491,18 @@
       }
     ],
     "sentiment": {
-      "pos": 6.25,
-      "neu": 85.93,
-      "neg": 7.82,
+      "pos": 6.49,
+      "neu": 83.21,
+      "neg": 10.3,
       "count": 29
     },
     "sourceLeaderboard": [
       {
-        "source": "NYT",
-        "pos": 7.14,
-        "neu": 89.32,
-        "neg": 3.54,
-        "count": 5
-      },
-      {
         "source": "NBC News",
-        "pos": 9.06,
-        "neu": 78.86,
-        "neg": 12.08,
-        "count": 5
+        "pos": 8.03,
+        "neu": 80.17,
+        "neg": 11.8,
+        "count": 6
       },
       {
         "source": "WSJ",
@@ -5533,11 +5526,25 @@
         "count": 3
       },
       {
-        "source": "CBS News",
-        "pos": 3.2,
-        "neu": 90.27,
-        "neg": 6.53,
+        "source": "NYT",
+        "pos": 4.33,
+        "neu": 79.57,
+        "neg": 16.1,
         "count": 3
+      },
+      {
+        "source": "Fox News",
+        "pos": 11.9,
+        "neu": 77.77,
+        "neg": 10.33,
+        "count": 3
+      },
+      {
+        "source": "CBS News",
+        "pos": 4.8,
+        "neu": 85.4,
+        "neg": 9.8,
+        "count": 2
       },
       {
         "source": "Bloomberg",
@@ -5557,24 +5564,24 @@
     "topicSentiment": [
       {
         "topic": "Campaign / Politics",
-        "pos": 6.44,
-        "neu": 87.68,
-        "neg": 5.88,
-        "count": 16
+        "pos": 7.73,
+        "neu": 84.75,
+        "neg": 7.52,
+        "count": 13
       },
       {
         "topic": "Foreign Policy",
-        "pos": 5.99,
-        "neu": 80.04,
-        "neg": 13.97,
-        "count": 7
+        "pos": 5.71,
+        "neu": 79.87,
+        "neg": 14.42,
+        "count": 9
       },
       {
         "topic": "Policy",
-        "pos": 4.33,
-        "neu": 89.97,
-        "neg": 5.7,
-        "count": 4
+        "pos": 3.46,
+        "neu": 84.72,
+        "neg": 11.82,
+        "count": 5
       },
       {
         "topic": "Economy",
@@ -5608,28 +5615,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-11-28T00:46:24.891Z",
+        "label": "2026-11-28T09:41:06.832Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-28T01:46:24.891Z",
+        "label": "2026-11-28T10:41:06.832Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-28T02:46:24.891Z",
+        "label": "2026-11-28T11:41:06.832Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-28T03:46:24.891Z",
+        "label": "2026-11-28T12:41:06.832Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5638,28 +5645,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-11-28T00:46:24.892Z",
+        "label": "2026-11-28T09:41:06.832Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-28T01:46:24.892Z",
+        "label": "2026-11-28T10:41:06.832Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-28T02:46:24.892Z",
+        "label": "2026-11-28T11:41:06.832Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-28T03:46:24.892Z",
+        "label": "2026-11-28T12:41:06.832Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5739,7 +5746,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-11-28T04:46:24.893Z",
+    "generatedAt": "2026-11-28T13:41:06.833Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5860,7 +5867,7 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 176,
+      "usaArticles": 171,
       "potusArticles": 29,
       "sourceRows": 12,
       "industryRows": 6,
