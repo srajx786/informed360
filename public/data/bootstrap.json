@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28T13:41:06.827Z",
+  "generatedAt": "2026-11-28T21:25:02.285Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 171,
-    "potusArticles": 29
+    "usaArticles": 172,
+    "potusArticles": 28
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-11-28T09:41:06.827Z",
+          "label": "2026-11-28T17:25:02.285Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-28T10:41:06.827Z",
+          "label": "2026-11-28T18:25:02.285Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-28T11:41:06.827Z",
+          "label": "2026-11-28T19:25:02.285Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-28T12:41:06.827Z",
+          "label": "2026-11-28T20:25:02.285Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-11-28T09:41:06.827Z",
+          "label": "2026-11-28T17:25:02.285Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-28T10:41:06.827Z",
+          "label": "2026-11-28T18:25:02.285Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-28T11:41:06.827Z",
+          "label": "2026-11-28T19:25:02.285Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-28T12:41:06.827Z",
+          "label": "2026-11-28T20:25:02.285Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,32 +4555,32 @@
       }
     ],
     "sentiment": {
-      "pos": 7.49,
-      "neu": 81.6,
-      "neg": 10.9,
-      "count": 171
+      "pos": 8.19,
+      "neu": 82.22,
+      "neg": 9.58,
+      "count": 172
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 10.8,
-        "neu": 79.76,
-        "neg": 9.45,
-        "count": 42
+        "pos": 11.56,
+        "neu": 79.93,
+        "neg": 8.51,
+        "count": 41
       },
       {
         "source": "Fox News",
-        "pos": 7.08,
-        "neu": 80.39,
-        "neg": 12.53,
+        "pos": 7.7,
+        "neu": 82.3,
+        "neg": 10,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 4.24,
-        "neu": 83.8,
-        "neg": 11.96,
-        "count": 25
+        "pos": 7.26,
+        "neu": 84.02,
+        "neg": 8.73,
+        "count": 26
       },
       {
         "source": "WSJ",
@@ -4591,17 +4591,17 @@
       },
       {
         "source": "ABC News",
-        "pos": 7.6,
-        "neu": 84.84,
-        "neg": 7.56,
+        "pos": 7.25,
+        "neu": 84.9,
+        "neg": 7.84,
         "count": 20
       },
       {
         "source": "NYT",
-        "pos": 6.08,
-        "neu": 78.53,
-        "neg": 15.39,
-        "count": 14
+        "pos": 6.69,
+        "neu": 81.35,
+        "neg": 11.97,
+        "count": 15
       },
       {
         "source": "Washington Post",
@@ -4635,132 +4635,127 @@
     "industryLeaderboard": {
       "rows": [
         {
-          "name": "Utilities",
-          "bias": -16.35,
-          "count": 4
-        },
-        {
-          "name": "Manufacturing",
-          "bias": 11.87,
-          "count": 3
-        },
-        {
-          "name": "Real Estate",
-          "bias": 5.9,
+          "name": "Communication",
+          "bias": -14,
           "count": 1
         },
         {
-          "name": "Communication",
-          "bias": -3.6,
+          "name": "Utilities",
+          "bias": -7.3,
           "count": 3
         },
         {
-          "name": "Materials",
-          "bias": 3.6,
+          "name": "Manufacturing",
+          "bias": 4.8,
           "count": 2
         },
         {
-          "name": "Technology",
-          "bias": -3.17,
-          "count": 128
+          "name": "Materials",
+          "bias": 4.5,
+          "count": 2
         },
         {
           "name": "Healthcare",
-          "bias": -3.03,
-          "count": 10
+          "bias": -2.06,
+          "count": 7
+        },
+        {
+          "name": "Technology",
+          "bias": -1.47,
+          "count": 134
         },
         {
           "name": "Finance",
-          "bias": 1.72,
+          "bias": 1.1,
           "count": 20
         },
         {
           "name": "Energy",
-          "bias": 0.35,
-          "count": 15
+          "bias": 0.2,
+          "count": 16
+        },
+        {
+          "name": "Real Estate",
+          "bias": 0.2,
+          "count": 2
         }
       ],
       "pos": [
         {
           "name": "Manufacturing",
-          "bias": 11.87,
-          "count": 3
-        },
-        {
-          "name": "Real Estate",
-          "bias": 5.9,
-          "count": 1
+          "bias": 4.8,
+          "count": 2
         },
         {
           "name": "Materials",
-          "bias": 3.6,
+          "bias": 4.5,
           "count": 2
         }
       ],
       "neu": [
         {
-          "name": "Healthcare",
-          "bias": -3.03,
-          "count": 10
+          "name": "Technology",
+          "bias": -1.47,
+          "count": 134
         },
         {
           "name": "Finance",
-          "bias": 1.72,
+          "bias": 1.1,
           "count": 20
         },
         {
           "name": "Energy",
-          "bias": 0.35,
-          "count": 15
+          "bias": 0.2,
+          "count": 16
         }
       ],
       "neg": [
         {
-          "name": "Utilities",
-          "bias": -16.35,
-          "count": 4
+          "name": "Communication",
+          "bias": -14,
+          "count": 1
         },
         {
-          "name": "Communication",
-          "bias": -3.6,
+          "name": "Utilities",
+          "bias": -7.3,
           "count": 3
         },
         {
-          "name": "Technology",
-          "bias": -3.17,
-          "count": 128
+          "name": "Healthcare",
+          "bias": -2.06,
+          "count": 7
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-11-28T09:41:06.830Z",
-          "pos": 4,
-          "neu": 84,
-          "neg": 12,
-          "count": 13
+          "label": "2026-11-28T17:25:02.287Z",
+          "pos": 8,
+          "neu": 86,
+          "neg": 6,
+          "count": 10
         },
         {
-          "label": "2026-11-28T10:41:06.830Z",
-          "pos": 12,
-          "neu": 83,
-          "neg": 5,
+          "label": "2026-11-28T18:25:02.287Z",
+          "pos": 6,
+          "neu": 86,
+          "neg": 9,
           "count": 8
         },
         {
-          "label": "2026-11-28T11:41:06.830Z",
-          "pos": 6,
-          "neu": 79,
+          "label": "2026-11-28T19:25:02.287Z",
+          "pos": 2,
+          "neu": 84,
           "neg": 15,
-          "count": 13
+          "count": 5
         },
         {
-          "label": "2026-11-28T12:41:06.830Z",
+          "label": "2026-11-28T20:25:02.287Z",
           "pos": 7,
-          "neu": 78,
-          "neg": 15,
-          "count": 12
+          "neu": 85,
+          "neg": 9,
+          "count": 17
         }
       ]
     }
@@ -4968,42 +4963,42 @@
         "category": "world"
       },
       {
-        "title": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'",
-        "link": "https://www.foxnews.com/world/zelenskyy-compares-putin-hitler-trump-pushes-end-ukraine-war-aggressor-killer",
+        "title": "Democratic Socialists leader says group is willing to work with Trump to pass Medicare for all",
+        "link": "https://www.foxnews.com/media/democratic-socialists-leader-says-group-willing-work-trump-pass-medicare-all",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Volodomyr Zelenskyy says Vladmir Putin is \"an aggressor and a killer,\" comparing him to Adolf Hitler and arguing he cannot be President Trump's friend.",
+        "description": "Democratic Socialists of America co-chair Ashik Siddique says the group would work with Donald Trump to pass Medicare for all, funded through taxes.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-28T13:19:17.000Z",
+        "publishedAt": "2026-11-28T19:23:54.000Z",
         "sentiment": {
-          "posP": 6.6,
-          "negP": 21.6,
-          "neuP": 71.8,
-          "label": "negative",
-          "confidence": 0.74
+          "posP": 0,
+          "negP": 0,
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
         },
         "category": "usa"
       },
       {
-        "title": "Mamdani eyes 2028 kingmaker role as expert warns socialist movement could gain power even in defeat",
-        "link": "https://www.foxnews.com/politics/mamdani-eyes-2028-kingmaker-role-expert-warns-socialist-movement-could-gain-power-even-defeat",
+        "title": "Melania Trump urges Democratic governors to put 'children above politics' on foster care initiative",
+        "link": "https://www.foxnews.com/politics/melania-trump-urges-democratic-governors-put-children-above-politics-foster-care-initiative",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Zohran Mamdani is reportedly meeting with labor leaders to build a socialist coalition capable of winning the White House in the 2028 election.",
+        "description": "Melania Trump says all Republican governors have backed Fostering the Future Accounts, urging Democratic holdouts to put children above politics.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-28T13:00:06.000Z",
+        "publishedAt": "2026-11-28T19:16:35.000Z",
         "sentiment": {
-          "posP": 20.1,
-          "negP": 9.4,
-          "neuP": 70.5,
+          "posP": 11.8,
+          "negP": 0,
+          "neuP": 88.2,
           "label": "positive",
-          "confidence": 0.72
+          "confidence": 0.51
         },
         "category": "usa"
       }
@@ -5210,42 +5205,62 @@
         "category": "world"
       },
       {
-        "title": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'",
-        "link": "https://www.foxnews.com/world/zelenskyy-compares-putin-hitler-trump-pushes-end-ukraine-war-aggressor-killer",
+        "title": "Democratic Socialists leader says group is willing to work with Trump to pass Medicare for all",
+        "link": "https://www.foxnews.com/media/democratic-socialists-leader-says-group-willing-work-trump-pass-medicare-all",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Volodomyr Zelenskyy says Vladmir Putin is \"an aggressor and a killer,\" comparing him to Adolf Hitler and arguing he cannot be President Trump's friend.",
+        "description": "Democratic Socialists of America co-chair Ashik Siddique says the group would work with Donald Trump to pass Medicare for all, funded through taxes.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-28T13:19:17.000Z",
+        "publishedAt": "2026-11-28T19:23:54.000Z",
         "sentiment": {
-          "posP": 6.6,
-          "negP": 21.6,
-          "neuP": 71.8,
-          "label": "negative",
-          "confidence": 0.74
+          "posP": 0,
+          "negP": 0,
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
         },
         "category": "usa"
       },
       {
-        "title": "Mamdani eyes 2028 kingmaker role as expert warns socialist movement could gain power even in defeat",
-        "link": "https://www.foxnews.com/politics/mamdani-eyes-2028-kingmaker-role-expert-warns-socialist-movement-could-gain-power-even-defeat",
+        "title": "Melania Trump urges Democratic governors to put 'children above politics' on foster care initiative",
+        "link": "https://www.foxnews.com/politics/melania-trump-urges-democratic-governors-put-children-above-politics-foster-care-initiative",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Zohran Mamdani is reportedly meeting with labor leaders to build a socialist coalition capable of winning the White House in the 2028 election.",
+        "description": "Melania Trump says all Republican governors have backed Fostering the Future Accounts, urging Democratic holdouts to put children above politics.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-28T13:00:06.000Z",
+        "publishedAt": "2026-11-28T19:16:35.000Z",
         "sentiment": {
-          "posP": 20.1,
-          "negP": 9.4,
-          "neuP": 70.5,
+          "posP": 11.8,
+          "negP": 0,
+          "neuP": 88.2,
           "label": "positive",
-          "confidence": 0.72
+          "confidence": 0.51
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump’s SNAP Cuts Are Costing Millions of Children Food Stamps",
+        "link": "https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-11-28T10:02:18.000Z",
+        "sentiment": {
+          "posP": 5.9,
+          "negP": 23.8,
+          "neuP": 70.3,
+          "label": "negative",
+          "confidence": 0.78
         },
         "category": "usa"
       },
@@ -5259,53 +5274,13 @@
         "description": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-28T13:25:26.000Z",
+        "publishedAt": "2026-11-28T20:20:41.000Z",
         "sentiment": {
           "posP": 0,
           "negP": 36.3,
           "neuP": 63.7,
           "label": "negative",
           "confidence": 0.93
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Lawmakers ask Trump to rescind Putin's G20 invitation over alleged intelligence-sharing with Iran",
-        "link": "https://www.cbsnews.com/video/lawmakers-ask-trump-to-rescind-putins-g20-invitation-over-alleged-intelligence-sharing-with-iran/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Trump is facing renewed criticism over his friendship with Vladimir Putin, with a group of bipartisan lawmakers urging him to disinvite the Russian leader from next month's G20 summit in Florida. Weijia Jiang has more.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-28T01:03:29.000Z",
-        "sentiment": {
-          "posP": 5.6,
-          "negP": 5.6,
-          "neuP": 88.8,
-          "label": "neutral",
-          "confidence": 0
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Zelenskyy questions Trump’s ‘strange’ reference to Putin as a ‘friend’",
-        "link": "https://www.nbcnews.com/world/ukraine/zelenskyy-questions-trumps-strange-reference-putin-friend-rcna611653",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "KYIV, Ukraine — Ukrainian President Volodymyr Zelenskyy expressed frustration with the U.S. stance toward Russian leader Vladimir Putin, in the latest sign of deepening tension between Kyiv and Washington, as new questions emerged about Europe’s future financial commitments to Ukraine.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-28T09:16:01.000Z",
-        "sentiment": {
-          "posP": 2.9,
-          "negP": 10.4,
-          "neuP": 86.7,
-          "label": "negative",
-          "confidence": 0.6
         },
         "category": "usa"
       },
@@ -5370,22 +5345,22 @@
         "category": "usa"
       },
       {
-        "title": "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’",
-        "link": "https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
+        "title": "Zelenskyy questions Trump’s ‘strange’ reference to Putin as a ‘friend’",
+        "link": "https://www.nbcnews.com/world/ukraine/zelenskyy-questions-trumps-strange-reference-putin-friend-rcna611653",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Iran's foreign minister Abbas Araghchi said \"The incident is suspicious and looks like a precooked recipe for war.\"",
+        "description": "KYIV, Ukraine — Ukrainian President Volodymyr Zelenskyy expressed frustration with the U.S. stance toward Russian leader Vladimir Putin, in the latest sign of deepening tension between Kyiv and Washington, as new questions emerged about Europe’s future financial commitments to Ukraine.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-27T03:30:23.000Z",
+        "publishedAt": "2026-11-28T09:16:01.000Z",
         "sentiment": {
-          "posP": 8.7,
-          "negP": 32,
-          "neuP": 59.3,
+          "posP": 2.9,
+          "negP": 10.4,
+          "neuP": 86.7,
           "label": "negative",
-          "confidence": 0.9
+          "confidence": 0.6
         },
         "category": "usa"
       },
@@ -5399,7 +5374,7 @@
         "description": "Ukrainian President Volodymyr Zelenskyy has expressed frustration with the U.S. approach to Russian leader Vladimir Putin",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-27T15:46:16.000Z",
+        "publishedAt": "2026-11-27T19:54:13.000Z",
         "sentiment": {
           "posP": 9.1,
           "negP": 20.1,
@@ -5488,21 +5463,48 @@
           "confidence": 0.48
         },
         "category": "usa"
+      },
+      {
+        "title": "Canada Is Becoming a Fentanyl Exporter, and a Target for Trump",
+        "link": "https://www.wsj.com/articles/canada-fentanyl-increase-organized-crime-00886863",
+        "source": "WSJ",
+        "sourceDomain": "wsj.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The drug is increasingly manufactured in and trafficked from the U.S.’s northern neighbor, though the numbers remain small compared with Mexico.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2025-01-24T22:56:00.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 0,
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
+        },
+        "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 6.49,
-      "neu": 83.21,
-      "neg": 10.3,
-      "count": 29
+      "pos": 5.89,
+      "neu": 85.04,
+      "neg": 9.07,
+      "count": 28
     },
     "sourceLeaderboard": [
       {
         "source": "NBC News",
-        "pos": 8.03,
-        "neu": 80.17,
-        "neg": 11.8,
-        "count": 6
+        "pos": 7.9,
+        "neu": 84.34,
+        "neg": 7.76,
+        "count": 5
+      },
+      {
+        "source": "NYT",
+        "pos": 4.72,
+        "neu": 77.25,
+        "neg": 18.02,
+        "count": 4
       },
       {
         "source": "WSJ",
@@ -5526,25 +5528,11 @@
         "count": 3
       },
       {
-        "source": "NYT",
-        "pos": 4.33,
-        "neu": 79.57,
-        "neg": 16.1,
-        "count": 3
-      },
-      {
         "source": "Fox News",
-        "pos": 11.9,
-        "neu": 77.77,
-        "neg": 10.33,
+        "pos": 6.93,
+        "neu": 93.07,
+        "neg": 0,
         "count": 3
-      },
-      {
-        "source": "CBS News",
-        "pos": 4.8,
-        "neu": 85.4,
-        "neg": 9.8,
-        "count": 2
       },
       {
         "source": "Bloomberg",
@@ -5564,31 +5552,31 @@
     "topicSentiment": [
       {
         "topic": "Campaign / Politics",
-        "pos": 7.73,
-        "neu": 84.75,
-        "neg": 7.52,
+        "pos": 7.09,
+        "neu": 86.11,
+        "neg": 6.8,
         "count": 13
       },
       {
-        "topic": "Foreign Policy",
-        "pos": 5.71,
-        "neu": 79.87,
-        "neg": 14.42,
-        "count": 9
+        "topic": "Policy",
+        "pos": 3.87,
+        "neu": 82.32,
+        "neg": 13.82,
+        "count": 6
       },
       {
-        "topic": "Policy",
-        "pos": 3.46,
-        "neu": 84.72,
-        "neg": 11.82,
-        "count": 5
+        "topic": "Foreign Policy",
+        "pos": 5.08,
+        "neu": 83.15,
+        "neg": 11.77,
+        "count": 6
       },
       {
         "topic": "Economy",
-        "pos": 9.5,
-        "neu": 84.5,
-        "neg": 6,
-        "count": 2
+        "pos": 6.33,
+        "neu": 89.67,
+        "neg": 4,
+        "count": 3
       }
     ]
   },
@@ -5615,28 +5603,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-11-28T09:41:06.832Z",
+        "label": "2026-11-28T17:25:02.290Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-28T10:41:06.832Z",
+        "label": "2026-11-28T18:25:02.290Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-28T11:41:06.832Z",
+        "label": "2026-11-28T19:25:02.290Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-28T12:41:06.832Z",
+        "label": "2026-11-28T20:25:02.290Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5645,28 +5633,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-11-28T09:41:06.832Z",
+        "label": "2026-11-28T17:25:02.290Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-28T10:41:06.832Z",
+        "label": "2026-11-28T18:25:02.290Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-28T11:41:06.832Z",
+        "label": "2026-11-28T19:25:02.290Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-28T12:41:06.832Z",
+        "label": "2026-11-28T20:25:02.290Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5746,7 +5734,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-11-28T13:41:06.833Z",
+    "generatedAt": "2026-11-28T21:25:02.291Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5867,8 +5855,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 171,
-      "potusArticles": 29,
+      "usaArticles": 172,
+      "potusArticles": 28,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
