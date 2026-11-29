@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-29T02:34:17.774Z",
+  "generatedAt": "2026-11-29T10:55:32.832Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
     "usaArticles": 174,
-    "potusArticles": 27
+    "potusArticles": 26
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-11-28T22:34:17.775Z",
+          "label": "2026-11-29T06:55:32.833Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-28T23:34:17.775Z",
+          "label": "2026-11-29T07:55:32.833Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-29T00:34:17.775Z",
+          "label": "2026-11-29T08:55:32.833Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-29T01:34:17.775Z",
+          "label": "2026-11-29T09:55:32.833Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-11-28T22:34:17.775Z",
+          "label": "2026-11-29T06:55:32.833Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-28T23:34:17.775Z",
+          "label": "2026-11-29T07:55:32.833Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-29T00:34:17.775Z",
+          "label": "2026-11-29T08:55:32.833Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-29T01:34:17.775Z",
+          "label": "2026-11-29T09:55:32.833Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,31 +4555,31 @@
       }
     ],
     "sentiment": {
-      "pos": 8.6,
-      "neu": 81.13,
-      "neg": 10.27,
+      "pos": 8.56,
+      "neu": 81.65,
+      "neg": 9.78,
       "count": 174
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 12.1,
-        "neu": 79.13,
-        "neg": 8.76,
-        "count": 44
+        "pos": 11.16,
+        "neu": 81.06,
+        "neg": 7.79,
+        "count": 42
       },
       {
         "source": "Fox News",
-        "pos": 10.26,
-        "neu": 79.3,
-        "neg": 10.45,
+        "pos": 8.42,
+        "neu": 80.09,
+        "neg": 11.5,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 4.97,
-        "neu": 82.1,
-        "neg": 12.93,
+        "pos": 8.14,
+        "neu": 80.06,
+        "neg": 11.8,
         "count": 26
       },
       {
@@ -4591,24 +4591,24 @@
       },
       {
         "source": "ABC News",
-        "pos": 8.46,
-        "neu": 83.88,
-        "neg": 7.65,
+        "pos": 8.99,
+        "neu": 84.5,
+        "neg": 6.5,
         "count": 20
       },
       {
         "source": "NYT",
         "pos": 7.17,
-        "neu": 81.91,
-        "neg": 10.92,
-        "count": 15
+        "neu": 82.65,
+        "neg": 10.17,
+        "count": 16
       },
       {
         "source": "Washington Post",
-        "pos": 6.86,
-        "neu": 85.64,
-        "neg": 7.5,
-        "count": 11
+        "pos": 6.75,
+        "neu": 86.38,
+        "neg": 6.87,
+        "count": 12
       },
       {
         "source": "NPR",
@@ -4635,81 +4635,81 @@
     "industryLeaderboard": {
       "rows": [
         {
+          "name": "Materials",
+          "bias": -16.4,
+          "count": 2
+        },
+        {
           "name": "Communication",
           "bias": -14,
           "count": 1
         },
         {
           "name": "Utilities",
-          "bias": -13,
+          "bias": -9.4,
           "count": 3
         },
         {
-          "name": "Materials",
-          "bias": -12.7,
-          "count": 2
-        },
-        {
-          "name": "Manufacturing",
-          "bias": 4.8,
-          "count": 2
+          "name": "Healthcare",
+          "bias": -8.97,
+          "count": 8
         },
         {
           "name": "Energy",
-          "bias": 3.29,
-          "count": 12
-        },
-        {
-          "name": "Healthcare",
-          "bias": -2.06,
-          "count": 7
+          "bias": 6.54,
+          "count": 17
         },
         {
           "name": "Technology",
-          "bias": -1.91,
-          "count": 129
+          "bias": -1.38,
+          "count": 128
         },
         {
-          "name": "Finance",
-          "bias": 1.39,
-          "count": 21
+          "name": "Manufacturing",
+          "bias": -0.5,
+          "count": 3
         },
         {
           "name": "Real Estate",
           "bias": 0.2,
           "count": 2
+        },
+        {
+          "name": "Finance",
+          "bias": -0.12,
+          "count": 20
         }
       ],
       "pos": [
         {
-          "name": "Manufacturing",
-          "bias": 4.8,
-          "count": 2
-        },
-        {
           "name": "Energy",
-          "bias": 3.29,
-          "count": 12
+          "bias": 6.54,
+          "count": 17
         }
       ],
       "neu": [
         {
           "name": "Healthcare",
-          "bias": -2.06,
-          "count": 7
+          "bias": -8.97,
+          "count": 8
         },
         {
           "name": "Technology",
-          "bias": -1.91,
-          "count": 129
+          "bias": -1.38,
+          "count": 128
         },
         {
-          "name": "Finance",
-          "bias": 1.39,
-          "count": 21
+          "name": "Manufacturing",
+          "bias": -0.5,
+          "count": 3
         }
       ],
       "neg": [
+        {
+          "name": "Materials",
+          "bias": -16.4,
+          "count": 2
+        },
         {
           "name": "Communication",
           "bias": -14,
@@ -4717,45 +4717,40 @@
         },
         {
           "name": "Utilities",
-          "bias": -13,
+          "bias": -9.4,
           "count": 3
-        },
-        {
-          "name": "Materials",
-          "bias": -12.7,
-          "count": 2
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-11-28T22:34:17.776Z",
-          "pos": 7,
-          "neu": 83,
-          "neg": 10,
-          "count": 8
-        },
-        {
-          "label": "2026-11-28T23:34:17.776Z",
-          "pos": 6,
-          "neu": 87,
-          "neg": 7,
+          "label": "2026-11-29T06:55:32.835Z",
+          "pos": 9,
+          "neu": 77,
+          "neg": 14,
           "count": 4
         },
         {
-          "label": "2026-11-29T00:34:17.776Z",
-          "pos": 8,
+          "label": "2026-11-29T07:55:32.835Z",
+          "pos": 16,
+          "neu": 84,
+          "neg": 0,
+          "count": 3
+        },
+        {
+          "label": "2026-11-29T08:55:32.835Z",
+          "pos": 11,
+          "neu": 86,
+          "neg": 4,
+          "count": 2
+        },
+        {
+          "label": "2026-11-29T09:55:32.835Z",
+          "pos": 5,
           "neu": 89,
-          "neg": 3,
+          "neg": 6,
           "count": 4
-        },
-        {
-          "label": "2026-11-29T01:34:17.776Z",
-          "pos": 6,
-          "neu": 85,
-          "neg": 10,
-          "count": 16
         }
       ]
     }
@@ -4963,42 +4958,42 @@
         "category": "world"
       },
       {
-        "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-        "link": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+        "title": "Trump’s War on the I.C.C. Would Leave Victims Nowhere to Turn",
+        "link": "https://www.nytimes.com/2026/11/28/opinion/trump-icc-hague-duerte-garganta.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
+        "description": "As Rodrigo Duterte faces trial, Trump is attacking the court that offers his victims a rare chance at justice.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-28T20:20:41.000Z",
+        "publishedAt": "2026-11-28T12:00:21.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 36.3,
-          "neuP": 63.7,
+          "posP": 13.5,
+          "negP": 31.7,
+          "neuP": 54.8,
           "label": "negative",
-          "confidence": 0.93
+          "confidence": 0.74
         },
         "category": "usa"
       },
       {
-        "title": "Trump’s SNAP Cuts Are Costing Millions of Children Food Stamps",
-        "link": "https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "Putin's war with Ukraine shows no signs of slowing down despite Trump's efforts",
+        "link": "https://www.cbsnews.com/video/putins-war-with-ukraine-shows-no-signs-of-slowing-down-despite-trumps-efforts/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.",
+        "description": "Russian President Vladimir Putin's war against Ukraine shows no signs of slowing down, despite President Trump's statement that he requested a stop to military aggression in the hopes of reaching a deal. Aaron Navarro has the details.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-28T10:02:18.000Z",
+        "publishedAt": "2026-11-29T02:00:26.000Z",
         "sentiment": {
-          "posP": 5.9,
-          "negP": 23.8,
-          "neuP": 70.3,
+          "posP": 7.5,
+          "negP": 27.1,
+          "neuP": 65.4,
           "label": "negative",
-          "confidence": 0.78
+          "confidence": 0.9
         },
         "category": "usa"
       }
@@ -5205,62 +5200,22 @@
         "category": "world"
       },
       {
-        "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-        "link": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+        "title": "Trump’s War on the I.C.C. Would Leave Victims Nowhere to Turn",
+        "link": "https://www.nytimes.com/2026/11/28/opinion/trump-icc-hague-duerte-garganta.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
+        "description": "As Rodrigo Duterte faces trial, Trump is attacking the court that offers his victims a rare chance at justice.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-28T20:20:41.000Z",
+        "publishedAt": "2026-11-28T12:00:21.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 36.3,
-          "neuP": 63.7,
+          "posP": 13.5,
+          "negP": 31.7,
+          "neuP": 54.8,
           "label": "negative",
-          "confidence": 0.93
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump’s SNAP Cuts Are Costing Millions of Children Food Stamps",
-        "link": "https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-28T10:02:18.000Z",
-        "sentiment": {
-          "posP": 5.9,
-          "negP": 23.8,
-          "neuP": 70.3,
-          "label": "negative",
-          "confidence": 0.78
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump administration sued over bid to unmask ICE critics, including one who wrote, 'I want to kill ICE'",
-        "link": "https://www.foxnews.com/politics/trump-admin-sued-bid-unmask-ice-critics-including-one-who-wrote-i-want-kill-ice",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The American Civil Liberties Union sued the Trump administration, alleging grand jury subpoenas in \"Investigation 18\" unmask anonymous ICE critics.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-28T21:28:33.000Z",
-        "sentiment": {
-          "posP": 15.6,
-          "negP": 18.7,
-          "neuP": 65.7,
-          "label": "negative",
-          "confidence": 0.36
+          "confidence": 0.74
         },
         "category": "usa"
       },
@@ -5281,6 +5236,86 @@
           "neuP": 65.4,
           "label": "negative",
           "confidence": 0.9
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump says flooding at East Potomac golf course should push courts to allow renovations",
+        "link": "https://www.nbcnews.com/politics/donald-trump/trump-says-flooding-east-potomac-golf-course-push-courts-allow-renovat-rcna611736",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Donald Trump said Saturday that the coastal storm that flooded parts of the Washington, D.C., area this week was “an Act of God” and urged a federal judge to allow his renovation plans for a golf course to proceed.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-11-29T03:28:39.000Z",
+        "sentiment": {
+          "posP": 7.1,
+          "negP": 0,
+          "neuP": 92.9,
+          "label": "positive",
+          "confidence": 0.42
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
+        "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-11-29T09:49:53.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 0,
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+        "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-11-28T21:25:53.000Z",
+        "sentiment": {
+          "posP": 21.3,
+          "negP": 11.6,
+          "neuP": 67.1,
+          "label": "positive",
+          "confidence": 0.64
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
+        "link": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Donald Trump on Thursday deemed the latest gross domestic product revision a mistake, claiming that it should be \"immediately investigated.\"",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-11-27T15:52:00.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 20.4,
+          "neuP": 79.6,
+          "label": "negative",
+          "confidence": 0.8
         },
         "category": "usa"
       },
@@ -5405,66 +5440,6 @@
         "category": "usa"
       },
       {
-        "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
-        "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-28T21:25:53.000Z",
-        "sentiment": {
-          "posP": 21.3,
-          "negP": 11.6,
-          "neuP": 67.1,
-          "label": "positive",
-          "confidence": 0.64
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
-        "link": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Donald Trump on Thursday deemed the latest gross domestic product revision a mistake, claiming that it should be \"immediately investigated.\"",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-27T15:52:00.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 20.4,
-          "neuP": 79.6,
-          "label": "negative",
-          "confidence": 0.8
-        },
-        "category": "usa"
-      },
-      {
-        "title": "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
-        "link": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "SpaceX shares jumped in trading Friday after Elon Musk said on X that he would donate shares to American children every year.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-27T18:24:06.000Z",
-        "sentiment": {
-          "posP": 23.6,
-          "negP": 0,
-          "neuP": 76.4,
-          "label": "positive",
-          "confidence": 0.84
-        },
-        "category": "usa"
-      },
-      {
         "title": "Trump officials to speed president’s projects with special meeting before new Congress",
         "link": "https://www.washingtonpost.com/politics/2026/11/27/white-house-speed-trump-projects-with-special-meeting-ahead-new-congress/",
         "source": "Washington Post",
@@ -5483,28 +5458,41 @@
           "confidence": 0.4
         },
         "category": "usa"
+      },
+      {
+        "title": "Trump’s Thanksgiving message attacks adversaries, migrants and economic data",
+        "link": "https://www.washingtonpost.com/politics/2026/11/27/trumps-thanksgiving-message-attacks-adversaries-migrants-economic-data/",
+        "source": "Washington Post",
+        "sourceDomain": "washingtonpost.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Donald Trump took aim at the Commerce Department’s Bureau of Economic Analysis, baselessly accusing it of issuing “fake Economic Numbers.”",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-11-27T15:30:00.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 19.6,
+          "neuP": 80.4,
+          "label": "negative",
+          "confidence": 0.68
+        },
+        "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 7.21,
-      "neu": 81.65,
-      "neg": 11.14,
-      "count": 27
+      "pos": 6.54,
+      "neu": 83.7,
+      "neg": 9.76,
+      "count": 26
     },
     "sourceLeaderboard": [
       {
-        "source": "NYT",
-        "pos": 4.72,
-        "neu": 77.25,
-        "neg": 18.02,
-        "count": 4
-      },
-      {
         "source": "NBC News",
-        "pos": 14.47,
-        "neu": 75.53,
-        "neg": 10,
-        "count": 4
+        "pos": 8.28,
+        "neu": 83.72,
+        "neg": 8,
+        "count": 5
       },
       {
         "source": "WSJ",
@@ -5528,11 +5516,11 @@
         "count": 3
       },
       {
-        "source": "Fox News",
-        "pos": 12.3,
-        "neu": 78.35,
-        "neg": 9.35,
-        "count": 2
+        "source": "NYT",
+        "pos": 8.83,
+        "neu": 76.6,
+        "neg": 14.57,
+        "count": 3
       },
       {
         "source": "CBS News",
@@ -5559,17 +5547,10 @@
     "topicSentiment": [
       {
         "topic": "Campaign / Politics",
-        "pos": 8.47,
-        "neu": 83.19,
+        "pos": 6.51,
+        "neu": 85.16,
         "neg": 8.33,
         "count": 12
-      },
-      {
-        "topic": "Policy",
-        "pos": 5.54,
-        "neu": 79.94,
-        "neg": 14.51,
-        "count": 7
       },
       {
         "topic": "Foreign Policy",
@@ -5579,10 +5560,24 @@
         "count": 6
       },
       {
+        "topic": "Policy",
+        "pos": 4.33,
+        "neu": 89.97,
+        "neg": 5.7,
+        "count": 4
+      },
+      {
         "topic": "Economy",
         "pos": 9.5,
         "neu": 84.5,
         "neg": 6,
+        "count": 2
+      },
+      {
+        "topic": "Legal",
+        "pos": 10.3,
+        "neu": 73.85,
+        "neg": 15.85,
         "count": 2
       }
     ]
@@ -5610,28 +5605,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-11-28T22:34:17.777Z",
+        "label": "2026-11-29T06:55:32.837Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-28T23:34:17.777Z",
+        "label": "2026-11-29T07:55:32.837Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-29T00:34:17.777Z",
+        "label": "2026-11-29T08:55:32.837Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-29T01:34:17.777Z",
+        "label": "2026-11-29T09:55:32.837Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5640,28 +5635,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-11-28T22:34:17.777Z",
+        "label": "2026-11-29T06:55:32.837Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-28T23:34:17.777Z",
+        "label": "2026-11-29T07:55:32.837Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-29T00:34:17.777Z",
+        "label": "2026-11-29T08:55:32.837Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-29T01:34:17.777Z",
+        "label": "2026-11-29T09:55:32.837Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5741,7 +5736,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-11-29T02:34:17.778Z",
+    "generatedAt": "2026-11-29T10:55:32.838Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5863,7 +5858,7 @@
       "articles": 120,
       "latestNews": 36,
       "usaArticles": 174,
-      "potusArticles": 27,
+      "potusArticles": 26,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
