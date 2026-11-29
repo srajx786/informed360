@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-29T10:55:32.832Z",
+  "generatedAt": "2026-11-29T19:07:07.445Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 174,
-    "potusArticles": 26
+    "usaArticles": 178,
+    "potusArticles": 32
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-11-29T06:55:32.833Z",
+          "label": "2026-11-29T15:07:07.446Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-29T07:55:32.833Z",
+          "label": "2026-11-29T16:07:07.446Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-29T08:55:32.833Z",
+          "label": "2026-11-29T17:07:07.446Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-29T09:55:32.833Z",
+          "label": "2026-11-29T18:07:07.446Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-11-29T06:55:32.833Z",
+          "label": "2026-11-29T15:07:07.446Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-29T07:55:32.833Z",
+          "label": "2026-11-29T16:07:07.446Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-29T08:55:32.833Z",
+          "label": "2026-11-29T17:07:07.446Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-29T09:55:32.833Z",
+          "label": "2026-11-29T18:07:07.446Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,31 +4555,31 @@
       }
     ],
     "sentiment": {
-      "pos": 8.56,
-      "neu": 81.65,
-      "neg": 9.78,
-      "count": 174
+      "pos": 7.94,
+      "neu": 83.47,
+      "neg": 8.59,
+      "count": 178
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 11.16,
-        "neu": 81.06,
-        "neg": 7.79,
+        "pos": 10.21,
+        "neu": 82.5,
+        "neg": 7.29,
         "count": 42
       },
       {
         "source": "Fox News",
-        "pos": 8.42,
-        "neu": 80.09,
-        "neg": 11.5,
+        "pos": 9.08,
+        "neu": 80.02,
+        "neg": 10.9,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 8.14,
-        "neu": 80.06,
-        "neg": 11.8,
+        "pos": 3.36,
+        "neu": 89.67,
+        "neg": 6.98,
         "count": 26
       },
       {
@@ -4591,24 +4591,24 @@
       },
       {
         "source": "ABC News",
-        "pos": 8.99,
-        "neu": 84.5,
-        "neg": 6.5,
+        "pos": 9.37,
+        "neu": 84.46,
+        "neg": 6.17,
         "count": 20
       },
       {
         "source": "NYT",
-        "pos": 7.17,
-        "neu": 82.65,
-        "neg": 10.17,
-        "count": 16
+        "pos": 8.33,
+        "neu": 82.02,
+        "neg": 9.66,
+        "count": 18
       },
       {
         "source": "Washington Post",
-        "pos": 6.75,
-        "neu": 86.38,
-        "neg": 6.87,
-        "count": 12
+        "pos": 7.66,
+        "neu": 87.56,
+        "neg": 4.77,
+        "count": 14
       },
       {
         "source": "NPR",
@@ -4635,9 +4635,14 @@
     "industryLeaderboard": {
       "rows": [
         {
+          "name": "Utilities",
+          "bias": -17,
+          "count": 1
+        },
+        {
           "name": "Materials",
-          "bias": -16.4,
-          "count": 2
+          "bias": -16.68,
+          "count": 4
         },
         {
           "name": "Communication",
@@ -4645,112 +4650,107 @@
           "count": 1
         },
         {
-          "name": "Utilities",
-          "bias": -9.4,
-          "count": 3
-        },
-        {
           "name": "Healthcare",
-          "bias": -8.97,
+          "bias": -7.63,
           "count": 8
         },
         {
           "name": "Energy",
-          "bias": 6.54,
-          "count": 17
-        },
-        {
-          "name": "Technology",
-          "bias": -1.38,
-          "count": 128
+          "bias": 2.58,
+          "count": 14
         },
         {
           "name": "Manufacturing",
-          "bias": -0.5,
-          "count": 3
+          "bias": -1.9,
+          "count": 1
+        },
+        {
+          "name": "Technology",
+          "bias": -1.36,
+          "count": 132
+        },
+        {
+          "name": "Finance",
+          "bias": 0.31,
+          "count": 19
         },
         {
           "name": "Real Estate",
           "bias": 0.2,
           "count": 2
-        },
-        {
-          "name": "Finance",
-          "bias": -0.12,
-          "count": 20
         }
       ],
       "pos": [
         {
           "name": "Energy",
-          "bias": 6.54,
-          "count": 17
+          "bias": 2.58,
+          "count": 14
         }
       ],
       "neu": [
         {
           "name": "Healthcare",
-          "bias": -8.97,
+          "bias": -7.63,
           "count": 8
         },
         {
-          "name": "Technology",
-          "bias": -1.38,
-          "count": 128
+          "name": "Manufacturing",
+          "bias": -1.9,
+          "count": 1
         },
         {
-          "name": "Manufacturing",
-          "bias": -0.5,
-          "count": 3
+          "name": "Technology",
+          "bias": -1.36,
+          "count": 132
         }
       ],
       "neg": [
         {
+          "name": "Utilities",
+          "bias": -17,
+          "count": 1
+        },
+        {
           "name": "Materials",
-          "bias": -16.4,
-          "count": 2
+          "bias": -16.68,
+          "count": 4
         },
         {
           "name": "Communication",
           "bias": -14,
           "count": 1
-        },
-        {
-          "name": "Utilities",
-          "bias": -9.4,
-          "count": 3
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-11-29T06:55:32.835Z",
-          "pos": 9,
-          "neu": 77,
-          "neg": 14,
-          "count": 4
-        },
-        {
-          "label": "2026-11-29T07:55:32.835Z",
-          "pos": 16,
-          "neu": 84,
-          "neg": 0,
-          "count": 3
-        },
-        {
-          "label": "2026-11-29T08:55:32.835Z",
-          "pos": 11,
-          "neu": 86,
-          "neg": 4,
-          "count": 2
-        },
-        {
-          "label": "2026-11-29T09:55:32.835Z",
-          "pos": 5,
-          "neu": 89,
+          "label": "2026-11-29T15:07:07.448Z",
+          "pos": 8,
+          "neu": 87,
           "neg": 6,
-          "count": 4
+          "count": 8
+        },
+        {
+          "label": "2026-11-29T16:07:07.448Z",
+          "pos": 9,
+          "neu": 83,
+          "neg": 8,
+          "count": 14
+        },
+        {
+          "label": "2026-11-29T17:07:07.448Z",
+          "pos": 6,
+          "neu": 85,
+          "neg": 9,
+          "count": 16
+        },
+        {
+          "label": "2026-11-29T18:07:07.448Z",
+          "pos": 4,
+          "neu": 90,
+          "neg": 6,
+          "count": 22
         }
       ]
     }
@@ -4958,42 +4958,42 @@
         "category": "world"
       },
       {
-        "title": "Trump’s War on the I.C.C. Would Leave Victims Nowhere to Turn",
-        "link": "https://www.nytimes.com/2026/11/28/opinion/trump-icc-hague-duerte-garganta.html",
+        "title": "Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout",
+        "link": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "As Rodrigo Duterte faces trial, Trump is attacking the court that offers his victims a rare chance at justice.",
+        "description": "A fight is escalating over the direction of the political movement that President Trump started.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-28T12:00:21.000Z",
+        "publishedAt": "2026-11-29T17:09:20.000Z",
         "sentiment": {
-          "posP": 13.5,
-          "negP": 31.7,
-          "neuP": 54.8,
+          "posP": 0,
+          "negP": 10.6,
+          "neuP": 89.4,
           "label": "negative",
-          "confidence": 0.74
+          "confidence": 0.38
         },
         "category": "usa"
       },
       {
-        "title": "Putin's war with Ukraine shows no signs of slowing down despite Trump's efforts",
-        "link": "https://www.cbsnews.com/video/putins-war-with-ukraine-shows-no-signs-of-slowing-down-despite-trumps-efforts/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
+        "title": "Trump’s Chosen Refugees Say They’re Being Mistaken for White Nationalists",
+        "link": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Russian President Vladimir Putin's war against Ukraine shows no signs of slowing down, despite President Trump's statement that he requested a stop to military aggression in the hopes of reaching a deal. Aaron Navarro has the details.",
+        "description": "Some white South Africans say they were rejected from President Trump’s special refugee program after being unfairly evaluated as extremists.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-29T02:00:26.000Z",
+        "publishedAt": "2026-11-29T17:40:32.000Z",
         "sentiment": {
-          "posP": 7.5,
-          "negP": 27.1,
-          "neuP": 65.4,
+          "posP": 7.6,
+          "negP": 16.3,
+          "neuP": 76.1,
           "label": "negative",
-          "confidence": 0.9
+          "confidence": 0.48
         },
         "category": "usa"
       }
@@ -5200,62 +5200,142 @@
         "category": "world"
       },
       {
-        "title": "Trump’s War on the I.C.C. Would Leave Victims Nowhere to Turn",
-        "link": "https://www.nytimes.com/2026/11/28/opinion/trump-icc-hague-duerte-garganta.html",
+        "title": "Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout",
+        "link": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "As Rodrigo Duterte faces trial, Trump is attacking the court that offers his victims a rare chance at justice.",
+        "description": "A fight is escalating over the direction of the political movement that President Trump started.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-28T12:00:21.000Z",
+        "publishedAt": "2026-11-29T17:09:20.000Z",
         "sentiment": {
-          "posP": 13.5,
-          "negP": 31.7,
-          "neuP": 54.8,
+          "posP": 0,
+          "negP": 10.6,
+          "neuP": 89.4,
           "label": "negative",
-          "confidence": 0.74
+          "confidence": 0.38
         },
         "category": "usa"
       },
       {
-        "title": "Putin's war with Ukraine shows no signs of slowing down despite Trump's efforts",
-        "link": "https://www.cbsnews.com/video/putins-war-with-ukraine-shows-no-signs-of-slowing-down-despite-trumps-efforts/",
+        "title": "Trump’s Chosen Refugees Say They’re Being Mistaken for White Nationalists",
+        "link": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Some white South Africans say they were rejected from President Trump’s special refugee program after being unfairly evaluated as extremists.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-11-29T17:40:32.000Z",
+        "sentiment": {
+          "posP": 7.6,
+          "negP": 16.3,
+          "neuP": 76.1,
+          "label": "negative",
+          "confidence": 0.48
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Transcript: Kevin Hassett on \"Face the Nation with Margaret Brennan,\" Nov. 29, 2026",
+        "link": "https://www.cbsnews.com/news/kevin-hassett-national-economic-council-face-the-nation-transcript-11-29-2026/",
         "source": "CBS News",
         "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Russian President Vladimir Putin's war against Ukraine shows no signs of slowing down, despite President Trump's statement that he requested a stop to military aggression in the hopes of reaching a deal. Aaron Navarro has the details.",
+        "description": "The following is the transcript of the interview with Kevin Hassett, director of the White House National Economic Council, that aired on \"Face the Nation with Margaret Brennan\" on Nov. 29, 2026.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-29T02:00:26.000Z",
+        "publishedAt": "2026-11-29T19:02:51.000Z",
         "sentiment": {
-          "posP": 7.5,
-          "negP": 27.1,
-          "neuP": 65.4,
-          "label": "negative",
-          "confidence": 0.9
+          "posP": 0,
+          "negP": 0,
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
         },
         "category": "usa"
       },
       {
-        "title": "Trump says flooding at East Potomac golf course should push courts to allow renovations",
-        "link": "https://www.nbcnews.com/politics/donald-trump/trump-says-flooding-east-potomac-golf-course-push-courts-allow-renovat-rcna611736",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
+        "title": "Kevin Hassett says AI boom is a \"much, much different situation\" than dotcom bubble",
+        "link": "https://www.cbsnews.com/video/kevin-hassett-says-ai-boom-is-a-much-much-different-situation-than-dotcom-bubble/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Donald Trump said Saturday that the coastal storm that flooded parts of the Washington, D.C., area this week was “an Act of God” and urged a federal judge to allow his renovation plans for a golf course to proceed.",
+        "description": "As AI data centers are a major driving force in the economy, White House top economic adviser Kevin Hassett told \"Face the Nation with Margaret Brennan\" that he believes the current AI boom and the early 2000s dotcom bubble are \"very different.\"",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-29T03:28:39.000Z",
+        "publishedAt": "2026-11-29T18:48:36.000Z",
         "sentiment": {
-          "posP": 7.1,
+          "posP": 3.3,
           "negP": 0,
-          "neuP": 92.9,
+          "neuP": 96.7,
+          "label": "positive",
+          "confidence": 0.2
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Golfers return to East Potomac after storm despite Trump comments",
+        "link": "https://www.cbsnews.com/news/east-potomac-golf-course-trump-storm/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Golfers were back on the links this weekend at Washington, D.C.'s East Potomac Park despite President Trump's claim that the public course was \"totally wiped out\" by a powerful storm.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-11-29T18:17:00.000Z",
+        "sentiment": {
+          "posP": 6.9,
+          "negP": 0,
+          "neuP": 93.1,
           "label": "positive",
           "confidence": 0.42
+        },
+        "category": "usa"
+      },
+      {
+        "title": "GOP Rep. Fitzpatrick predicts \"very, very dangerous place\" without international AI guardrails",
+        "link": "https://www.cbsnews.com/video/gop-rep-fitzpatrick-predicts-very-very-dangerous-place-without-international-ai-guardrails/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Republican Rep. Brian Fitzpatrick, who serves on the House Intelligence Committee, said on \"Face the Nation with Margaret Brennan\" that although President Trump has resisted putting guardrails on AI, a global effort is needed, or else \"we're going to be in a very, very dangerous place.\"",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-11-29T18:01:29.000Z",
+        "sentiment": {
+          "posP": 4.9,
+          "negP": 11.2,
+          "neuP": 83.9,
+          "label": "negative",
+          "confidence": 0.61
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Golfers return to East Potomac course after storm despite Trump comments",
+        "link": "https://www.cbsnews.com/video/golfers-return-to-east-potomac-course-after-storm-despite-trump-comments/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Golfers returned this weekend to East Potomac Park after a powerful nor'easter, although the course appeared to have some flooding from the storm. President Trump, who has sought to take over the public course but has been stopped by a federal judge, said Saturday that the park had been \"wiped out.\"",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-11-29T17:20:47.000Z",
+        "sentiment": {
+          "posP": 3.1,
+          "negP": 3.8,
+          "neuP": 93.1,
+          "label": "neutral",
+          "confidence": 0.12
         },
         "category": "usa"
       },
@@ -5320,76 +5400,36 @@
         "category": "usa"
       },
       {
-        "title": "Trump Says Colombia Will Accept Deportees, Ending Tariff Standoff",
-        "link": "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
+        "title": "Trump says flooding at East Potomac golf course should push courts to allow renovations",
+        "link": "https://www.nbcnews.com/politics/donald-trump/trump-says-flooding-east-potomac-golf-course-push-courts-allow-renovat-rcna611736",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The president has made immigration an early priority to start second term, with ICE making more than 900 arrests Sunday.",
+        "description": "President Donald Trump said Saturday that the coastal storm that flooded parts of the Washington, D.C., area this week was “an Act of God” and urged a federal judge to allow his renovation plans for a golf course to proceed.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2025-01-27T03:59:00.000Z",
+        "publishedAt": "2026-11-29T03:28:39.000Z",
         "sentiment": {
-          "posP": 7.9,
-          "negP": 9.7,
-          "neuP": 82.4,
-          "label": "neutral",
-          "confidence": 0.14
+          "posP": 7.1,
+          "negP": 0,
+          "neuP": 92.9,
+          "label": "positive",
+          "confidence": 0.42
         },
         "category": "usa"
       },
       {
-        "title": "Trump Says He Wants to 'Clean Out' Gaza, Send Refugees to Egypt and Jordan",
-        "link": "https://www.wsj.com/articles/trump-says-he-wants-to-clean-out-gaza-send-refugees-to-egypt-and-jordan-d90beccc",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
+        "title": "House Republican says Trump intervening to get Huang reinstated not appropriate",
+        "link": "https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296",
+        "source": "ABC News",
+        "sourceDomain": "abcnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The president, calling the heavily bombed enclave “a demolition site,” proposed relocating Palestinians temporarily or long-term, a move rejected by Arab countries since the war began.",
+        "description": "House Foreign Affairs Committee member Rep. Michael McCaul, R-Texas, joined \"This Week\" Sunday to discuss Jensen Huang's reinstatement as Nvidia's chief executive.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2025-01-26T23:30:00.000Z",
-        "sentiment": {
-          "posP": 5.9,
-          "negP": 15.7,
-          "neuP": 78.4,
-          "label": "negative",
-          "confidence": 0.67
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Beijing Signals Readiness to Talk to Trump's Team, Even Old Foes",
-        "link": "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The Chinese foreign minister spoke by phone with Marco Rubio, the new secretary of state who has been a critic of Beijing.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2025-01-25T00:58:00.000Z",
-        "sentiment": {
-          "posP": 5.5,
-          "negP": 14.1,
-          "neuP": 80.4,
-          "label": "negative",
-          "confidence": 0.48
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Canada Is Becoming a Fentanyl Exporter, and a Target for Trump",
-        "link": "https://www.wsj.com/articles/canada-fentanyl-increase-organized-crime-00886863",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The drug is increasingly manufactured in and trafficked from the U.S.’s northern neighbor, though the numbers remain small compared with Mexico.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2025-01-24T22:56:00.000Z",
+        "publishedAt": "2026-11-29T16:32:21.000Z",
         "sentiment": {
           "posP": 0,
           "negP": 0,
@@ -5438,61 +5478,35 @@
           "confidence": 0.4
         },
         "category": "usa"
-      },
-      {
-        "title": "Trump officials to speed president’s projects with special meeting before new Congress",
-        "link": "https://www.washingtonpost.com/politics/2026/11/27/white-house-speed-trump-projects-with-special-meeting-ahead-new-congress/",
-        "source": "Washington Post",
-        "sourceDomain": "washingtonpost.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The National Capital Planning Commission will hold a meeting Dec. 31 intended to advance a golf course overhaul and the president’s other redevelopment priorities.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-27T20:26:11.000Z",
-        "sentiment": {
-          "posP": 7.6,
-          "negP": 0,
-          "neuP": 92.4,
-          "label": "positive",
-          "confidence": 0.4
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump’s Thanksgiving message attacks adversaries, migrants and economic data",
-        "link": "https://www.washingtonpost.com/politics/2026/11/27/trumps-thanksgiving-message-attacks-adversaries-migrants-economic-data/",
-        "source": "Washington Post",
-        "sourceDomain": "washingtonpost.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Donald Trump took aim at the Commerce Department’s Bureau of Economic Analysis, baselessly accusing it of issuing “fake Economic Numbers.”",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-27T15:30:00.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 19.6,
-          "neuP": 80.4,
-          "label": "negative",
-          "confidence": 0.68
-        },
-        "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 6.54,
-      "neu": 83.7,
-      "neg": 9.76,
-      "count": 26
+      "pos": 5.78,
+      "neu": 87.49,
+      "neg": 6.73,
+      "count": 32
     },
     "sourceLeaderboard": [
+      {
+        "source": "CBS News",
+        "pos": 3.7,
+        "neu": 91.47,
+        "neg": 4.83,
+        "count": 6
+      },
       {
         "source": "NBC News",
         "pos": 8.28,
         "neu": 83.72,
         "neg": 8,
         "count": 5
+      },
+      {
+        "source": "NYT",
+        "pos": 5.15,
+        "neu": 85.13,
+        "neg": 9.73,
+        "count": 4
       },
       {
         "source": "WSJ",
@@ -5503,9 +5517,9 @@
       },
       {
         "source": "Washington Post",
-        "pos": 5.85,
-        "neu": 87.05,
-        "neg": 7.1,
+        "pos": 8.35,
+        "neu": 89.95,
+        "neg": 1.7,
         "count": 4
       },
       {
@@ -5516,18 +5530,11 @@
         "count": 3
       },
       {
-        "source": "NYT",
-        "pos": 8.83,
-        "neu": 76.6,
-        "neg": 14.57,
+        "source": "ABC News",
+        "pos": 7.33,
+        "neu": 85.97,
+        "neg": 6.7,
         "count": 3
-      },
-      {
-        "source": "CBS News",
-        "pos": 5.75,
-        "neu": 73.7,
-        "neg": 20.55,
-        "count": 2
       },
       {
         "source": "Bloomberg",
@@ -5535,50 +5542,50 @@
         "neu": 88,
         "neg": 9,
         "count": 2
-      },
-      {
-        "source": "ABC News",
-        "pos": 11,
-        "neu": 78.95,
-        "neg": 10.05,
-        "count": 2
       }
     ],
     "topicSentiment": [
       {
         "topic": "Campaign / Politics",
-        "pos": 6.51,
-        "neu": 85.16,
-        "neg": 8.33,
-        "count": 12
+        "pos": 6.46,
+        "neu": 86.14,
+        "neg": 7.41,
+        "count": 16
       },
       {
         "topic": "Foreign Policy",
-        "pos": 5.85,
-        "neu": 79.6,
-        "neg": 14.55,
-        "count": 6
+        "pos": 5.16,
+        "neu": 85.27,
+        "neg": 9.57,
+        "count": 7
       },
       {
         "topic": "Policy",
         "pos": 4.33,
-        "neu": 89.97,
-        "neg": 5.7,
-        "count": 4
+        "neu": 91,
+        "neg": 4.67,
+        "count": 3
       },
       {
         "topic": "Economy",
-        "pos": 9.5,
-        "neu": 84.5,
-        "neg": 6,
-        "count": 2
+        "pos": 7.43,
+        "neu": 88.57,
+        "neg": 4,
+        "count": 3
       },
       {
         "topic": "Legal",
-        "pos": 10.3,
-        "neu": 73.85,
-        "neg": 15.85,
+        "pos": 5.1,
+        "neu": 93,
+        "neg": 1.9,
         "count": 2
+      },
+      {
+        "topic": "Public Statements",
+        "pos": 0,
+        "neu": 100,
+        "neg": 0,
+        "count": 1
       }
     ]
   },
@@ -5605,28 +5612,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-11-29T06:55:32.837Z",
+        "label": "2026-11-29T15:07:07.451Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-29T07:55:32.837Z",
+        "label": "2026-11-29T16:07:07.451Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-29T08:55:32.837Z",
+        "label": "2026-11-29T17:07:07.451Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-29T09:55:32.837Z",
+        "label": "2026-11-29T18:07:07.451Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5635,28 +5642,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-11-29T06:55:32.837Z",
+        "label": "2026-11-29T15:07:07.451Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-29T07:55:32.837Z",
+        "label": "2026-11-29T16:07:07.451Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-29T08:55:32.837Z",
+        "label": "2026-11-29T17:07:07.451Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-29T09:55:32.837Z",
+        "label": "2026-11-29T18:07:07.451Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5736,7 +5743,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-11-29T10:55:32.838Z",
+    "generatedAt": "2026-11-29T19:07:07.452Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5857,8 +5864,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 174,
-      "potusArticles": 26,
+      "usaArticles": 178,
+      "potusArticles": 32,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
