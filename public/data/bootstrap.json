@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28T21:25:02.285Z",
+  "generatedAt": "2026-11-29T02:34:17.774Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 172,
-    "potusArticles": 28
+    "usaArticles": 174,
+    "potusArticles": 27
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-11-28T17:25:02.285Z",
+          "label": "2026-11-28T22:34:17.775Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-28T18:25:02.285Z",
+          "label": "2026-11-28T23:34:17.775Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-28T19:25:02.285Z",
+          "label": "2026-11-29T00:34:17.775Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-28T20:25:02.285Z",
+          "label": "2026-11-29T01:34:17.775Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-11-28T17:25:02.285Z",
+          "label": "2026-11-28T22:34:17.775Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-28T18:25:02.285Z",
+          "label": "2026-11-28T23:34:17.775Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-28T19:25:02.285Z",
+          "label": "2026-11-29T00:34:17.775Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-28T20:25:02.285Z",
+          "label": "2026-11-29T01:34:17.775Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,31 +4555,31 @@
       }
     ],
     "sentiment": {
-      "pos": 8.19,
-      "neu": 82.22,
-      "neg": 9.58,
-      "count": 172
+      "pos": 8.6,
+      "neu": 81.13,
+      "neg": 10.27,
+      "count": 174
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 11.56,
-        "neu": 79.93,
-        "neg": 8.51,
-        "count": 41
+        "pos": 12.1,
+        "neu": 79.13,
+        "neg": 8.76,
+        "count": 44
       },
       {
         "source": "Fox News",
-        "pos": 7.7,
-        "neu": 82.3,
-        "neg": 10,
+        "pos": 10.26,
+        "neu": 79.3,
+        "neg": 10.45,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 7.26,
-        "neu": 84.02,
-        "neg": 8.73,
+        "pos": 4.97,
+        "neu": 82.1,
+        "neg": 12.93,
         "count": 26
       },
       {
@@ -4591,24 +4591,24 @@
       },
       {
         "source": "ABC News",
-        "pos": 7.25,
-        "neu": 84.9,
-        "neg": 7.84,
+        "pos": 8.46,
+        "neu": 83.88,
+        "neg": 7.65,
         "count": 20
       },
       {
         "source": "NYT",
-        "pos": 6.69,
-        "neu": 81.35,
-        "neg": 11.97,
+        "pos": 7.17,
+        "neu": 81.91,
+        "neg": 10.92,
         "count": 15
       },
       {
         "source": "Washington Post",
-        "pos": 7.1,
-        "neu": 86.02,
-        "neg": 6.87,
-        "count": 12
+        "pos": 6.86,
+        "neu": 85.64,
+        "neg": 7.5,
+        "count": 11
       },
       {
         "source": "NPR",
@@ -4641,8 +4641,13 @@
         },
         {
           "name": "Utilities",
-          "bias": -7.3,
+          "bias": -13,
           "count": 3
+        },
+        {
+          "name": "Materials",
+          "bias": -12.7,
+          "count": 2
         },
         {
           "name": "Manufacturing",
@@ -4650,9 +4655,9 @@
           "count": 2
         },
         {
-          "name": "Materials",
-          "bias": 4.5,
-          "count": 2
+          "name": "Energy",
+          "bias": 3.29,
+          "count": 12
         },
         {
           "name": "Healthcare",
@@ -4661,18 +4666,13 @@
         },
         {
           "name": "Technology",
-          "bias": -1.47,
-          "count": 134
+          "bias": -1.91,
+          "count": 129
         },
         {
           "name": "Finance",
-          "bias": 1.1,
-          "count": 20
-        },
-        {
-          "name": "Energy",
-          "bias": 0.2,
-          "count": 16
+          "bias": 1.39,
+          "count": 21
         },
         {
           "name": "Real Estate",
@@ -4687,26 +4687,26 @@
           "count": 2
         },
         {
-          "name": "Materials",
-          "bias": 4.5,
-          "count": 2
+          "name": "Energy",
+          "bias": 3.29,
+          "count": 12
         }
       ],
       "neu": [
         {
+          "name": "Healthcare",
+          "bias": -2.06,
+          "count": 7
+        },
+        {
           "name": "Technology",
-          "bias": -1.47,
-          "count": 134
+          "bias": -1.91,
+          "count": 129
         },
         {
           "name": "Finance",
-          "bias": 1.1,
-          "count": 20
-        },
-        {
-          "name": "Energy",
-          "bias": 0.2,
-          "count": 16
+          "bias": 1.39,
+          "count": 21
         }
       ],
       "neg": [
@@ -4717,45 +4717,45 @@
         },
         {
           "name": "Utilities",
-          "bias": -7.3,
+          "bias": -13,
           "count": 3
         },
         {
-          "name": "Healthcare",
-          "bias": -2.06,
-          "count": 7
+          "name": "Materials",
+          "bias": -12.7,
+          "count": 2
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-11-28T17:25:02.287Z",
-          "pos": 8,
-          "neu": 86,
-          "neg": 6,
-          "count": 10
-        },
-        {
-          "label": "2026-11-28T18:25:02.287Z",
-          "pos": 6,
-          "neu": 86,
-          "neg": 9,
+          "label": "2026-11-28T22:34:17.776Z",
+          "pos": 7,
+          "neu": 83,
+          "neg": 10,
           "count": 8
         },
         {
-          "label": "2026-11-28T19:25:02.287Z",
-          "pos": 2,
-          "neu": 84,
-          "neg": 15,
-          "count": 5
+          "label": "2026-11-28T23:34:17.776Z",
+          "pos": 6,
+          "neu": 87,
+          "neg": 7,
+          "count": 4
         },
         {
-          "label": "2026-11-28T20:25:02.287Z",
-          "pos": 7,
+          "label": "2026-11-29T00:34:17.776Z",
+          "pos": 8,
+          "neu": 89,
+          "neg": 3,
+          "count": 4
+        },
+        {
+          "label": "2026-11-29T01:34:17.776Z",
+          "pos": 6,
           "neu": 85,
-          "neg": 9,
-          "count": 17
+          "neg": 10,
+          "count": 16
         }
       ]
     }
@@ -4963,42 +4963,42 @@
         "category": "world"
       },
       {
-        "title": "Democratic Socialists leader says group is willing to work with Trump to pass Medicare for all",
-        "link": "https://www.foxnews.com/media/democratic-socialists-leader-says-group-willing-work-trump-pass-medicare-all",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
+        "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+        "link": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Democratic Socialists of America co-chair Ashik Siddique says the group would work with Donald Trump to pass Medicare for all, funded through taxes.",
+        "description": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-28T19:23:54.000Z",
+        "publishedAt": "2026-11-28T20:20:41.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
+          "negP": 36.3,
+          "neuP": 63.7,
+          "label": "negative",
+          "confidence": 0.93
         },
         "category": "usa"
       },
       {
-        "title": "Melania Trump urges Democratic governors to put 'children above politics' on foster care initiative",
-        "link": "https://www.foxnews.com/politics/melania-trump-urges-democratic-governors-put-children-above-politics-foster-care-initiative",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
+        "title": "Trump’s SNAP Cuts Are Costing Millions of Children Food Stamps",
+        "link": "https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Melania Trump says all Republican governors have backed Fostering the Future Accounts, urging Democratic holdouts to put children above politics.",
+        "description": "Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-28T19:16:35.000Z",
+        "publishedAt": "2026-11-28T10:02:18.000Z",
         "sentiment": {
-          "posP": 11.8,
-          "negP": 0,
-          "neuP": 88.2,
-          "label": "positive",
-          "confidence": 0.51
+          "posP": 5.9,
+          "negP": 23.8,
+          "neuP": 70.3,
+          "label": "negative",
+          "confidence": 0.78
         },
         "category": "usa"
       }
@@ -5205,42 +5205,22 @@
         "category": "world"
       },
       {
-        "title": "Democratic Socialists leader says group is willing to work with Trump to pass Medicare for all",
-        "link": "https://www.foxnews.com/media/democratic-socialists-leader-says-group-willing-work-trump-pass-medicare-all",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
+        "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+        "link": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Democratic Socialists of America co-chair Ashik Siddique says the group would work with Donald Trump to pass Medicare for all, funded through taxes.",
+        "description": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-28T19:23:54.000Z",
+        "publishedAt": "2026-11-28T20:20:41.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Melania Trump urges Democratic governors to put 'children above politics' on foster care initiative",
-        "link": "https://www.foxnews.com/politics/melania-trump-urges-democratic-governors-put-children-above-politics-foster-care-initiative",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Melania Trump says all Republican governors have backed Fostering the Future Accounts, urging Democratic holdouts to put children above politics.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-28T19:16:35.000Z",
-        "sentiment": {
-          "posP": 11.8,
-          "negP": 0,
-          "neuP": 88.2,
-          "label": "positive",
-          "confidence": 0.51
+          "negP": 36.3,
+          "neuP": 63.7,
+          "label": "negative",
+          "confidence": 0.93
         },
         "category": "usa"
       },
@@ -5265,142 +5245,42 @@
         "category": "usa"
       },
       {
-        "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-        "link": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "Trump administration sued over bid to unmask ICE critics, including one who wrote, 'I want to kill ICE'",
+        "link": "https://www.foxnews.com/politics/trump-admin-sued-bid-unmask-ice-critics-including-one-who-wrote-i-want-kill-ice",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
+        "description": "The American Civil Liberties Union sued the Trump administration, alleging grand jury subpoenas in \"Investigation 18\" unmask anonymous ICE critics.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-28T20:20:41.000Z",
+        "publishedAt": "2026-11-28T21:28:33.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 36.3,
-          "neuP": 63.7,
+          "posP": 15.6,
+          "negP": 18.7,
+          "neuP": 65.7,
           "label": "negative",
-          "confidence": 0.93
+          "confidence": 0.36
         },
         "category": "usa"
       },
       {
-        "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
-        "link": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
+        "title": "Putin's war with Ukraine shows no signs of slowing down despite Trump's efforts",
+        "link": "https://www.cbsnews.com/video/putins-war-with-ukraine-shows-no-signs-of-slowing-down-despite-trumps-efforts/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Donald Trump on Thursday deemed the latest gross domestic product revision a mistake, claiming that it should be \"immediately investigated.\"",
+        "description": "Russian President Vladimir Putin's war against Ukraine shows no signs of slowing down, despite President Trump's statement that he requested a stop to military aggression in the hopes of reaching a deal. Aaron Navarro has the details.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-27T15:52:00.000Z",
+        "publishedAt": "2026-11-29T02:00:26.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 20.4,
-          "neuP": 79.6,
+          "posP": 7.5,
+          "negP": 27.1,
+          "neuP": 65.4,
           "label": "negative",
-          "confidence": 0.8
-        },
-        "category": "usa"
-      },
-      {
-        "title": "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
-        "link": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "SpaceX shares jumped in trading Friday after Elon Musk said on X that he would donate shares to American children every year.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-27T18:24:06.000Z",
-        "sentiment": {
-          "posP": 23.6,
-          "negP": 0,
-          "neuP": 76.4,
-          "label": "positive",
-          "confidence": 0.84
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Spain’s election could pull Madrid closer to Trump’s Washington",
-        "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-27T13:00:42.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Zelenskyy questions Trump’s ‘strange’ reference to Putin as a ‘friend’",
-        "link": "https://www.nbcnews.com/world/ukraine/zelenskyy-questions-trumps-strange-reference-putin-friend-rcna611653",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "KYIV, Ukraine — Ukrainian President Volodymyr Zelenskyy expressed frustration with the U.S. stance toward Russian leader Vladimir Putin, in the latest sign of deepening tension between Kyiv and Washington, as new questions emerged about Europe’s future financial commitments to Ukraine.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-28T09:16:01.000Z",
-        "sentiment": {
-          "posP": 2.9,
-          "negP": 10.4,
-          "neuP": 86.7,
-          "label": "negative",
-          "confidence": 0.6
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Zelenskyy urges the US to pressure Putin, calling Trump’s 'my friend' remark strange",
-        "link": "https://abcnews.com/International/wireStory/zelenskyy-urges-us-pressure-putin-calling-trumps-friend-138478386",
-        "source": "ABC News",
-        "sourceDomain": "abcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Ukrainian President Volodymyr Zelenskyy has expressed frustration with the U.S. approach to Russian leader Vladimir Putin",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-27T19:54:13.000Z",
-        "sentiment": {
-          "posP": 9.1,
-          "negP": 20.1,
-          "neuP": 70.8,
-          "label": "negative",
-          "confidence": 0.44
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Republicans rethink tariffs, giving Democrats an opening to challenge Trump",
-        "link": "https://abcnews.com/Business/wireStory/republicans-rethink-tariffs-giving-democrats-opening-challenge-trump-138479009",
-        "source": "ABC News",
-        "sourceDomain": "abcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Democrats are looking to blunt some of President Donald Trump's tariffs as they take control of Congress",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-27T16:10:28.000Z",
-        "sentiment": {
-          "posP": 12.9,
-          "negP": 0,
-          "neuP": 87.1,
-          "label": "positive",
-          "confidence": 0.4
+          "confidence": 0.9
         },
         "category": "usa"
       },
@@ -5483,27 +5363,147 @@
           "confidence": 0
         },
         "category": "usa"
+      },
+      {
+        "title": "Zelenskyy urges the US to pressure Putin, calling Trump’s 'my friend' remark strange",
+        "link": "https://abcnews.com/International/wireStory/zelenskyy-urges-us-pressure-putin-calling-trumps-friend-138478386",
+        "source": "ABC News",
+        "sourceDomain": "abcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Ukrainian President Volodymyr Zelenskyy has expressed frustration with the U.S. approach to Russian leader Vladimir Putin",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-11-27T19:54:13.000Z",
+        "sentiment": {
+          "posP": 9.1,
+          "negP": 20.1,
+          "neuP": 70.8,
+          "label": "negative",
+          "confidence": 0.44
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Republicans rethink tariffs, giving Democrats an opening to challenge Trump",
+        "link": "https://abcnews.com/Business/wireStory/republicans-rethink-tariffs-giving-democrats-opening-challenge-trump-138479009",
+        "source": "ABC News",
+        "sourceDomain": "abcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Democrats are looking to blunt some of President Donald Trump's tariffs as they take control of Congress",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-11-27T16:10:28.000Z",
+        "sentiment": {
+          "posP": 12.9,
+          "negP": 0,
+          "neuP": 87.1,
+          "label": "positive",
+          "confidence": 0.4
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+        "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-11-28T21:25:53.000Z",
+        "sentiment": {
+          "posP": 21.3,
+          "negP": 11.6,
+          "neuP": 67.1,
+          "label": "positive",
+          "confidence": 0.64
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
+        "link": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Donald Trump on Thursday deemed the latest gross domestic product revision a mistake, claiming that it should be \"immediately investigated.\"",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-11-27T15:52:00.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 20.4,
+          "neuP": 79.6,
+          "label": "negative",
+          "confidence": 0.8
+        },
+        "category": "usa"
+      },
+      {
+        "title": "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
+        "link": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "SpaceX shares jumped in trading Friday after Elon Musk said on X that he would donate shares to American children every year.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-11-27T18:24:06.000Z",
+        "sentiment": {
+          "posP": 23.6,
+          "negP": 0,
+          "neuP": 76.4,
+          "label": "positive",
+          "confidence": 0.84
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump officials to speed president’s projects with special meeting before new Congress",
+        "link": "https://www.washingtonpost.com/politics/2026/11/27/white-house-speed-trump-projects-with-special-meeting-ahead-new-congress/",
+        "source": "Washington Post",
+        "sourceDomain": "washingtonpost.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The National Capital Planning Commission will hold a meeting Dec. 31 intended to advance a golf course overhaul and the president’s other redevelopment priorities.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-11-27T20:26:11.000Z",
+        "sentiment": {
+          "posP": 7.6,
+          "negP": 0,
+          "neuP": 92.4,
+          "label": "positive",
+          "confidence": 0.4
+        },
+        "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 5.89,
-      "neu": 85.04,
-      "neg": 9.07,
-      "count": 28
+      "pos": 7.21,
+      "neu": 81.65,
+      "neg": 11.14,
+      "count": 27
     },
     "sourceLeaderboard": [
-      {
-        "source": "NBC News",
-        "pos": 7.9,
-        "neu": 84.34,
-        "neg": 7.76,
-        "count": 5
-      },
       {
         "source": "NYT",
         "pos": 4.72,
         "neu": 77.25,
         "neg": 18.02,
+        "count": 4
+      },
+      {
+        "source": "NBC News",
+        "pos": 14.47,
+        "neu": 75.53,
+        "neg": 10,
         "count": 4
       },
       {
@@ -5529,10 +5529,17 @@
       },
       {
         "source": "Fox News",
-        "pos": 6.93,
-        "neu": 93.07,
-        "neg": 0,
-        "count": 3
+        "pos": 12.3,
+        "neu": 78.35,
+        "neg": 9.35,
+        "count": 2
+      },
+      {
+        "source": "CBS News",
+        "pos": 5.75,
+        "neu": 73.7,
+        "neg": 20.55,
+        "count": 2
       },
       {
         "source": "Bloomberg",
@@ -5552,31 +5559,31 @@
     "topicSentiment": [
       {
         "topic": "Campaign / Politics",
-        "pos": 7.09,
-        "neu": 86.11,
-        "neg": 6.8,
-        "count": 13
+        "pos": 8.47,
+        "neu": 83.19,
+        "neg": 8.33,
+        "count": 12
       },
       {
         "topic": "Policy",
-        "pos": 3.87,
-        "neu": 82.32,
-        "neg": 13.82,
-        "count": 6
+        "pos": 5.54,
+        "neu": 79.94,
+        "neg": 14.51,
+        "count": 7
       },
       {
         "topic": "Foreign Policy",
-        "pos": 5.08,
-        "neu": 83.15,
-        "neg": 11.77,
+        "pos": 5.85,
+        "neu": 79.6,
+        "neg": 14.55,
         "count": 6
       },
       {
         "topic": "Economy",
-        "pos": 6.33,
-        "neu": 89.67,
-        "neg": 4,
-        "count": 3
+        "pos": 9.5,
+        "neu": 84.5,
+        "neg": 6,
+        "count": 2
       }
     ]
   },
@@ -5603,28 +5610,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-11-28T17:25:02.290Z",
+        "label": "2026-11-28T22:34:17.777Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-28T18:25:02.290Z",
+        "label": "2026-11-28T23:34:17.777Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-28T19:25:02.290Z",
+        "label": "2026-11-29T00:34:17.777Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-28T20:25:02.290Z",
+        "label": "2026-11-29T01:34:17.777Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5633,28 +5640,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-11-28T17:25:02.290Z",
+        "label": "2026-11-28T22:34:17.777Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-28T18:25:02.290Z",
+        "label": "2026-11-28T23:34:17.777Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-28T19:25:02.290Z",
+        "label": "2026-11-29T00:34:17.777Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-28T20:25:02.290Z",
+        "label": "2026-11-29T01:34:17.777Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5734,7 +5741,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-11-28T21:25:02.291Z",
+    "generatedAt": "2026-11-29T02:34:17.778Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5855,8 +5862,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 172,
-      "potusArticles": 28,
+      "usaArticles": 174,
+      "potusArticles": 27,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
