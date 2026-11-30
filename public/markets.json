@@ -1,48 +1,44 @@
 {
-  "updatedAt": 1795989666315,
+  "updatedAt": 1796050557733,
   "quotes": [
     {
       "symbol": "^NSEI",
       "pretty": "NSE Nifty",
-      "price": 25607.2,
-      "change": -277.2999999999993,
-      "changePercent": -1.0712974946396465,
+      "price": 26150.55,
+      "change": 543.3499999999985,
+      "changePercent": 2.121864163204093,
       "status": "closed",
-      "updatedAt": 1795989666315
+      "updatedAt": 1796050557733
     },
     {
       "symbol": "GC=F",
       "pretty": "Gold",
-      "price": 3668.5,
-      "change": 0.0,
-      "changePercent": 0.0,
+      "price": 3646.7,
+      "change": -21.800000000000182,
+      "changePercent": -0.5942483303802694,
       "status": "live",
-      "updatedAt": 1795989666315
+      "updatedAt": 1796050557733
     },
     {
       "symbol": "CL=F",
       "pretty": "Crude Oil",
-      "price": 83.08,
-      "change": 0.0,
-      "changePercent": 0.0,
+      "price": 84.06,
+      "change": 0.980000000000004,
+      "changePercent": 1.1795859412614396,
       "status": "live",
-      "updatedAt": 1795989666315
+      "updatedAt": 1796050557733
     },
     {
       "symbol": "USDINR=X",
       "pretty": "USD/INR",
-      "price": 92.98,
-      "change": 0.5450000000000017,
-      "changePercent": 0.589603505165794,
-      "status": "closed",
-      "updatedAt": 1795989666315
+      "price": 92.32,
+      "change": -0.6600000000000108,
+      "changePercent": -0.7098300709830186,
+      "status": "live",
+      "updatedAt": 1796050557733
     }
   ],
   "niftyHistory": [
-    {
-      "timestamp": 1795003200000,
-      "value": 25227.95
-    },
     {
       "timestamp": 1795039200000,
       "value": 25227.95
@@ -134,6 +130,10 @@
     {
       "timestamp": 1795989600000,
       "value": 25607.2
+    },
+    {
+      "timestamp": 1796047200000,
+      "value": 26150.55
     }
   ]
 }
