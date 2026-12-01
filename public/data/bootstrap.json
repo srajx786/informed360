@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T23:17:26.085Z",
+  "generatedAt": "2026-12-01T11:54:29.676Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
     "usaArticles": 187,
-    "potusArticles": 40
+    "potusArticles": 34
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-11-30T19:17:26.085Z",
+          "label": "2026-12-01T07:54:29.677Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-30T20:17:26.085Z",
+          "label": "2026-12-01T08:54:29.677Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-30T21:17:26.085Z",
+          "label": "2026-12-01T09:54:29.677Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-30T22:17:26.085Z",
+          "label": "2026-12-01T10:54:29.677Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-11-30T19:17:26.085Z",
+          "label": "2026-12-01T07:54:29.677Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-30T20:17:26.085Z",
+          "label": "2026-12-01T08:54:29.677Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-30T21:17:26.085Z",
+          "label": "2026-12-01T09:54:29.677Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-11-30T22:17:26.085Z",
+          "label": "2026-12-01T10:54:29.677Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,39 +4555,39 @@
       }
     ],
     "sentiment": {
-      "pos": 8.09,
-      "neu": 82.13,
-      "neg": 9.78,
+      "pos": 7.83,
+      "neu": 81.88,
+      "neg": 10.29,
       "count": 187
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 10.28,
-        "neu": 82.48,
-        "neg": 7.24,
-        "count": 41
+        "pos": 9.2,
+        "neu": 81.35,
+        "neg": 9.45,
+        "count": 40
       },
       {
         "source": "Fox News",
-        "pos": 6.35,
-        "neu": 78.74,
-        "neg": 14.92,
+        "pos": 7.2,
+        "neu": 80.35,
+        "neg": 12.45,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 5.08,
-        "neu": 84.56,
-        "neg": 10.36,
+        "pos": 6.22,
+        "neu": 84.62,
+        "neg": 9.17,
         "count": 26
       },
       {
         "source": "NYT",
-        "pos": 9.32,
-        "neu": 79.58,
-        "neg": 11.1,
-        "count": 22
+        "pos": 6.4,
+        "neu": 80.43,
+        "neg": 13.17,
+        "count": 23
       },
       {
         "source": "WSJ",
@@ -4598,16 +4598,16 @@
       },
       {
         "source": "ABC News",
-        "pos": 10.88,
-        "neu": 83.05,
-        "neg": 6.08,
+        "pos": 11.81,
+        "neu": 82.12,
+        "neg": 6.07,
         "count": 20
       },
       {
         "source": "Washington Post",
-        "pos": 7.82,
-        "neu": 86.44,
-        "neg": 5.74,
+        "pos": 7.38,
+        "neu": 84.28,
+        "neg": 8.34,
         "count": 20
       },
       {
@@ -4641,77 +4641,61 @@
         },
         {
           "name": "Communication",
-          "bias": -6.88,
-          "count": 4
+          "bias": -11.08,
+          "count": 5
         },
         {
-          "name": "Materials",
-          "bias": 6.3,
-          "count": 1
+          "name": "Healthcare",
+          "bias": -11.04,
+          "count": 12
         },
         {
           "name": "Real Estate",
-          "bias": 5.9,
-          "count": 1
-        },
-        {
-          "name": "Manufacturing",
-          "bias": -4.15,
+          "bias": -8.4,
           "count": 2
         },
         {
-          "name": "Healthcare",
-          "bias": 2.54,
-          "count": 7
+          "name": "Manufacturing",
+          "bias": -4.88,
+          "count": 4
         },
         {
           "name": "Energy",
-          "bias": 1.97,
-          "count": 12
+          "bias": -4.34,
+          "count": 14
         },
         {
           "name": "Technology",
-          "bias": -0.97,
-          "count": 135
+          "bias": -2.45,
+          "count": 147
         },
         {
           "name": "Finance",
-          "bias": 0.27,
+          "bias": -1.55,
           "count": 15
-        }
-      ],
-      "pos": [
+        },
         {
           "name": "Materials",
-          "bias": 6.3,
-          "count": 1
-        },
-        {
-          "name": "Real Estate",
-          "bias": 5.9,
-          "count": 1
-        },
-        {
-          "name": "Healthcare",
-          "bias": 2.54,
-          "count": 7
+          "bias": 0.27,
+          "count": 3
         }
       ],
+      "pos": [],
       "neu": [
         {
+          "name": "Real Estate",
+          "bias": -8.4,
+          "count": 2
+        },
+        {
+          "name": "Manufacturing",
+          "bias": -4.88,
+          "count": 4
+        },
+        {
           "name": "Energy",
-          "bias": 1.97,
-          "count": 12
-        },
-        {
-          "name": "Technology",
-          "bias": -0.97,
-          "count": 135
-        },
-        {
-          "name": "Finance",
-          "bias": 0.27,
-          "count": 15
+          "bias": -4.34,
+          "count": 14
         }
       ],
       "neg": [
@@ -4722,45 +4706,45 @@
         },
         {
           "name": "Communication",
-          "bias": -6.88,
-          "count": 4
+          "bias": -11.08,
+          "count": 5
         },
         {
-          "name": "Manufacturing",
-          "bias": -4.15,
-          "count": 2
+          "name": "Healthcare",
+          "bias": -11.04,
+          "count": 12
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-11-30T19:17:26.087Z",
-          "pos": 10,
-          "neu": 84,
-          "neg": 6,
-          "count": 9
+          "label": "2026-12-01T07:54:29.678Z",
+          "pos": 1,
+          "neu": 91,
+          "neg": 7,
+          "count": 5
         },
         {
-          "label": "2026-11-30T20:17:26.087Z",
+          "label": "2026-12-01T08:54:29.678Z",
           "pos": 8,
-          "neu": 81,
-          "neg": 11,
-          "count": 23
-        },
-        {
-          "label": "2026-11-30T21:17:26.087Z",
-          "pos": 8,
-          "neu": 81,
-          "neg": 12,
-          "count": 16
-        },
-        {
-          "label": "2026-11-30T22:17:26.087Z",
-          "pos": 4,
           "neu": 83,
+          "neg": 9,
+          "count": 3
+        },
+        {
+          "label": "2026-12-01T09:54:29.678Z",
+          "pos": 7,
+          "neu": 82,
+          "neg": 11,
+          "count": 29
+        },
+        {
+          "label": "2026-12-01T10:54:29.678Z",
+          "pos": 10,
+          "neu": 78,
           "neg": 12,
-          "count": 22
+          "count": 20
         }
       ]
     }
@@ -4968,42 +4952,42 @@
         "category": "world"
       },
       {
-        "title": "Trump allies clash over hemp crackdown that could yank THC gummies and drinks off shelves",
-        "link": "https://www.foxnews.com/politics/trump-allies-clash-hemp-crackdown-yank-thc-gummies-drinks-shelves",
+        "title": "Congress turns up heat as Huang heads to the Hill with questions swirling over Trump's Nvidia assurances",
+        "link": "https://www.foxnews.com/politics/congress-turns-up-heat-huang-heads-hill-questions-swirling-over-trumps-nvidia-assurances",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Donald Trump faces a GOP split over hemp as Sen. Tim Sheehy warns Montana farmers and veterans using CBD for PTSD could lose access Dec. 11.",
+        "description": "Jensen Huang heads to Capitol Hill this week as House and Senate committees probe alleged Nvidia chip diversion to China and ties to Chinese intelligence.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-30T22:45:21.000Z",
+        "publishedAt": "2026-12-01T11:00:24.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 9.5,
-          "neuP": 90.5,
-          "label": "negative",
-          "confidence": 0.48
+          "posP": 12.1,
+          "negP": 0,
+          "neuP": 87.9,
+          "label": "positive",
+          "confidence": 0.67
         },
         "category": "usa"
       },
       {
-        "title": "New York Knicks reportedly plan to skip White House visit during December trip to Washington",
-        "link": "https://www.foxnews.com/sports/new-york-knicks-reportedly-plan-skip-white-house-visit-december-trip-washington",
+        "title": "Dems accused of putting illegal immigrants first after suing Trump’s HUD over taxpayer-funded housing",
+        "link": "https://www.foxnews.com/politics/dems-accused-putting-illegal-immigrants-first-suing-trumps-hud-taxpayer-funded-housing",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The New York Knicks reportedly will skip the White House during their December trip to face the Washington Wizards, declining to deny the report.",
+        "description": "Gov. Josh Shapiro and Democratic AGs from 22 states and D.C. are suing HUD over Scott Turner's rule ending housing aid for mixed-status households.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-30T21:16:40.000Z",
+        "publishedAt": "2026-12-01T10:00:26.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 5.9,
-          "neuP": 94.1,
+          "negP": 22.7,
+          "neuP": 77.3,
           "label": "negative",
-          "confidence": 0.34
+          "confidence": 0.84
         },
         "category": "usa"
       }
@@ -5210,62 +5194,82 @@
         "category": "world"
       },
       {
-        "title": "Trump allies clash over hemp crackdown that could yank THC gummies and drinks off shelves",
-        "link": "https://www.foxnews.com/politics/trump-allies-clash-hemp-crackdown-yank-thc-gummies-drinks-shelves",
+        "title": "Congress turns up heat as Huang heads to the Hill with questions swirling over Trump's Nvidia assurances",
+        "link": "https://www.foxnews.com/politics/congress-turns-up-heat-huang-heads-hill-questions-swirling-over-trumps-nvidia-assurances",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Donald Trump faces a GOP split over hemp as Sen. Tim Sheehy warns Montana farmers and veterans using CBD for PTSD could lose access Dec. 11.",
+        "description": "Jensen Huang heads to Capitol Hill this week as House and Senate committees probe alleged Nvidia chip diversion to China and ties to Chinese intelligence.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-30T22:45:21.000Z",
+        "publishedAt": "2026-12-01T11:00:24.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 9.5,
-          "neuP": 90.5,
-          "label": "negative",
-          "confidence": 0.48
+          "posP": 12.1,
+          "negP": 0,
+          "neuP": 87.9,
+          "label": "positive",
+          "confidence": 0.67
         },
         "category": "usa"
       },
       {
-        "title": "New York Knicks reportedly plan to skip White House visit during December trip to Washington",
-        "link": "https://www.foxnews.com/sports/new-york-knicks-reportedly-plan-skip-white-house-visit-december-trip-washington",
+        "title": "Dems accused of putting illegal immigrants first after suing Trump’s HUD over taxpayer-funded housing",
+        "link": "https://www.foxnews.com/politics/dems-accused-putting-illegal-immigrants-first-suing-trumps-hud-taxpayer-funded-housing",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The New York Knicks reportedly will skip the White House during their December trip to face the Washington Wizards, declining to deny the report.",
+        "description": "Gov. Josh Shapiro and Democratic AGs from 22 states and D.C. are suing HUD over Scott Turner's rule ending housing aid for mixed-status households.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-30T21:16:40.000Z",
+        "publishedAt": "2026-12-01T10:00:26.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 5.9,
-          "neuP": 94.1,
+          "negP": 22.7,
+          "neuP": 77.3,
           "label": "negative",
-          "confidence": 0.34
+          "confidence": 0.84
         },
         "category": "usa"
       },
       {
-        "title": "Texas college defends 'artistic expression' after display of severed head resembling Trump",
-        "link": "https://www.foxnews.com/media/texas-college-defends-artistic-expression-display-severed-head-resembling-trump",
+        "title": "Stephen Miller calls on Republicans to work nights, weekends to advance GOP priorities before end of year",
+        "link": "https://www.foxnews.com/politics/stephen-miller-calls-republicans-work-nights-weekends-advance-gop-priorities-end-year",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Tarrant County College says artwork of Hindu goddess Kali holding a severed head resembling Donald Trump doesn't represent the school's views.",
+        "description": "White House chief of staff Stephen Miller says Republicans must work nights and weekends to confirm nominees and advance the GOP legislative agenda.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-30T21:00:00.000Z",
+        "publishedAt": "2026-12-01T05:06:58.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 14.3,
-          "neuP": 85.7,
-          "label": "negative",
-          "confidence": 0.61
+          "negP": 0,
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Lawmakers to Grill Jensen Huang Over Affair and Diversion of Chips to China",
+        "link": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The Nvidia chief, who was reinstated at President Trump’s behest, faces bipartisan skepticism about whether his personal conduct risked national security.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-01T10:03:50.000Z",
+        "sentiment": {
+          "posP": 6.4,
+          "negP": 10.5,
+          "neuP": 83.1,
+          "label": "neutral",
+          "confidence": 0.13
         },
         "category": "usa"
       },
@@ -5279,7 +5283,7 @@
         "description": "If confirmed, Eric Ueland would receive a 15-year term leading an oversight agency that has recently uncovered a pattern of White House violations.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-30T23:10:55.000Z",
+        "publishedAt": "2026-11-30T23:25:30.000Z",
         "sentiment": {
           "posP": 0,
           "negP": 10.8,
@@ -5290,246 +5294,219 @@
         "category": "usa"
       },
       {
-        "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism",
-        "link": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
+        "title": "As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It",
+        "link": "https://www.nytimes.com/2026/12/01/world/europe/trump-us-icc-sanctions.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The Trump family is invested in data center and artificial intelligence firms that have partnerships with Nvidia, creating new concerns about conflicts of interest.",
+        "description": "The United States wants major changes to the International Criminal Court. Defenders argue that making concessions to American demands could undermine the global justice system.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-30T16:00:22.000Z",
+        "publishedAt": "2026-12-01T10:00:51.000Z",
         "sentiment": {
-          "posP": 19.9,
-          "negP": 13.2,
-          "neuP": 66.9,
+          "posP": 25.3,
+          "negP": 20.1,
+          "neuP": 54.6,
+          "label": "positive",
+          "confidence": 0.4
+        },
+        "category": "usa"
+      },
+      {
+        "title": "U.S. Military Kills 6 in Latest Caribbean Boat Strike",
+        "link": "https://www.nytimes.com/2026/11/30/us/politics/boat-strike-drugs-caribbean.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The Trump administration has killed at least 250 since its boat strike campaign began last year.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-01T02:09:02.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 35.5,
+          "neuP": 64.5,
+          "label": "negative",
+          "confidence": 0.88
+        },
+        "category": "usa"
+      },
+      {
+        "title": "U.S. military blows up alleged drug-smuggling boat, killing 6 people",
+        "link": "https://www.cbsnews.com/news/us-military-blows-up-alleged-drug-boat-caribbean-6-killed/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "At least 246 people have been killed in boat strikes since the Trump administration began targeting those it calls \"narcoterrorists\" in September 2025.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-01T11:29:00.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 28.2,
+          "neuP": 71.8,
+          "label": "negative",
+          "confidence": 0.91
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump says Iran may have used Musk's Starlink in war: Here's what we know",
+        "link": "https://www.cbsnews.com/video/trump-says-iran-may-have-used-musks-starlink-war-heres-what-we-know/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "A Washington Post report alleges that Iran used Starlink, an internet service run by Elon Musk's SpaceX, to target U.S. forces. Iran's foreign ministry spokesman suggested that its military had used the satellite network, and President Trump said, \"It's possible.\" Musk denied the claims.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-01T04:51:00.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 11,
+          "neuP": 89,
+          "label": "negative",
+          "confidence": 0.78
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump administration names an RFK Jr. ally as temporary FDA head",
+        "link": "https://www.cbsnews.com/news/rfk-jr-names-ally-sara-brenner-fda/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Dr. Sara Brenner becomes acting commissioner of the powerful health regulatory agency, two weeks after President Trump pulled the nomination of Dr. Heidi Overton.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-01T02:01:00.000Z",
+        "sentiment": {
+          "posP": 7.6,
+          "negP": 0,
+          "neuP": 92.4,
           "label": "positive",
           "confidence": 0.42
         },
         "category": "usa"
       },
       {
-        "title": "Challenge to Trump’s R.N.C. Pick Tests His Hold on the G.O.P.",
-        "link": "https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The battle to lead the party after a midterm trouncing is emerging as an early testing ground of whether Republicans are willing to defy President Trump.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-30T18:49:27.000Z",
-        "sentiment": {
-          "posP": 10.1,
-          "negP": 6.6,
-          "neuP": 83.3,
-          "label": "neutral",
-          "confidence": 0.1
-        },
-        "category": "usa"
-      },
-      {
-        "title": "What to know as Trump says it's \"possible\" Iran had Starlink access",
-        "link": "https://www.cbsnews.com/video/what-to-know-as-trump-says-its-possible-iran-had-starlink-access/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "According to reporting that first appeared in the Washington Post, Iran has obtained Starlink communications equipment to wage attacks on U.S. forces. The company is owned by Elon Musk and SpaceX. SpaceX called the reporting false, but President Trump said it's possible Iran has used the technology. CBS News' Nancy Cordes and Aaron MacLean have more.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-30T23:08:37.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 2.8,
-          "neuP": 97.2,
-          "label": "negative",
-          "confidence": 0.24
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Democratic governor on why he signed his children up for Trump Accounts",
-        "link": "https://www.cbsnews.com/video/democratic-governor-why-he-signed-children-up-trump-accounts/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Roughly 70 million children are eligible for Trump Accounts and, according to the White House, the Trump administration auto-enrolled roughly 60 million children into the tax-advantaged savings program in October. Jared Polis, the Democratic governor of Colorado, said he signed his children up and joins CBS News to discuss why.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-30T22:19:38.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Here's how to claim a Trump Account for your child",
-        "link": "https://www.cbsnews.com/news/trump-accounts-unclaimed-michael-dell/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Billionaire Michael Dell urged parents to claim the accounts, which are each seeded with $250 that he and his wife donated.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-30T20:38:51.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Musk denies Iran used Starlink during war, Trump says \"it's possible\"",
-        "link": "https://www.cbsnews.com/video/musk-denies-iran-used-starlink-during-war-trump-says-its-possible/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "An Iranian official suggested Monday that Tehran's military had used SpaceX's Starlink satellite network as the \"lawful spoils of war.\" A story first published Saturday by the Washington Post said the Islamic Republic had used the system to help it target U.S. forces. CBS News' Weijia Jiang reports.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-30T20:02:08.000Z",
-        "sentiment": {
-          "posP": 4.2,
-          "negP": 10.4,
-          "neuP": 85.4,
-          "label": "negative",
-          "confidence": 0.61
-        },
-        "category": "usa"
-      },
-      {
-        "title": "White House debuts hologram Christmas tree",
-        "link": "https://www.cbsnews.com/news/white-house-hologram-christmas-tree-melania-trump/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Melania Trump unveiled the 2026 White House Christmas decorations, with the theme of America in Bloom.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-30T19:58:28.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
-        },
-        "category": "usa"
-      },
-      {
-        "title": "As Trump lauds Spain's election results, what might change?",
-        "link": "https://www.cbsnews.com/news/spain-election-results-trump-israel-reax-what-might-come-next/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Trump, Israel and right-wing leaders praise Spain's election results, as another European nation shifts to the right.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-30T18:01:40.000Z",
-        "sentiment": {
-          "posP": 12.2,
-          "negP": 0,
-          "neuP": 87.8,
-          "label": "positive",
-          "confidence": 0.56
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter",
-        "link": "https://www.nbcnews.com/video/judge-temporarily-halts-execution-of-fort-hood-shooter-274387525554",
+        "title": "Kim Jong Un arrives for first state visit to China, following close behind Trump",
+        "link": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927",
         "source": "NBC News",
         "sourceDomain": "nbcnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "A federal judge has delayed the execution of former Army Maj. Nidal Hasan, who was set to die by firing squad for killing 13 people during a 2009 attack at Fort Hood. The Justice Department has called the decision to delay meritless and argued it would harm families of the victims. NBC News' Courtney Kube reports.",
+        "description": "Kim Jong Un arrived in China for his first ever state visit on Tuesday though two weeks later than President Donald Trump and Russian leader Vladimir Putin hoped.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-30T22:47:53.000Z",
+        "publishedAt": "2026-12-01T06:37:36.000Z",
         "sentiment": {
-          "posP": 3.9,
-          "negP": 30.3,
-          "neuP": 65.8,
-          "label": "negative",
-          "confidence": 0.97
+          "posP": 6,
+          "negP": 0,
+          "neuP": 94,
+          "label": "positive",
+          "confidence": 0.38
         },
         "category": "usa"
       },
       {
-        "title": "Trump-backed Gaza peacekeepers get a green light from Israel after delays",
-        "link": "https://www.nbcnews.com/world/gaza/israel-approves-pilot-peacekeepers-gaza-key-step-trump-plan-growing-us-rcna610378",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
+        "title": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
+        "link": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Israel has authorized the initial deployment of foreign peacekeepers into the Gaza Strip following weeks of mounting public pressure from the U.S.-backed Board of Peace to push ahead with a treaty the Trump administration negotiated more than a year ago.",
+        "description": "From U.S. President Donald Trump resigning to humans not being allowed to drive on the road, Saxo Bank laid out its most outrageous 2027 predictions on Monday.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-30T17:25:00.000Z",
+        "publishedAt": "2026-12-01T11:53:11.000Z",
         "sentiment": {
-          "posP": 15.8,
-          "negP": 4,
-          "neuP": 80.2,
-          "label": "positive",
+          "posP": 0,
+          "negP": 16.8,
+          "neuP": 83.2,
+          "label": "negative",
           "confidence": 0.76
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+        "link": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-11-30T22:00:35.000Z",
+        "sentiment": {
+          "posP": 20.4,
+          "negP": 4.3,
+          "neuP": 75.3,
+          "label": "positive",
+          "confidence": 0.75
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+        "link": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial’s WLFI token tumbled more than 50%.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-11-30T15:26:52.000Z",
+        "sentiment": {
+          "posP": 15.9,
+          "negP": 0,
+          "neuP": 84.1,
+          "label": "positive",
+          "confidence": 0.78
         },
         "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 6.36,
-      "neu": 86.15,
-      "neg": 7.49,
-      "count": 40
+      "pos": 6.55,
+      "neu": 84.46,
+      "neg": 8.99,
+      "count": 34
     },
     "sourceLeaderboard": [
       {
-        "source": "NBC News",
-        "pos": 12.26,
-        "neu": 77.83,
-        "neg": 9.91,
-        "count": 8
-      },
-      {
-        "source": "CBS News",
-        "pos": 2.91,
-        "neu": 93.2,
-        "neg": 3.89,
-        "count": 7
-      },
-      {
         "source": "NYT",
-        "pos": 8.6,
-        "neu": 82.88,
-        "neg": 8.52,
-        "count": 5
+        "pos": 7.45,
+        "neu": 77.73,
+        "neg": 14.82,
+        "count": 6
       },
       {
-        "source": "Washington Post",
-        "pos": 9.52,
-        "neu": 85.7,
-        "neg": 4.78,
+        "source": "NBC News",
+        "pos": 11.06,
+        "neu": 83.12,
+        "neg": 5.82,
         "count": 5
       },
       {
         "source": "Fox News",
-        "pos": 2.25,
-        "neu": 90.33,
-        "neg": 7.43,
+        "pos": 5.28,
+        "neu": 89.05,
+        "neg": 5.67,
+        "count": 4
+      },
+      {
+        "source": "CBS News",
+        "pos": 2.9,
+        "neu": 83.8,
+        "neg": 13.3,
         "count": 4
       },
       {
@@ -5537,6 +5514,13 @@
         "pos": 4.83,
         "neu": 85.3,
         "neg": 9.88,
+        "count": 4
+      },
+      {
+        "source": "Washington Post",
+        "pos": 11.15,
+        "neu": 84.58,
+        "neg": 4.28,
         "count": 4
       },
       {
@@ -5555,54 +5539,47 @@
       },
       {
         "source": "ABC News",
-        "pos": 0,
-        "neu": 91.85,
-        "neg": 8.15,
+        "pos": 4.5,
+        "neu": 88.35,
+        "neg": 7.15,
         "count": 2
       }
     ],
     "topicSentiment": [
       {
         "topic": "Campaign / Politics",
-        "pos": 7.64,
-        "neu": 85.23,
-        "neg": 7.13,
-        "count": 23
-      },
-      {
-        "topic": "Policy",
-        "pos": 4.11,
-        "neu": 91.33,
-        "neg": 4.56,
-        "count": 7
+        "pos": 8.4,
+        "neu": 84.3,
+        "neg": 7.3,
+        "count": 13
       },
       {
         "topic": "Foreign Policy",
-        "pos": 4.5,
-        "neu": 87.68,
-        "neg": 7.82,
-        "count": 6
+        "pos": 4.78,
+        "neu": 88.38,
+        "neg": 6.84,
+        "count": 9
+      },
+      {
+        "topic": "Policy",
+        "pos": 3.73,
+        "neu": 85.17,
+        "neg": 11.1,
+        "count": 7
       },
       {
         "topic": "Economy",
-        "pos": 9.5,
-        "neu": 84.5,
-        "neg": 6,
-        "count": 2
-      },
-      {
-        "topic": "Public Statements",
-        "pos": 0,
-        "neu": 85.7,
-        "neg": 14.3,
-        "count": 1
+        "pos": 6.33,
+        "neu": 84.07,
+        "neg": 9.6,
+        "count": 3
       },
       {
         "topic": "Legal",
-        "pos": 3.9,
-        "neu": 65.8,
-        "neg": 30.3,
-        "count": 1
+        "pos": 12.65,
+        "neu": 65.95,
+        "neg": 21.4,
+        "count": 2
       }
     ]
   },
@@ -5629,28 +5606,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-11-30T19:17:26.089Z",
+        "label": "2026-12-01T07:54:29.681Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-30T20:17:26.089Z",
+        "label": "2026-12-01T08:54:29.681Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-30T21:17:26.089Z",
+        "label": "2026-12-01T09:54:29.681Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-30T22:17:26.089Z",
+        "label": "2026-12-01T10:54:29.681Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5659,28 +5636,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-11-30T19:17:26.089Z",
+        "label": "2026-12-01T07:54:29.681Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-30T20:17:26.089Z",
+        "label": "2026-12-01T08:54:29.681Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-30T21:17:26.089Z",
+        "label": "2026-12-01T09:54:29.681Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-11-30T22:17:26.089Z",
+        "label": "2026-12-01T10:54:29.681Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5760,7 +5737,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-11-30T23:17:26.089Z",
+    "generatedAt": "2026-12-01T11:54:29.681Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5882,7 +5859,7 @@
       "articles": 120,
       "latestNews": 36,
       "usaArticles": 187,
-      "potusArticles": 40,
+      "potusArticles": 34,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
