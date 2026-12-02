@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T11:54:29.676Z",
+  "generatedAt": "2026-12-02T10:40:38.758Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 187,
-    "potusArticles": 34
+    "usaArticles": 191,
+    "potusArticles": 36
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-01T07:54:29.677Z",
+          "label": "2026-12-02T06:40:38.758Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-01T08:54:29.677Z",
+          "label": "2026-12-02T07:40:38.758Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-01T09:54:29.677Z",
+          "label": "2026-12-02T08:40:38.758Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-01T10:54:29.677Z",
+          "label": "2026-12-02T09:40:38.758Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-01T07:54:29.677Z",
+          "label": "2026-12-02T06:40:38.758Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-01T08:54:29.677Z",
+          "label": "2026-12-02T07:40:38.758Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-01T09:54:29.677Z",
+          "label": "2026-12-02T08:40:38.758Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-01T10:54:29.677Z",
+          "label": "2026-12-02T09:40:38.758Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,39 +4555,39 @@
       }
     ],
     "sentiment": {
-      "pos": 7.83,
-      "neu": 81.88,
-      "neg": 10.29,
-      "count": 187
+      "pos": 8.31,
+      "neu": 82.15,
+      "neg": 9.54,
+      "count": 191
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 9.2,
-        "neu": 81.35,
-        "neg": 9.45,
-        "count": 40
+        "pos": 8.35,
+        "neu": 83.95,
+        "neg": 7.71,
+        "count": 43
       },
       {
         "source": "Fox News",
-        "pos": 7.2,
-        "neu": 80.35,
-        "neg": 12.45,
+        "pos": 10.3,
+        "neu": 73.03,
+        "neg": 16.67,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 6.22,
-        "neu": 84.62,
-        "neg": 9.17,
+        "pos": 6.7,
+        "neu": 83.8,
+        "neg": 9.5,
         "count": 26
       },
       {
         "source": "NYT",
-        "pos": 6.4,
-        "neu": 80.43,
-        "neg": 13.17,
-        "count": 23
+        "pos": 7.44,
+        "neu": 85.4,
+        "neg": 7.16,
+        "count": 24
       },
       {
         "source": "WSJ",
@@ -4598,16 +4598,16 @@
       },
       {
         "source": "ABC News",
-        "pos": 11.81,
-        "neu": 82.12,
-        "neg": 6.07,
+        "pos": 10.38,
+        "neu": 81.97,
+        "neg": 7.65,
         "count": 20
       },
       {
         "source": "Washington Post",
-        "pos": 7.38,
-        "neu": 84.28,
-        "neg": 8.34,
+        "pos": 9.25,
+        "neu": 86.22,
+        "neg": 4.54,
         "count": 20
       },
       {
@@ -4635,116 +4635,122 @@
     "industryLeaderboard": {
       "rows": [
         {
-          "name": "Utilities",
-          "bias": -17,
-          "count": 1
-        },
-        {
-          "name": "Communication",
-          "bias": -11.08,
-          "count": 5
-        },
-        {
           "name": "Healthcare",
-          "bias": -11.04,
-          "count": 12
-        },
-        {
-          "name": "Real Estate",
-          "bias": -8.4,
-          "count": 2
-        },
-        {
-          "name": "Manufacturing",
-          "bias": -4.88,
-          "count": 4
-        },
-        {
-          "name": "Energy",
-          "bias": -4.34,
-          "count": 14
-        },
-        {
-          "name": "Technology",
-          "bias": -2.45,
-          "count": 147
-        },
-        {
-          "name": "Finance",
-          "bias": -1.55,
+          "bias": -10.15,
           "count": 15
         },
         {
-          "name": "Materials",
-          "bias": 0.27,
-          "count": 3
-        }
-      ],
-      "pos": [],
-      "neu": [
+          "name": "Manufacturing",
+          "bias": -8.8,
+          "count": 1
+        },
         {
           "name": "Real Estate",
-          "bias": -8.4,
+          "bias": -8.75,
           "count": 2
         },
         {
-          "name": "Manufacturing",
-          "bias": -4.88,
+          "name": "Energy",
+          "bias": 6.21,
+          "count": 14
+        },
+        {
+          "name": "Communication",
+          "bias": -6.05,
+          "count": 2
+        },
+        {
+          "name": "Finance",
+          "bias": -4.7,
+          "count": 19
+        },
+        {
+          "name": "Utilities",
+          "bias": -4.6,
           "count": 4
         },
         {
+          "name": "Technology",
+          "bias": -1.11,
+          "count": 156
+        },
+        {
+          "name": "Materials",
+          "bias": -0.85,
+          "count": 2
+        }
+      ],
+      "pos": [
+        {
           "name": "Energy",
-          "bias": -4.34,
+          "bias": 6.21,
           "count": 14
+        }
+      ],
+      "neu": [
+        {
+          "name": "Communication",
+          "bias": -6.05,
+          "count": 2
+        },
+        {
+          "name": "Finance",
+          "bias": -4.7,
+          "count": 19
+        },
+        {
+          "name": "Utilities",
+          "bias": -4.6,
+          "count": 4
         }
       ],
       "neg": [
         {
-          "name": "Utilities",
-          "bias": -17,
+          "name": "Healthcare",
+          "bias": -10.15,
+          "count": 15
+        },
+        {
+          "name": "Manufacturing",
+          "bias": -8.8,
           "count": 1
         },
         {
-          "name": "Communication",
-          "bias": -11.08,
-          "count": 5
-        },
-        {
-          "name": "Healthcare",
-          "bias": -11.04,
-          "count": 12
+          "name": "Real Estate",
+          "bias": -8.75,
+          "count": 2
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-01T07:54:29.678Z",
-          "pos": 1,
-          "neu": 91,
-          "neg": 7,
-          "count": 5
-        },
-        {
-          "label": "2026-12-01T08:54:29.678Z",
-          "pos": 8,
+          "label": "2026-12-02T06:40:38.760Z",
+          "pos": 2,
           "neu": 83,
-          "neg": 9,
-          "count": 3
+          "neg": 15,
+          "count": 2
         },
         {
-          "label": "2026-12-01T09:54:29.678Z",
-          "pos": 7,
-          "neu": 82,
-          "neg": 11,
-          "count": 29
+          "label": "2026-12-02T07:40:38.760Z",
+          "pos": 11,
+          "neu": 70,
+          "neg": 19,
+          "count": 4
         },
         {
-          "label": "2026-12-01T10:54:29.678Z",
+          "label": "2026-12-02T08:40:38.760Z",
           "pos": 10,
-          "neu": 78,
-          "neg": 12,
-          "count": 20
+          "neu": 83,
+          "neg": 7,
+          "count": 7
+        },
+        {
+          "label": "2026-12-02T09:40:38.760Z",
+          "pos": 12,
+          "neu": 80,
+          "neg": 9,
+          "count": 9
         }
       ]
     }
@@ -4952,42 +4958,42 @@
         "category": "world"
       },
       {
-        "title": "Congress turns up heat as Huang heads to the Hill with questions swirling over Trump's Nvidia assurances",
-        "link": "https://www.foxnews.com/politics/congress-turns-up-heat-huang-heads-hill-questions-swirling-over-trumps-nvidia-assurances",
+        "title": "Ilhan Omar predicts Trump's 'low quality' renovation projects will 'demolish' themselves",
+        "link": "https://www.foxnews.com/politics/ilhan-omar-predicts-trumps-low-quality-renovation-projects-demolish-themselves",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Jensen Huang heads to Capitol Hill this week as House and Senate committees probe alleged Nvidia chip diversion to China and ties to Chinese intelligence.",
+        "description": "Rep. Ilhan Omar said President Donald Trump's monuments are \"low quality\" and will \"demolish themselves,\" as Democrats criticize the projects as a waste of taxpayer money.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-01T11:00:24.000Z",
+        "publishedAt": "2026-12-02T03:03:14.000Z",
         "sentiment": {
-          "posP": 12.1,
-          "negP": 0,
-          "neuP": 87.9,
-          "label": "positive",
-          "confidence": 0.67
+          "posP": 0,
+          "negP": 23.1,
+          "neuP": 76.9,
+          "label": "negative",
+          "confidence": 0.82
         },
         "category": "usa"
       },
       {
-        "title": "Dems accused of putting illegal immigrants first after suing Trump’s HUD over taxpayer-funded housing",
-        "link": "https://www.foxnews.com/politics/dems-accused-putting-illegal-immigrants-first-suing-trumps-hud-taxpayer-funded-housing",
+        "title": "Trump scores major bipartisan win as Congress passes sweeping energy and jobs bill",
+        "link": "https://www.foxnews.com/politics/trump-scores-major-bipartisan-win-congress-passes-sweeping-energy-jobs-bill",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Gov. Josh Shapiro and Democratic AGs from 22 states and D.C. are suing HUD over Scott Turner's rule ending housing aid for mixed-status households.",
+        "description": "President Donald Trump claims a major bipartisan win as the energy bill heads to his desk, promising lower electric bills and faster permits.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-01T10:00:26.000Z",
+        "publishedAt": "2026-12-02T02:55:12.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 22.7,
-          "neuP": 77.3,
-          "label": "negative",
-          "confidence": 0.84
+          "posP": 31.7,
+          "negP": 4.8,
+          "neuP": 63.5,
+          "label": "positive",
+          "confidence": 0.91
         },
         "category": "usa"
       }
@@ -5194,319 +5200,319 @@
         "category": "world"
       },
       {
-        "title": "Congress turns up heat as Huang heads to the Hill with questions swirling over Trump's Nvidia assurances",
-        "link": "https://www.foxnews.com/politics/congress-turns-up-heat-huang-heads-hill-questions-swirling-over-trumps-nvidia-assurances",
+        "title": "Ilhan Omar predicts Trump's 'low quality' renovation projects will 'demolish' themselves",
+        "link": "https://www.foxnews.com/politics/ilhan-omar-predicts-trumps-low-quality-renovation-projects-demolish-themselves",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Jensen Huang heads to Capitol Hill this week as House and Senate committees probe alleged Nvidia chip diversion to China and ties to Chinese intelligence.",
+        "description": "Rep. Ilhan Omar said President Donald Trump's monuments are \"low quality\" and will \"demolish themselves,\" as Democrats criticize the projects as a waste of taxpayer money.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-01T11:00:24.000Z",
-        "sentiment": {
-          "posP": 12.1,
-          "negP": 0,
-          "neuP": 87.9,
-          "label": "positive",
-          "confidence": 0.67
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Dems accused of putting illegal immigrants first after suing Trump’s HUD over taxpayer-funded housing",
-        "link": "https://www.foxnews.com/politics/dems-accused-putting-illegal-immigrants-first-suing-trumps-hud-taxpayer-funded-housing",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Gov. Josh Shapiro and Democratic AGs from 22 states and D.C. are suing HUD over Scott Turner's rule ending housing aid for mixed-status households.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-01T10:00:26.000Z",
+        "publishedAt": "2026-12-02T03:03:14.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 22.7,
-          "neuP": 77.3,
+          "negP": 23.1,
+          "neuP": 76.9,
           "label": "negative",
-          "confidence": 0.84
+          "confidence": 0.82
         },
         "category": "usa"
       },
       {
-        "title": "Stephen Miller calls on Republicans to work nights, weekends to advance GOP priorities before end of year",
-        "link": "https://www.foxnews.com/politics/stephen-miller-calls-republicans-work-nights-weekends-advance-gop-priorities-end-year",
+        "title": "Trump scores major bipartisan win as Congress passes sweeping energy and jobs bill",
+        "link": "https://www.foxnews.com/politics/trump-scores-major-bipartisan-win-congress-passes-sweeping-energy-jobs-bill",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "White House chief of staff Stephen Miller says Republicans must work nights and weekends to confirm nominees and advance the GOP legislative agenda.",
+        "description": "President Donald Trump claims a major bipartisan win as the energy bill heads to his desk, promising lower electric bills and faster permits.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-01T05:06:58.000Z",
+        "publishedAt": "2026-12-02T02:55:12.000Z",
+        "sentiment": {
+          "posP": 31.7,
+          "negP": 4.8,
+          "neuP": 63.5,
+          "label": "positive",
+          "confidence": 0.91
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Appeals court rejects BBC's bid to dismiss Trump's $10B lawsuit, paving the way toward trial",
+        "link": "https://www.foxnews.com/media/appeals-court-rejects-bbc-bid-dismiss-trump-10b-lawsuit-paving-way-trial",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The 11th Circuit Court of Appeals denied the BBC's effort to toss President Donald Trump's $10 billion defamation suit against the British broadcaster.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-02T01:49:34.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 0,
-          "neuP": 100,
+          "negP": 18.6,
+          "neuP": 81.4,
+          "label": "negative",
+          "confidence": 0.79
+        },
+        "category": "usa"
+      },
+      {
+        "title": "White House Confirms Lutnick Will Testify, Reversing Earlier Refusal",
+        "link": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The administration said Commerce Secretary Howard Lutnick would appear before the Senate Banking Committee, after lawmakers said earlier that he had refused.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-02T03:51:04.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 6.8,
+          "neuP": 93.2,
+          "label": "negative",
+          "confidence": 0.3
+        },
+        "category": "usa"
+      },
+      {
+        "title": "House Passes BAAJA Permitting Bill, Sending to Trump to Sign",
+        "link": "https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The far-reaching bill, the biggest rewrite of environmental laws in a generation, was the target of intense lobbying. President Trump is expected to sign it.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-01T23:51:35.000Z",
+        "sentiment": {
+          "posP": 3.8,
+          "negP": 3.8,
+          "neuP": 92.4,
           "label": "neutral",
           "confidence": 0
         },
         "category": "usa"
       },
       {
-        "title": "Lawmakers to Grill Jensen Huang Over Affair and Diversion of Chips to China",
-        "link": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The Nvidia chief, who was reinstated at President Trump’s behest, faces bipartisan skepticism about whether his personal conduct risked national security.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-01T10:03:50.000Z",
-        "sentiment": {
-          "posP": 6.4,
-          "negP": 10.5,
-          "neuP": 83.1,
-          "label": "neutral",
-          "confidence": 0.13
-        },
-        "category": "usa"
-      },
-      {
-        "title": "A White House Ally Could Soon Assume Watchdog Role",
-        "link": "https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "If confirmed, Eric Ueland would receive a 15-year term leading an oversight agency that has recently uncovered a pattern of White House violations.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-30T23:25:30.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 10.8,
-          "neuP": 89.2,
-          "label": "negative",
-          "confidence": 0.53
-        },
-        "category": "usa"
-      },
-      {
-        "title": "As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It",
-        "link": "https://www.nytimes.com/2026/12/01/world/europe/trump-us-icc-sanctions.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The United States wants major changes to the International Criminal Court. Defenders argue that making concessions to American demands could undermine the global justice system.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-01T10:00:51.000Z",
-        "sentiment": {
-          "posP": 25.3,
-          "negP": 20.1,
-          "neuP": 54.6,
-          "label": "positive",
-          "confidence": 0.4
-        },
-        "category": "usa"
-      },
-      {
-        "title": "U.S. Military Kills 6 in Latest Caribbean Boat Strike",
-        "link": "https://www.nytimes.com/2026/11/30/us/politics/boat-strike-drugs-caribbean.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The Trump administration has killed at least 250 since its boat strike campaign began last year.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-01T02:09:02.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 35.5,
-          "neuP": 64.5,
-          "label": "negative",
-          "confidence": 0.88
-        },
-        "category": "usa"
-      },
-      {
-        "title": "U.S. military blows up alleged drug-smuggling boat, killing 6 people",
-        "link": "https://www.cbsnews.com/news/us-military-blows-up-alleged-drug-boat-caribbean-6-killed/",
+        "title": "Trump says U.S. doesn't need a deal with Iran to end the war",
+        "link": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
         "source": "CBS News",
         "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "At least 246 people have been killed in boat strikes since the Trump administration began targeting those it calls \"narcoterrorists\" in September 2025.",
+        "description": "President Trump says he's no longer looking to make a deal with Iran to end the war, but Tehran says it will \"not remain in the same position.\"",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-01T11:29:00.000Z",
+        "publishedAt": "2026-12-02T10:06:26.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 28.2,
-          "neuP": 71.8,
+          "negP": 15.3,
+          "neuP": 84.7,
           "label": "negative",
-          "confidence": 0.91
+          "confidence": 0.67
         },
         "category": "usa"
       },
       {
-        "title": "Trump says Iran may have used Musk's Starlink in war: Here's what we know",
-        "link": "https://www.cbsnews.com/video/trump-says-iran-may-have-used-musks-starlink-war-heres-what-we-know/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "A Washington Post report alleges that Iran used Starlink, an internet service run by Elon Musk's SpaceX, to target U.S. forces. Iran's foreign ministry spokesman suggested that its military had used the satellite network, and President Trump said, \"It's possible.\" Musk denied the claims.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-01T04:51:00.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 11,
-          "neuP": 89,
-          "label": "negative",
-          "confidence": 0.78
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump administration names an RFK Jr. ally as temporary FDA head",
-        "link": "https://www.cbsnews.com/news/rfk-jr-names-ally-sara-brenner-fda/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Dr. Sara Brenner becomes acting commissioner of the powerful health regulatory agency, two weeks after President Trump pulled the nomination of Dr. Heidi Overton.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-01T02:01:00.000Z",
-        "sentiment": {
-          "posP": 7.6,
-          "negP": 0,
-          "neuP": 92.4,
-          "label": "positive",
-          "confidence": 0.42
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Kim Jong Un arrives for first state visit to China, following close behind Trump",
-        "link": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927",
+        "title": "White House says Howard Lutnick to testify after subpoena threat from GOP senator",
+        "link": "https://www.nbcnews.com/politics/trump-administration/howard-lutnick-no-longer-expected-testify-senate-nvidia-chips-rcna612250",
         "source": "NBC News",
         "sourceDomain": "nbcnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Kim Jong Un arrived in China for his first ever state visit on Tuesday though two weeks later than President Donald Trump and Russian leader Vladimir Putin hoped.",
+        "description": "Senate Banking Committee Chair Tim Scott had threatened to subpoena the commerce secretary after he appeared to back out of a Dec. 10 hearing on Nvidia chips.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-01T06:37:36.000Z",
-        "sentiment": {
-          "posP": 6,
-          "negP": 0,
-          "neuP": 94,
-          "label": "positive",
-          "confidence": 0.38
-        },
-        "category": "usa"
-      },
-      {
-        "title": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
-        "link": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "From U.S. President Donald Trump resigning to humans not being allowed to drive on the road, Saxo Bank laid out its most outrageous 2027 predictions on Monday.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-01T11:53:11.000Z",
+        "publishedAt": "2026-12-01T21:30:43.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 16.8,
-          "neuP": 83.2,
+          "negP": 14.7,
+          "neuP": 85.3,
           "label": "negative",
-          "confidence": 0.76
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
-        "link": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-11-30T22:00:35.000Z",
-        "sentiment": {
-          "posP": 20.4,
-          "negP": 4.3,
-          "neuP": 75.3,
-          "label": "positive",
           "confidence": 0.75
         },
         "category": "usa"
       },
       {
-        "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
-        "link": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+        "title": "House passes major bill to make it easier to build energy projects, sending it to Trump",
+        "link": "https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The House voted to pass a sweeping overhaul of permitting rules aimed at simplifying the process of building energy and infrastructure projects.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-01T22:56:25.000Z",
+        "sentiment": {
+          "posP": 17.1,
+          "negP": 0,
+          "neuP": 82.9,
+          "label": "positive",
+          "confidence": 0.72
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Spain’s right triumphs, cheering Trump and sending shock waves across Europe",
+        "link": "https://www.nbcnews.com/world/spain/spain-election-win-right-trump-europe-pp-vox-sanchez-rcna611928",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Hailed by the White House and the global right, the triumph of conservative and far-right parties in Spain’s elections sent shock waves across Europe on Monday.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-11-30T11:02:37.000Z",
+        "sentiment": {
+          "posP": 28.5,
+          "negP": 10.6,
+          "neuP": 60.9,
+          "label": "positive",
+          "confidence": 0.83
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+        "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
         "source": "CNBC",
         "sourceDomain": "cnbc.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial’s WLFI token tumbled more than 50%.",
+        "description": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-11-30T15:26:52.000Z",
+        "publishedAt": "2026-12-01T19:57:38.000Z",
         "sentiment": {
-          "posP": 15.9,
-          "negP": 0,
-          "neuP": 84.1,
+          "posP": 6,
+          "negP": 3.4,
+          "neuP": 90.6,
           "label": "positive",
-          "confidence": 0.78
+          "confidence": 0.28
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump Account 'Invest America Fund' will allow donors to pool funds",
+        "link": "https://www.cnbc.com/2026/12/01/trump-account-invest-america-fund.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "A new \"Invest America Fund\" will let donors pledge smaller amounts, which will be pooled and distributed to eligible Trump Account holders.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-01T23:49:38.000Z",
+        "sentiment": {
+          "posP": 5.8,
+          "negP": 0,
+          "neuP": 94.2,
+          "label": "positive",
+          "confidence": 0.23
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+        "link": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The introduction comes weeks after a report said the Trump administration was looking at requiring companies to disclose use of Chinese generative models.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-01T17:45:01.000Z",
+        "sentiment": {
+          "posP": 5.1,
+          "negP": 4.8,
+          "neuP": 90.1,
+          "label": "neutral",
+          "confidence": 0.03
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Iran live updates: Trump says US 'not looking' for agreement with Iran",
+        "link": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913",
+        "source": "ABC News",
+        "sourceDomain": "abcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Donald Trump announced \"major combat operations\" against Iran on Feb. 28.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-01T19:18:02.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 18.6,
+          "neuP": 81.4,
+          "label": "negative",
+          "confidence": 0.62
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump Says Colombia Will Accept Deportees, Ending Tariff Standoff",
+        "link": "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497",
+        "source": "WSJ",
+        "sourceDomain": "wsj.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The president has made immigration an early priority to start second term, with ICE making more than 900 arrests Sunday.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2025-01-27T03:59:00.000Z",
+        "sentiment": {
+          "posP": 7.9,
+          "negP": 9.7,
+          "neuP": 82.4,
+          "label": "neutral",
+          "confidence": 0.14
         },
         "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 6.55,
-      "neu": 84.46,
-      "neg": 8.99,
-      "count": 34
+      "pos": 7.22,
+      "neu": 85.16,
+      "neg": 7.61,
+      "count": 36
     },
     "sourceLeaderboard": [
       {
-        "source": "NYT",
-        "pos": 7.45,
-        "neu": 77.73,
-        "neg": 14.82,
-        "count": 6
+        "source": "Washington Post",
+        "pos": 9.63,
+        "neu": 86.47,
+        "neg": 3.9,
+        "count": 9
       },
       {
         "source": "NBC News",
-        "pos": 11.06,
-        "neu": 83.12,
-        "neg": 5.82,
-        "count": 5
+        "pos": 10.79,
+        "neu": 83.29,
+        "neg": 5.93,
+        "count": 7
       },
       {
-        "source": "Fox News",
-        "pos": 5.28,
-        "neu": 89.05,
-        "neg": 5.67,
+        "source": "NYT",
+        "pos": 4.2,
+        "neu": 90.15,
+        "neg": 5.65,
         "count": 4
       },
       {
-        "source": "CBS News",
-        "pos": 2.9,
-        "neu": 83.8,
-        "neg": 13.3,
+        "source": "Fox News",
+        "pos": 10.18,
+        "neu": 78.2,
+        "neg": 11.63,
         "count": 4
       },
       {
@@ -5517,13 +5523,6 @@
         "count": 4
       },
       {
-        "source": "Washington Post",
-        "pos": 11.15,
-        "neu": 84.58,
-        "neg": 4.28,
-        "count": 4
-      },
-      {
         "source": "NPR",
         "pos": 3.67,
         "neu": 88.67,
@@ -5531,54 +5530,54 @@
         "count": 3
       },
       {
+        "source": "CBS News",
+        "pos": 2,
+        "neu": 83.35,
+        "neg": 14.65,
+        "count": 2
+      },
+      {
         "source": "Bloomberg",
         "pos": 3,
         "neu": 88,
         "neg": 9,
         "count": 2
-      },
-      {
-        "source": "ABC News",
-        "pos": 4.5,
-        "neu": 88.35,
-        "neg": 7.15,
-        "count": 2
       }
     ],
     "topicSentiment": [
       {
-        "topic": "Campaign / Politics",
-        "pos": 8.4,
-        "neu": 84.3,
-        "neg": 7.3,
-        "count": 13
-      },
-      {
-        "topic": "Foreign Policy",
-        "pos": 4.78,
-        "neu": 88.38,
-        "neg": 6.84,
-        "count": 9
-      },
-      {
         "topic": "Policy",
-        "pos": 3.73,
-        "neu": 85.17,
-        "neg": 11.1,
-        "count": 7
+        "pos": 7.73,
+        "neu": 86.72,
+        "neg": 5.55,
+        "count": 12
+      },
+      {
+        "topic": "Campaign / Politics",
+        "pos": 7.73,
+        "neu": 83.83,
+        "neg": 8.45,
+        "count": 11
       },
       {
         "topic": "Economy",
-        "pos": 6.33,
-        "neu": 84.07,
-        "neg": 9.6,
-        "count": 3
+        "pos": 8.93,
+        "neu": 84.65,
+        "neg": 6.42,
+        "count": 6
       },
       {
-        "topic": "Legal",
-        "pos": 12.65,
-        "neu": 65.95,
-        "neg": 21.4,
+        "topic": "Foreign Policy",
+        "pos": 3.7,
+        "neu": 85.34,
+        "neg": 10.96,
+        "count": 5
+      },
+      {
+        "topic": "Public Statements",
+        "pos": 5.05,
+        "neu": 84.3,
+        "neg": 10.65,
         "count": 2
       }
     ]
@@ -5606,28 +5605,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-01T07:54:29.681Z",
+        "label": "2026-12-02T06:40:38.763Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-01T08:54:29.681Z",
+        "label": "2026-12-02T07:40:38.763Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-01T09:54:29.681Z",
+        "label": "2026-12-02T08:40:38.763Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-01T10:54:29.681Z",
+        "label": "2026-12-02T09:40:38.763Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5636,28 +5635,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-01T07:54:29.681Z",
+        "label": "2026-12-02T06:40:38.763Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-01T08:54:29.681Z",
+        "label": "2026-12-02T07:40:38.763Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-01T09:54:29.681Z",
+        "label": "2026-12-02T08:40:38.763Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-01T10:54:29.681Z",
+        "label": "2026-12-02T09:40:38.763Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5737,7 +5736,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-01T11:54:29.681Z",
+    "generatedAt": "2026-12-02T10:40:38.764Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5858,8 +5857,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 187,
-      "potusArticles": 34,
+      "usaArticles": 191,
+      "potusArticles": 36,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
