@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T17:04:50.093Z",
+  "generatedAt": "2026-12-04T23:49:44.689Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 190,
-    "potusArticles": 46
+    "usaArticles": 188,
+    "potusArticles": 50
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-04T13:04:50.093Z",
+          "label": "2026-12-04T19:49:44.690Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-04T14:04:50.093Z",
+          "label": "2026-12-04T20:49:44.690Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-04T15:04:50.093Z",
+          "label": "2026-12-04T21:49:44.690Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-04T16:04:50.093Z",
+          "label": "2026-12-04T22:49:44.690Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-04T13:04:50.093Z",
+          "label": "2026-12-04T19:49:44.690Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-04T14:04:50.093Z",
+          "label": "2026-12-04T20:49:44.690Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-04T15:04:50.093Z",
+          "label": "2026-12-04T21:49:44.690Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-04T16:04:50.093Z",
+          "label": "2026-12-04T22:49:44.690Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,39 +4555,32 @@
       }
     ],
     "sentiment": {
-      "pos": 7.05,
-      "neu": 83.61,
-      "neg": 9.34,
-      "count": 190
+      "pos": 8.96,
+      "neu": 82.16,
+      "neg": 8.88,
+      "count": 188
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 7.6,
-        "neu": 83.17,
-        "neg": 9.24,
-        "count": 42
+        "pos": 9.65,
+        "neu": 83.03,
+        "neg": 7.33,
+        "count": 44
       },
       {
         "source": "Fox News",
-        "pos": 8.01,
-        "neu": 83.02,
-        "neg": 8.98,
+        "pos": 11.72,
+        "neu": 79.23,
+        "neg": 9.05,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 3.82,
-        "neu": 85.62,
-        "neg": 10.57,
+        "pos": 7.03,
+        "neu": 82.44,
+        "neg": 10.53,
         "count": 26
-      },
-      {
-        "source": "NYT",
-        "pos": 7.17,
-        "neu": 84.43,
-        "neg": 8.4,
-        "count": 24
       },
       {
         "source": "WSJ",
@@ -4597,17 +4590,24 @@
         "count": 20
       },
       {
+        "source": "NYT",
+        "pos": 9.03,
+        "neu": 83.89,
+        "neg": 7.08,
+        "count": 20
+      },
+      {
         "source": "ABC News",
-        "pos": 10.25,
-        "neu": 82.55,
-        "neg": 7.2,
+        "pos": 11.74,
+        "neu": 81.9,
+        "neg": 6.36,
         "count": 20
       },
       {
         "source": "Washington Post",
-        "pos": 6.01,
-        "neu": 87.02,
-        "neg": 6.98,
+        "pos": 7.09,
+        "neu": 84.13,
+        "neg": 8.79,
         "count": 20
       },
       {
@@ -4640,73 +4640,73 @@
           "count": 1
         },
         {
-          "name": "Energy",
-          "bias": 8.57,
-          "count": 7
+          "name": "Manufacturing",
+          "bias": -11.45,
+          "count": 2
         },
         {
           "name": "Communication",
-          "bias": -8.55,
+          "bias": -10.85,
           "count": 2
-        },
-        {
-          "name": "Finance",
-          "bias": -4.34,
-          "count": 27
         },
         {
           "name": "Real Estate",
-          "bias": 4.1,
-          "count": 3
+          "bias": 9.35,
+          "count": 2
         },
         {
-          "name": "Technology",
-          "bias": -3.24,
-          "count": 141
+          "name": "Energy",
+          "bias": 8.1,
+          "count": 12
         },
         {
           "name": "Healthcare",
-          "bias": -3.16,
+          "bias": -2.98,
           "count": 9
         },
         {
-          "name": "Manufacturing",
-          "bias": -1.77,
+          "name": "Materials",
+          "bias": -2.67,
           "count": 3
         },
         {
-          "name": "Materials",
-          "bias": 0,
-          "count": 2
+          "name": "Finance",
+          "bias": -1.99,
+          "count": 17
+        },
+        {
+          "name": "Technology",
+          "bias": 0.5,
+          "count": 142
         }
       ],
       "pos": [
         {
-          "name": "Energy",
-          "bias": 8.57,
-          "count": 7
+          "name": "Real Estate",
+          "bias": 9.35,
+          "count": 2
         },
         {
-          "name": "Real Estate",
-          "bias": 4.1,
-          "count": 3
+          "name": "Energy",
+          "bias": 8.1,
+          "count": 12
         }
       ],
       "neu": [
         {
-          "name": "Technology",
-          "bias": -3.24,
-          "count": 141
-        },
-        {
           "name": "Healthcare",
-          "bias": -3.16,
+          "bias": -2.98,
           "count": 9
         },
         {
-          "name": "Manufacturing",
-          "bias": -1.77,
+          "name": "Materials",
+          "bias": -2.67,
           "count": 3
+        },
+        {
+          "name": "Finance",
+          "bias": -1.99,
+          "count": 17
         }
       ],
       "neg": [
@@ -4716,46 +4716,46 @@
           "count": 1
         },
         {
-          "name": "Communication",
-          "bias": -8.55,
+          "name": "Manufacturing",
+          "bias": -11.45,
           "count": 2
         },
         {
-          "name": "Finance",
-          "bias": -4.34,
-          "count": 27
+          "name": "Communication",
+          "bias": -10.85,
+          "count": 2
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-04T13:04:50.094Z",
-          "pos": 6,
-          "neu": 81,
-          "neg": 13,
-          "count": 10
-        },
-        {
-          "label": "2026-12-04T14:04:50.094Z",
-          "pos": 6,
-          "neu": 86,
+          "label": "2026-12-04T19:49:44.693Z",
+          "pos": 10,
+          "neu": 83,
           "neg": 7,
-          "count": 13
+          "count": 16
         },
         {
-          "label": "2026-12-04T15:04:50.094Z",
-          "pos": 7,
-          "neu": 87,
-          "neg": 6,
-          "count": 24
+          "label": "2026-12-04T20:49:44.693Z",
+          "pos": 8,
+          "neu": 83,
+          "neg": 9,
+          "count": 21
         },
         {
-          "label": "2026-12-04T16:04:50.094Z",
-          "pos": 6,
-          "neu": 84,
-          "neg": 11,
-          "count": 27
+          "label": "2026-12-04T21:49:44.693Z",
+          "pos": 10,
+          "neu": 82,
+          "neg": 7,
+          "count": 26
+        },
+        {
+          "label": "2026-12-04T22:49:44.693Z",
+          "pos": 9,
+          "neu": 83,
+          "neg": 8,
+          "count": 18
         }
       ]
     }
@@ -4963,42 +4963,42 @@
         "category": "world"
       },
       {
-        "title": "Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals",
-        "link": "https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "Wrestling matches and 'Lion King' moments take center stage in Trump nominee's confirmation fight",
+        "link": "https://www.foxnews.com/politics/wrestling-matches-lion-king-moments-take-center-stage-trump-nominees-confirmation-fight",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The second son of President Trump joins his older brother by entering the venture capital industry, creating new conflict-of-interest questions.",
+        "description": "The ABA rated Texas Supreme Court Justice James Sullivan \"Not Qualified\" over his judicial temperament, citing an altercation and drinking allegations.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-04T16:04:11.000Z",
+        "publishedAt": "2026-12-04T21:21:23.000Z",
         "sentiment": {
-          "posP": 21.1,
-          "negP": 0,
-          "neuP": 78.9,
+          "posP": 16.8,
+          "negP": 6.3,
+          "neuP": 76.9,
           "label": "positive",
-          "confidence": 0.76
+          "confidence": 0.66
         },
         "category": "usa"
       },
       {
-        "title": "Siding With D.C. and Virginia, Judge Keeps Trump’s Triumphal Arch on Hold",
-        "link": "https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html",
+        "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
+        "link": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Construction had been temporarily halted in parallel cases in two districts, with Democrats poised to scrutinize the project further after taking control of Congress.",
+        "description": "The prison sentence was a stunning fall for John Bolton, a hawkish foreign policy expert who clashed with the president as national security adviser in the first Trump administration.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-04T15:30:39.000Z",
+        "publishedAt": "2026-12-04T22:57:27.000Z",
         "sentiment": {
-          "posP": 12.8,
-          "negP": 0,
-          "neuP": 87.2,
+          "posP": 14.8,
+          "negP": 10.3,
+          "neuP": 74.9,
           "label": "positive",
-          "confidence": 0.61
+          "confidence": 0.23
         },
         "category": "usa"
       }
@@ -5205,22 +5205,62 @@
         "category": "world"
       },
       {
-        "title": "Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals",
-        "link": "https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html",
+        "title": "Wrestling matches and 'Lion King' moments take center stage in Trump nominee's confirmation fight",
+        "link": "https://www.foxnews.com/politics/wrestling-matches-lion-king-moments-take-center-stage-trump-nominees-confirmation-fight",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The ABA rated Texas Supreme Court Justice James Sullivan \"Not Qualified\" over his judicial temperament, citing an altercation and drinking allegations.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-04T21:21:23.000Z",
+        "sentiment": {
+          "posP": 16.8,
+          "negP": 6.3,
+          "neuP": 76.9,
+          "label": "positive",
+          "confidence": 0.66
+        },
+        "category": "usa"
+      },
+      {
+        "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
+        "link": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The second son of President Trump joins his older brother by entering the venture capital industry, creating new conflict-of-interest questions.",
+        "description": "The prison sentence was a stunning fall for John Bolton, a hawkish foreign policy expert who clashed with the president as national security adviser in the first Trump administration.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-04T16:04:11.000Z",
+        "publishedAt": "2026-12-04T22:57:27.000Z",
         "sentiment": {
-          "posP": 21.1,
-          "negP": 0,
-          "neuP": 78.9,
+          "posP": 14.8,
+          "negP": 10.3,
+          "neuP": 74.9,
           "label": "positive",
-          "confidence": 0.76
+          "confidence": 0.23
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Judge Allows Closure of Kennedy Center for Trump’s Renovation Plan",
+        "link": "https://www.nytimes.com/2026/12/04/arts/kennedy-center-closure-renovation-allowed.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The center says shuttering the center’s main building is the best way to make necessary repairs. The president suggested they would not begin until his efforts were recognized.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-04T20:52:45.000Z",
+        "sentiment": {
+          "posP": 10.2,
+          "negP": 0,
+          "neuP": 89.8,
+          "label": "positive",
+          "confidence": 0.64
         },
         "category": "usa"
       },
@@ -5234,7 +5274,7 @@
         "description": "Construction had been temporarily halted in parallel cases in two districts, with Democrats poised to scrutinize the project further after taking control of Congress.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-04T15:30:39.000Z",
+        "publishedAt": "2026-12-04T20:45:37.000Z",
         "sentiment": {
           "posP": 12.8,
           "negP": 0,
@@ -5245,42 +5285,42 @@
         "category": "usa"
       },
       {
-        "title": "Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses",
-        "link": "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
+        "title": "Trump Administration Vows to Save John Wayne’s Name in Airport Standoff",
+        "link": "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The president’s group, MAGA Inc., had just $3.5 million left as of late last month, new filings showed, as he enters the lame-duck phase of his second term.",
+        "description": "President Trump blasted as “cancel culture” a vote by Orange County leaders to remove the film star’s name from the California airport.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-04T11:43:06.000Z",
+        "publishedAt": "2026-12-04T22:40:33.000Z",
         "sentiment": {
-          "posP": 8.6,
-          "negP": 5.9,
-          "neuP": 85.5,
+          "posP": 9.4,
+          "negP": 0,
+          "neuP": 90.6,
           "label": "positive",
-          "confidence": 0.3
+          "confidence": 0.49
         },
         "category": "usa"
       },
       {
-        "title": "Who Is Using ‘Super Intelligence,’ Trump’s Preferred A.I. Term?",
-        "link": "https://www.nytimes.com/2026/12/04/technology/trump-super-intelligence-use.html",
+        "title": "How Trump and Kennedy Have Overruled F.D.A. Scientists on Product Safety",
+        "link": "https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "An analysis of corporate filings, transcripts and social media posts shows the term is not being widely used.",
+        "description": "The actions represent an unusual level of interference in an agency that is supposed to be nonpolitical and driven by science.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-04T10:02:41.000Z",
+        "publishedAt": "2026-12-04T17:26:04.000Z",
         "sentiment": {
-          "posP": 0,
+          "posP": 8.3,
           "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
+          "neuP": 91.7,
+          "label": "positive",
+          "confidence": 0.42
         },
         "category": "usa"
       },
@@ -5294,7 +5334,7 @@
         "description": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-04T16:53:42.000Z",
+        "publishedAt": "2026-12-04T23:35:04.000Z",
         "sentiment": {
           "posP": 0,
           "negP": 23.1,
@@ -5305,219 +5345,186 @@
         "category": "usa"
       },
       {
-        "title": "Trump reacts to Jensen Huang's testimony as lawmakers accuse AI giant of lying",
-        "link": "https://www.cbsnews.com/video/trump-reacts-to-jensen-huangs-testimony-as-lawmakers-accuse-ai-giant-of-lying/",
+        "title": "Trump pardons singer Billie Holiday, golfer Stephen Ames",
+        "link": "https://www.cbsnews.com/news/trump-pardons-billie-holiday-stephen-ames-clemency/",
         "source": "CBS News",
         "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Trump still thinks Jensen Huang is the best option to run Nvidia, despite his performance at a Senate Banking Committee hearing, where he gave contradictory testimony about China's access to AI chips.",
+        "description": "President Trump granted clemency to dozens of people this week, including a posthumous pardon for jazz singer Billie Holiday and a pardon for professional golfer Stephen Ames.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-04T16:51:00.000Z",
+        "publishedAt": "2026-12-04T22:17:00.000Z",
         "sentiment": {
-          "posP": 8,
-          "negP": 14.4,
-          "neuP": 77.6,
-          "label": "negative",
-          "confidence": 0.34
-        },
-        "category": "usa"
-      },
-      {
-        "title": "President Donald Trump weighs in on MLB lockout: ‘We’re going to have to let them fight’",
-        "link": "https://www.foxnews.com/outkick-sports/president-donald-trump-weighs-mlb-lockout-going-let-them-fight",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Donald Trump says he'll stay out of the Major League Baseball lockout, telling reporters sometimes you have to let owners and players fight.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-04T16:46:18.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 6.3,
-          "neuP": 93.7,
-          "label": "negative",
-          "confidence": 0.38
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump gets in dig at reporter while defending Jensen Huang",
-        "link": "https://www.foxnews.com/politics/trump-gets-dig-reporter-defending-jensen-huang",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Donald Trump clashed with a reporter on Friday while defending Nvidia CEO Jensen Huang's testimony to the Senate Banking Committee.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-04T15:54:12.000Z",
-        "sentiment": {
-          "posP": 0,
+          "posP": 34.5,
           "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
+          "neuP": 65.5,
+          "label": "positive",
+          "confidence": 0.9
         },
         "category": "usa"
       },
       {
-        "title": "Hunter Biden accuses Trump administration of 'genocide' over dismantling of USAID programs",
-        "link": "https://www.foxnews.com/media/hunter-biden-accuses-trump-administration-genocide-dismantling-usaid-programs",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
+        "title": "Bolton sentenced to 6 months in prison and supervised release",
+        "link": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Former President Joe Biden's son Hunter Biden claimed on MS NOW Thursday that the Trump administration's dismantling of USAID funding amounts to \"genocide.\"",
+        "description": "John Bolton, a former Trump national security adviser, was sentenced Friday after pleading guilty to retaining classified information. Prosecutors had asked for a five-year prison term.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-04T15:46:45.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 6.6,
-          "neuP": 93.4,
-          "label": "negative",
-          "confidence": 0.34
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump Says Colombia Will Accept Deportees, Ending Tariff Standoff",
-        "link": "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The president has made immigration an early priority to start second term, with ICE making more than 900 arrests Sunday.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2025-01-27T03:59:00.000Z",
-        "sentiment": {
-          "posP": 7.9,
-          "negP": 9.7,
-          "neuP": 82.4,
-          "label": "neutral",
-          "confidence": 0.14
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump Says He Wants to 'Clean Out' Gaza, Send Refugees to Egypt and Jordan",
-        "link": "https://www.wsj.com/articles/trump-says-he-wants-to-clean-out-gaza-send-refugees-to-egypt-and-jordan-d90beccc",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The president, calling the heavily bombed enclave “a demolition site,” proposed relocating Palestinians temporarily or long-term, a move rejected by Arab countries since the war began.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2025-01-26T23:30:00.000Z",
+        "publishedAt": "2026-12-04T19:22:00.000Z",
         "sentiment": {
           "posP": 5.9,
-          "negP": 15.7,
-          "neuP": 78.4,
+          "negP": 28.3,
+          "neuP": 65.8,
           "label": "negative",
-          "confidence": 0.67
+          "confidence": 0.8
         },
         "category": "usa"
       },
       {
-        "title": "Beijing Signals Readiness to Talk to Trump's Team, Even Old Foes",
-        "link": "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
+        "title": "Former national security adviser John Bolton sentenced to six months in prison",
+        "link": "https://www.nbcnews.com/now/video/former-national-security-adviser-john-bolton-sentenced-to-six-months-in-prison-274674245540",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The Chinese foreign minister spoke by phone with Marco Rubio, the new secretary of state who has been a critic of Beijing.",
+        "description": "President Trump's former national security adviser John Bolton has been sentenced to six months in prison and ordered to pay a fine of more than $2 million, after he pleaded guilty in June to mishandling classified information.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2025-01-25T00:58:00.000Z",
+        "publishedAt": "2026-12-04T19:26:33.000Z",
         "sentiment": {
-          "posP": 5.5,
-          "negP": 14.1,
-          "neuP": 80.4,
+          "posP": 11.3,
+          "negP": 22.2,
+          "neuP": 66.5,
           "label": "negative",
-          "confidence": 0.48
+          "confidence": 0.66
         },
         "category": "usa"
       },
       {
-        "title": "Canada Is Becoming a Fentanyl Exporter, and a Target for Trump",
-        "link": "https://www.wsj.com/articles/canada-fentanyl-increase-organized-crime-00886863",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
+        "title": "Jensen Huang lost his security clearance and is ‘unlikely’ to get it back, Trump official says",
+        "link": "https://www.nbcnews.com/politics/national-security/jensen-huang-lost-security-clearance-unlikely-get-back-chris-wright-rcna612905",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The drug is increasingly manufactured in and trafficked from the U.S.’s northern neighbor, though the numbers remain small compared with Mexico.",
+        "description": "Energy Secretary Chris Wright said “no one’s made a request” to reinstate the NVIDIA CEO’s clearance, which gave him access to national security projects.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2025-01-24T22:56:00.000Z",
+        "publishedAt": "2026-12-04T23:12:44.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Former Trump adviser John Bolton to be sentenced over handling of classified info",
-        "link": "https://abcnews.com/US/former-trump-adviser-john-bolton-sentenced-handling-classified/story?id=138644253",
-        "source": "ABC News",
-        "sourceDomain": "abcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Trump's former national security adviser, John Bolton, is set to be sentenced Friday over his conviction for unlawful retention of classified information.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-04T14:33:50.000Z",
-        "sentiment": {
-          "posP": 6.4,
-          "negP": 5.9,
-          "neuP": 87.7,
+          "posP": 15.6,
+          "negP": 5.2,
+          "neuP": 79.2,
           "label": "positive",
-          "confidence": 0.3
+          "confidence": 0.56
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Republicans seek rare distance from Trump on Jensen Huang: From the Politics Desk",
+        "link": "https://www.nbcnews.com/politics/politics-news/republicans-seek-rare-distance-trump-jensen-huang-politics-desk-rcna612894",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Welcome to From the Politics Desk, a daily newsletter that brings you the NBC News Politics team’s latest reporting and analysis from the White House, Capitol Hill and the campaign trail.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-04T22:00:00.000Z",
+        "sentiment": {
+          "posP": 6.7,
+          "negP": 0,
+          "neuP": 93.3,
+          "label": "positive",
+          "confidence": 0.46
+        },
+        "category": "usa"
+      },
+      {
+        "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+        "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-04T20:44:17.000Z",
+        "sentiment": {
+          "posP": 9,
+          "negP": 16,
+          "neuP": 75,
+          "label": "negative",
+          "confidence": 0.53
+        },
+        "category": "usa"
+      },
+      {
+        "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+        "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-04T22:03:36.000Z",
+        "sentiment": {
+          "posP": 6.5,
+          "negP": 0,
+          "neuP": 93.5,
+          "label": "positive",
+          "confidence": 0.27
         },
         "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 6.65,
-      "neu": 86.27,
-      "neg": 7.08,
-      "count": 46
+      "pos": 8.15,
+      "neu": 83.89,
+      "neg": 7.96,
+      "count": 50
     },
     "sourceLeaderboard": [
       {
         "source": "Washington Post",
-        "pos": 7.07,
-        "neu": 86.94,
-        "neg": 5.99,
-        "count": 17
+        "pos": 6.74,
+        "neu": 84.23,
+        "neg": 9.03,
+        "count": 16
       },
       {
         "source": "NYT",
-        "pos": 9.25,
-        "neu": 87.77,
-        "neg": 2.98,
-        "count": 6
+        "pos": 9.79,
+        "neu": 87.03,
+        "neg": 3.19,
+        "count": 7
       },
       {
         "source": "NBC News",
-        "pos": 7.38,
-        "neu": 83.5,
-        "neg": 9.12,
+        "pos": 8.87,
+        "neu": 83.09,
+        "neg": 8.04,
+        "count": 7
+      },
+      {
+        "source": "ABC News",
+        "pos": 12.54,
+        "neu": 82.9,
+        "neg": 4.56,
         "count": 5
       },
       {
-        "source": "Fox News",
-        "pos": 2.25,
-        "neu": 94.53,
-        "neg": 3.22,
+        "source": "CBS News",
+        "pos": 11.1,
+        "neu": 72.55,
+        "neg": 16.35,
         "count": 4
       },
       {
@@ -5535,11 +5542,11 @@
         "count": 3
       },
       {
-        "source": "CBS News",
-        "pos": 4,
-        "neu": 78.83,
-        "neg": 17.17,
-        "count": 3
+        "source": "Fox News",
+        "pos": 12.9,
+        "neu": 83.95,
+        "neg": 3.15,
+        "count": 2
       },
       {
         "source": "Bloomberg",
@@ -5547,50 +5554,43 @@
         "neu": 88,
         "neg": 9,
         "count": 2
-      },
-      {
-        "source": "ABC News",
-        "pos": 17.9,
-        "neu": 74.25,
-        "neg": 7.85,
-        "count": 2
       }
     ],
     "topicSentiment": [
       {
         "topic": "Campaign / Politics",
-        "pos": 7.4,
-        "neu": 84.15,
-        "neg": 8.45,
+        "pos": 7.92,
+        "neu": 79.8,
+        "neg": 12.28,
         "count": 21
       },
       {
         "topic": "Policy",
-        "pos": 4.75,
-        "neu": 90.48,
-        "neg": 4.76,
-        "count": 11
-      },
-      {
-        "topic": "Foreign Policy",
-        "pos": 4.42,
-        "neu": 85.68,
-        "neg": 9.9,
-        "count": 6
-      },
-      {
-        "topic": "Economy",
-        "pos": 9.27,
-        "neu": 84.97,
-        "neg": 5.77,
-        "count": 3
+        "pos": 8.42,
+        "neu": 87.81,
+        "neg": 3.77,
+        "count": 14
       },
       {
         "topic": "Legal",
-        "pos": 5.87,
-        "neu": 89.57,
-        "neg": 4.57,
-        "count": 3
+        "pos": 9.93,
+        "neu": 85.93,
+        "neg": 4.13,
+        "count": 6
+      },
+      {
+        "topic": "Foreign Policy",
+        "pos": 3.7,
+        "neu": 87.3,
+        "neg": 9,
+        "count": 5
+      },
+      {
+        "topic": "Economy",
+        "pos": 9.5,
+        "neu": 84.5,
+        "neg": 6,
+        "count": 2
       },
       {
         "topic": "Public Statements",
@@ -5624,28 +5624,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-04T13:04:50.096Z",
+        "label": "2026-12-04T19:49:44.696Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-04T14:04:50.096Z",
+        "label": "2026-12-04T20:49:44.696Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-04T15:04:50.096Z",
+        "label": "2026-12-04T21:49:44.696Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-04T16:04:50.096Z",
+        "label": "2026-12-04T22:49:44.696Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5654,28 +5654,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-04T13:04:50.096Z",
+        "label": "2026-12-04T19:49:44.696Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-04T14:04:50.096Z",
+        "label": "2026-12-04T20:49:44.696Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-04T15:04:50.096Z",
+        "label": "2026-12-04T21:49:44.696Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-04T16:04:50.096Z",
+        "label": "2026-12-04T22:49:44.696Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5755,7 +5755,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T17:04:50.097Z",
+    "generatedAt": "2026-12-04T23:49:44.696Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5876,8 +5876,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 190,
-      "potusArticles": 46,
+      "usaArticles": 188,
+      "potusArticles": 50,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
