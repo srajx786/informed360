@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T04:45:46.269Z",
+  "generatedAt": "2026-12-05T13:50:30.769Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 187,
-    "potusArticles": 56
+    "usaArticles": 185,
+    "potusArticles": 50
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-05T00:45:46.269Z",
+          "label": "2026-12-05T09:50:30.769Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-05T01:45:46.269Z",
+          "label": "2026-12-05T10:50:30.769Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-05T02:45:46.269Z",
+          "label": "2026-12-05T11:50:30.769Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-05T03:45:46.269Z",
+          "label": "2026-12-05T12:50:30.769Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-05T00:45:46.270Z",
+          "label": "2026-12-05T09:50:30.769Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-05T01:45:46.270Z",
+          "label": "2026-12-05T10:50:30.769Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-05T02:45:46.270Z",
+          "label": "2026-12-05T11:50:30.769Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-05T03:45:46.270Z",
+          "label": "2026-12-05T12:50:30.769Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,31 +4555,31 @@
       }
     ],
     "sentiment": {
-      "pos": 7.77,
-      "neu": 83.25,
-      "neg": 8.98,
-      "count": 187
+      "pos": 7.89,
+      "neu": 81.96,
+      "neg": 10.16,
+      "count": 185
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 8.38,
-        "neu": 84.81,
-        "neg": 6.82,
-        "count": 43
+        "pos": 8.12,
+        "neu": 85.24,
+        "neg": 6.64,
+        "count": 42
       },
       {
         "source": "Fox News",
-        "pos": 9.19,
-        "neu": 81.12,
-        "neg": 9.69,
+        "pos": 9.92,
+        "neu": 76.1,
+        "neg": 13.98,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 5.55,
-        "neu": 84.95,
-        "neg": 9.51,
+        "pos": 5.24,
+        "neu": 81.03,
+        "neg": 13.73,
         "count": 26
       },
       {
@@ -4590,25 +4590,25 @@
         "count": 20
       },
       {
-        "source": "NYT",
-        "pos": 6.39,
-        "neu": 82.42,
-        "neg": 11.19,
-        "count": 20
-      },
-      {
         "source": "ABC News",
-        "pos": 11.18,
-        "neu": 84.3,
-        "neg": 4.51,
+        "pos": 11.08,
+        "neu": 84.94,
+        "neg": 3.98,
         "count": 20
       },
       {
         "source": "Washington Post",
-        "pos": 7.15,
-        "neu": 83.94,
-        "neg": 8.91,
+        "pos": 6.32,
+        "neu": 84.06,
+        "neg": 9.62,
         "count": 20
+      },
+      {
+        "source": "NYT",
+        "pos": 8.43,
+        "neu": 80.34,
+        "neg": 11.23,
+        "count": 19
       },
       {
         "source": "NPR",
@@ -4635,19 +4635,19 @@
     "industryLeaderboard": {
       "rows": [
         {
-          "name": "Communication",
-          "bias": -7.95,
-          "count": 6
-        },
-        {
-          "name": "Utilities",
-          "bias": -7.65,
+          "name": "Manufacturing",
+          "bias": -19,
           "count": 2
         },
         {
-          "name": "Manufacturing",
-          "bias": -6.06,
-          "count": 5
+          "name": "Utilities",
+          "bias": -17,
+          "count": 1
+        },
+        {
+          "name": "Materials",
+          "bias": -13.27,
+          "count": 3
         },
         {
           "name": "Real Estate",
@@ -4655,29 +4655,29 @@
           "count": 1
         },
         {
-          "name": "Energy",
-          "bias": 4.42,
-          "count": 9
-        },
-        {
-          "name": "Finance",
-          "bias": -2.23,
-          "count": 18
+          "name": "Communication",
+          "bias": -5.8,
+          "count": 2
         },
         {
           "name": "Healthcare",
-          "bias": -1.47,
+          "bias": -3.2,
           "count": 10
         },
         {
-          "name": "Technology",
-          "bias": -0.82,
-          "count": 140
+          "name": "Energy",
+          "bias": 1.8,
+          "count": 8
         },
         {
-          "name": "Materials",
-          "bias": 0,
-          "count": 2
+          "name": "Technology",
+          "bias": -1.39,
+          "count": 137
+        },
+        {
+          "name": "Finance",
+          "bias": -1.23,
+          "count": 13
         }
       ],
       "pos": [
@@ -4685,77 +4685,72 @@
           "name": "Real Estate",
           "bias": 5.9,
           "count": 1
-        },
-        {
-          "name": "Energy",
-          "bias": 4.42,
-          "count": 9
         }
       ],
       "neu": [
         {
-          "name": "Finance",
-          "bias": -2.23,
-          "count": 18
+          "name": "Communication",
+          "bias": -5.8,
+          "count": 2
         },
         {
           "name": "Healthcare",
-          "bias": -1.47,
+          "bias": -3.2,
           "count": 10
         },
         {
-          "name": "Technology",
-          "bias": -0.82,
-          "count": 140
+          "name": "Energy",
+          "bias": 1.8,
+          "count": 8
         }
       ],
       "neg": [
         {
-          "name": "Communication",
-          "bias": -7.95,
-          "count": 6
-        },
-        {
-          "name": "Utilities",
-          "bias": -7.65,
+          "name": "Manufacturing",
+          "bias": -19,
           "count": 2
         },
         {
-          "name": "Manufacturing",
-          "bias": -6.06,
-          "count": 5
+          "name": "Utilities",
+          "bias": -17,
+          "count": 1
+        },
+        {
+          "name": "Materials",
+          "bias": -13.27,
+          "count": 3
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-05T00:45:46.271Z",
-          "pos": 7,
-          "neu": 85,
-          "neg": 8,
-          "count": 15
-        },
-        {
-          "label": "2026-12-05T01:45:46.271Z",
-          "pos": 9,
-          "neu": 83,
-          "neg": 7,
-          "count": 18
-        },
-        {
-          "label": "2026-12-05T02:45:46.271Z",
-          "pos": 3,
-          "neu": 83,
+          "label": "2026-12-05T09:50:30.770Z",
+          "pos": 4,
+          "neu": 82,
           "neg": 14,
-          "count": 5
+          "count": 8
         },
         {
-          "label": "2026-12-05T03:45:46.271Z",
-          "pos": 5,
-          "neu": 88,
-          "neg": 6,
-          "count": 13
+          "label": "2026-12-05T10:50:30.770Z",
+          "pos": 13,
+          "neu": 75,
+          "neg": 12,
+          "count": 4
+        },
+        {
+          "label": "2026-12-05T11:50:30.770Z",
+          "pos": 9,
+          "neu": 81,
+          "neg": 11,
+          "count": 17
+        },
+        {
+          "label": "2026-12-05T12:50:30.770Z",
+          "pos": 9,
+          "neu": 78,
+          "neg": 13,
+          "count": 20
         }
       ]
     }
@@ -4963,42 +4958,42 @@
         "category": "world"
       },
       {
-        "title": "Trump taps UN Ambassador Mike Waltz for White House press secretary role",
-        "link": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role",
+        "title": "EXCLUSIVE: Gucci heiress expands Melania Trump partnership after back-to-back handbag sellouts",
+        "link": "https://www.foxnews.com/politics/exclusive-gucci-heiress-expands-melania-trump-partnership-back-to-back-handbag-sellouts",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Donald Trump announced U.S. Ambassador to the United Nations Mike Waltz will serve as the next White House press secretary at the beginning of 2027.",
+        "description": "AGCF heiress Alexandra Gucci Zarini expands her Melania Trump partnership into a full Unity collection after both limited handbags sold out in a week.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-05T04:36:38.000Z",
+        "publishedAt": "2026-12-05T13:00:36.000Z",
         "sentiment": {
-          "posP": 7,
-          "negP": 0,
-          "neuP": 93,
+          "posP": 14,
+          "negP": 5.3,
+          "neuP": 80.7,
           "label": "positive",
-          "confidence": 0.42
+          "confidence": 0.28
         },
         "category": "usa"
       },
       {
-        "title": "Trump invokes Reagan's 'peace through strength' doctrine, calls for $1.5T defense budget",
-        "link": "https://www.foxnews.com/politics/trump-invokes-reagans-peace-through-strength-doctrine-calls-1-5t-defense-budget",
+        "title": "Tribe battling Trump’s border wall in court abruptly cancels talks, draws blunt reply from Border Patrol chief",
+        "link": "https://www.foxnews.com/politics/tribe-battling-trumps-border-wall-court-abruptly-cancels-talks-draws-blunt-reply-from-border-patrol-chief",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Donald Trump invoked Reagan's \"peace through strength\" doctrine while pressing Congress to pass a $1.5 trillion defense budget at the forum.",
+        "description": "The Tohono O'odham Nation canceled border security meeting with DHS as the Native American tribe seeks an injunction to block 62 miles of wall in Arizona.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-05T02:08:47.000Z",
+        "publishedAt": "2026-12-05T13:00:23.000Z",
         "sentiment": {
-          "posP": 37.8,
-          "negP": 0,
-          "neuP": 62.2,
-          "label": "positive",
-          "confidence": 0.94
+          "posP": 5,
+          "negP": 14.3,
+          "neuP": 80.7,
+          "label": "negative",
+          "confidence": 0.54
         },
         "category": "usa"
       }
@@ -5205,62 +5200,62 @@
         "category": "world"
       },
       {
-        "title": "Trump taps UN Ambassador Mike Waltz for White House press secretary role",
-        "link": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role",
+        "title": "EXCLUSIVE: Gucci heiress expands Melania Trump partnership after back-to-back handbag sellouts",
+        "link": "https://www.foxnews.com/politics/exclusive-gucci-heiress-expands-melania-trump-partnership-back-to-back-handbag-sellouts",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Donald Trump announced U.S. Ambassador to the United Nations Mike Waltz will serve as the next White House press secretary at the beginning of 2027.",
+        "description": "AGCF heiress Alexandra Gucci Zarini expands her Melania Trump partnership into a full Unity collection after both limited handbags sold out in a week.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-05T04:36:38.000Z",
+        "publishedAt": "2026-12-05T13:00:36.000Z",
         "sentiment": {
-          "posP": 7,
-          "negP": 0,
-          "neuP": 93,
+          "posP": 14,
+          "negP": 5.3,
+          "neuP": 80.7,
           "label": "positive",
-          "confidence": 0.42
+          "confidence": 0.28
         },
         "category": "usa"
       },
       {
-        "title": "Trump invokes Reagan's 'peace through strength' doctrine, calls for $1.5T defense budget",
-        "link": "https://www.foxnews.com/politics/trump-invokes-reagans-peace-through-strength-doctrine-calls-1-5t-defense-budget",
+        "title": "Tribe battling Trump’s border wall in court abruptly cancels talks, draws blunt reply from Border Patrol chief",
+        "link": "https://www.foxnews.com/politics/tribe-battling-trumps-border-wall-court-abruptly-cancels-talks-draws-blunt-reply-from-border-patrol-chief",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Donald Trump invoked Reagan's \"peace through strength\" doctrine while pressing Congress to pass a $1.5 trillion defense budget at the forum.",
+        "description": "The Tohono O'odham Nation canceled border security meeting with DHS as the Native American tribe seeks an injunction to block 62 miles of wall in Arizona.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-05T02:08:47.000Z",
+        "publishedAt": "2026-12-05T13:00:23.000Z",
         "sentiment": {
-          "posP": 37.8,
-          "negP": 0,
-          "neuP": 62.2,
-          "label": "positive",
-          "confidence": 0.94
+          "posP": 5,
+          "negP": 14.3,
+          "neuP": 80.7,
+          "label": "negative",
+          "confidence": 0.54
         },
         "category": "usa"
       },
       {
-        "title": "Trump announces plans to rename California mountain peak, national forest in honor of John Wayne",
-        "link": "https://www.foxnews.com/politics/trump-announces-plans-rename-california-mountain-peak-national-forest-honor-john-wayne",
+        "title": "Nancy Mace reveals what killed her political career, says she would to do it again",
+        "link": "https://www.foxnews.com/politics/nancy-mace-reveals-killed-political-career-says-would-do-again",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Trump announced plans Friday to rename a California mountain peak and the San Bernardino National Forest in honor of Old Hollywood legend John Wayne.",
+        "description": "South Carolina Republican Congresswoman Nancy Mace says the Trump administration begged her not to push the Epstein files, and she'd do it again.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-05T01:24:23.000Z",
+        "publishedAt": "2026-12-05T12:00:09.000Z",
         "sentiment": {
-          "posP": 14.7,
-          "negP": 0,
-          "neuP": 85.3,
-          "label": "positive",
-          "confidence": 0.75
+          "posP": 0,
+          "negP": 10.8,
+          "neuP": 89.2,
+          "label": "negative",
+          "confidence": 0.67
         },
         "category": "usa"
       },
@@ -5274,7 +5269,7 @@
         "description": "In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-05T03:37:41.000Z",
+        "publishedAt": "2026-12-05T13:08:27.000Z",
         "sentiment": {
           "posP": 6.9,
           "negP": 0,
@@ -5285,76 +5280,96 @@
         "category": "usa"
       },
       {
-        "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
-        "link": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
+        "title": "Trump Chooses Michael Waltz to Be White House Press Secretary",
+        "link": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The prison sentence was a stunning fall for John Bolton, a hawkish foreign policy expert who clashed with the president as national security adviser in the first Trump administration.",
+        "description": "Mr. Waltz is the U.S. ambassador to the United Nations, and previously served as President Trump’s national security adviser.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-05T00:39:36.000Z",
+        "publishedAt": "2026-12-05T06:05:49.000Z",
         "sentiment": {
-          "posP": 14.8,
-          "negP": 10.3,
-          "neuP": 74.9,
-          "label": "positive",
-          "confidence": 0.23
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump Administration Vows to Save John Wayne’s Name in Airport Standoff",
-        "link": "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Trump blasted as “cancel culture” a vote by Orange County leaders to remove the film star’s name from the California airport.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-05T01:35:26.000Z",
-        "sentiment": {
-          "posP": 9.4,
+          "posP": 16.1,
           "negP": 0,
-          "neuP": 90.6,
+          "neuP": 83.9,
           "label": "positive",
-          "confidence": 0.49
+          "confidence": 0.64
         },
         "category": "usa"
       },
       {
-        "title": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War",
-        "link": "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
+        "title": "G.O.P. Leadership Fight Reveals the Party’s Trump Conundrum",
+        "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-republican-party-chairman-fight.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Speaking to a hawkish audience a month after his party’s midterm elections losses, the president said that in the Iran war, the United States could “finish them off whenever we want.”",
+        "description": "The president’s handpicked chair of the Republican National Committee is facing a challenge that has exposed the party’s divide over how to move forward after brutal midterm defeats.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-05T03:11:56.000Z",
+        "publishedAt": "2026-12-05T10:01:59.000Z",
         "sentiment": {
-          "posP": 5.3,
-          "negP": 19.7,
-          "neuP": 75,
+          "posP": 3.1,
+          "negP": 24.8,
+          "neuP": 72.1,
           "label": "negative",
-          "confidence": 0.83
+          "confidence": 0.84
         },
         "category": "usa"
       },
       {
-        "title": "Three Writers Debate Ultraprocessed Food",
-        "link": "https://www.nytimes.com/2026/12/04/opinion/ultraprocessed-foods-maha-rfk-jr.html",
+        "title": "Jensen Huang Is Republicans’ Get-Out-of-Trump-Free Card",
+        "link": "https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-congress.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The Trump administration proposed a new definition for ultraprocessed foods.",
+        "description": "This week in politics: the unlikely scandal giving Republicans and Democrats common ground.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-04T21:59:40.000Z",
+        "publishedAt": "2026-12-05T13:08:33.000Z",
+        "sentiment": {
+          "posP": 10.8,
+          "negP": 13,
+          "neuP": 76.2,
+          "label": "neutral",
+          "confidence": 0.13
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
+        "link": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-05T13:27:56.000Z",
+        "sentiment": {
+          "posP": 4.8,
+          "negP": 15.7,
+          "neuP": 79.5,
+          "label": "negative",
+          "confidence": 0.59
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump renames Southern California forest, mountain after John Wayne",
+        "link": "https://www.cbsnews.com/news/trump-rename-san-bernardino-national-forest-santiago-peak-john-wayne/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Trump announced he will rename the San Bernardino National Forest after John Wayne, following Orange County's decision to remove the actor's name from its Southern California airport.​",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-05T05:40:17.000Z",
         "sentiment": {
           "posP": 0,
           "negP": 0,
@@ -5374,7 +5389,7 @@
         "description": "President Trump announced late Friday that U.S. Ambassador to the United Nations Mike Waltz will serve as his next White House press secretary starting in January.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-05T04:25:37.000Z",
+        "publishedAt": "2026-12-05T04:47:54.000Z",
         "sentiment": {
           "posP": 7.6,
           "negP": 0,
@@ -5385,36 +5400,36 @@
         "category": "usa"
       },
       {
-        "title": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
-        "link": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
+        "title": "U.N. ambassador Mike Waltz named as new White House press secretary",
+        "link": "https://www.nbcnews.com/politics/politics-news/un-ambassador-michael-waltz-press-secretary-rcna612944",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
+        "description": "President Donald Trump late Friday said that U.S. ambassador to the United Nations Mike Waltz, who mistakenly added a journalist to a Signal chat about strikes in Yemen, will be the next White House press secretary.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-05T03:48:14.000Z",
+        "publishedAt": "2026-12-05T04:40:33.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 23.1,
-          "neuP": 76.9,
+          "posP": 5.7,
+          "negP": 9.5,
+          "neuP": 84.8,
           "label": "negative",
-          "confidence": 0.87
+          "confidence": 0.23
         },
         "category": "usa"
       },
       {
-        "title": "Trump renames Southern California forest, mountain after John Wayne",
-        "link": "https://www.cbsnews.com/news/trump-rename-san-bernardino-national-forest-santiago-peak-john-wayne/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
+        "title": "Trump fires back with executive actions after John Wayne’s name removed from airport",
+        "link": "https://www.nbcnews.com/politics/trump-administration/president-san-bernardino-national-forest-john-wayne-airport-santiago-p-rcna612928",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Trump announced he will rename the San Bernardino National Forest after John Wayne, following Orange County's decision to remove the actor's name from its Southern California airport.​",
+        "description": "The president signed an executive order renaming San Bernardino National Forest after the late film star, and said the FAA would still call it John Wayne Airport.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-05T01:53:00.000Z",
+        "publishedAt": "2026-12-05T03:22:06.000Z",
         "sentiment": {
           "posP": 0,
           "negP": 0,
@@ -5425,93 +5440,73 @@
         "category": "usa"
       },
       {
-        "title": "Trump visits plant that makes AI chips for Nvidia without Huang",
-        "link": "https://www.cbsnews.com/video/trump-visits-plant-that-makes-ai-chips-for-nvidia-without-huang/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
+        "title": "Jensen Huang lost his security clearance and is ‘unlikely’ to get it back, Trump official says",
+        "link": "https://www.nbcnews.com/politics/national-security/jensen-huang-lost-security-clearance-unlikely-get-back-chris-wright-rcna612905",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Trump visited a manufacturing plant in Phoenix that makes AI chips for Nvidia, among other companies, without Jensen Huang on Friday, following the tech leader's intense Senate grilling. Nvidia says Huang is taking care of company matters. Nancy Cordes has more.",
+        "description": "Energy Secretary Chris Wright said “no one’s made a request” to reinstate the NVIDIA CEO’s clearance, which gave him access to national security projects.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-05T01:40:43.000Z",
+        "publishedAt": "2026-12-04T23:12:44.000Z",
         "sentiment": {
-          "posP": 10.3,
-          "negP": 0,
-          "neuP": 89.7,
+          "posP": 15.6,
+          "negP": 5.2,
+          "neuP": 79.2,
           "label": "positive",
           "confidence": 0.56
         },
         "category": "usa"
       },
       {
-        "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-        "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+        "title": "Trump names Michael Waltz as White House press secretary",
+        "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
         "source": "CNBC",
         "sourceDomain": "cnbc.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
+        "description": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-04T20:44:17.000Z",
+        "publishedAt": "2026-12-05T12:01:15.000Z",
         "sentiment": {
-          "posP": 9,
-          "negP": 16,
-          "neuP": 75,
-          "label": "negative",
-          "confidence": 0.53
-        },
-        "category": "usa"
-      },
-      {
-        "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-        "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-04T22:03:36.000Z",
-        "sentiment": {
-          "posP": 6.5,
+          "posP": 0,
           "negP": 0,
-          "neuP": 93.5,
-          "label": "positive",
-          "confidence": 0.27
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
         },
         "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 7.61,
-      "neu": 85.37,
-      "neg": 7.02,
-      "count": 56
+      "pos": 6.75,
+      "neu": 85.43,
+      "neg": 7.82,
+      "count": 50
     },
     "sourceLeaderboard": [
       {
         "source": "Washington Post",
-        "pos": 6.81,
-        "neu": 83.99,
-        "neg": 9.19,
-        "count": 16
+        "pos": 6.13,
+        "neu": 84.44,
+        "neg": 9.44,
+        "count": 14
       },
       {
         "source": "NBC News",
-        "pos": 7.79,
-        "neu": 85.96,
-        "neg": 6.26,
-        "count": 9
+        "pos": 7.11,
+        "neu": 87.36,
+        "neg": 5.53,
+        "count": 7
       },
       {
         "source": "NYT",
-        "pos": 7.06,
-        "neu": 86.94,
-        "neg": 6,
-        "count": 7
+        "pos": 8.32,
+        "neu": 83.38,
+        "neg": 8.3,
+        "count": 6
       },
       {
         "source": "ABC News",
@@ -5521,17 +5516,17 @@
         "count": 6
       },
       {
-        "source": "CBS News",
-        "pos": 4.38,
-        "neu": 88.2,
-        "neg": 7.42,
-        "count": 5
+        "source": "Fox News",
+        "pos": 7,
+        "neu": 85.4,
+        "neg": 7.6,
+        "count": 4
       },
       {
-        "source": "Fox News",
-        "pos": 17.13,
-        "neu": 82.88,
-        "neg": 0,
+        "source": "CBS News",
+        "pos": 4.1,
+        "neu": 88.47,
+        "neg": 7.42,
         "count": 4
       },
       {
@@ -5559,44 +5554,44 @@
     "topicSentiment": [
       {
         "topic": "Campaign / Politics",
-        "pos": 8,
-        "neu": 81.17,
-        "neg": 10.83,
-        "count": 23
+        "pos": 7.58,
+        "neu": 80.99,
+        "neg": 11.44,
+        "count": 21
       },
       {
         "topic": "Policy",
-        "pos": 5.91,
-        "neu": 89.63,
-        "neg": 4.47,
-        "count": 15
+        "pos": 4.05,
+        "neu": 90.76,
+        "neg": 5.18,
+        "count": 11
       },
       {
         "topic": "Public Statements",
-        "pos": 11.79,
-        "neu": 86.35,
-        "neg": 1.86,
+        "pos": 8.65,
+        "neu": 88.51,
+        "neg": 2.84,
         "count": 8
       },
       {
         "topic": "Foreign Policy",
-        "pos": 4.23,
-        "neu": 88.27,
-        "neg": 7.5,
-        "count": 6
+        "pos": 5.08,
+        "neu": 86.9,
+        "neg": 8.02,
+        "count": 5
+      },
+      {
+        "topic": "Legal",
+        "pos": 6.67,
+        "neu": 86.97,
+        "neg": 6.37,
+        "count": 3
       },
       {
         "topic": "Economy",
         "pos": 9.5,
         "neu": 84.5,
         "neg": 6,
-        "count": 2
-      },
-      {
-        "topic": "Legal",
-        "pos": 7.5,
-        "neu": 90.1,
-        "neg": 2.4,
         "count": 2
       }
     ]
@@ -5624,28 +5619,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-05T00:45:46.274Z",
+        "label": "2026-12-05T09:50:30.772Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-05T01:45:46.274Z",
+        "label": "2026-12-05T10:50:30.772Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-05T02:45:46.274Z",
+        "label": "2026-12-05T11:50:30.772Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-05T03:45:46.274Z",
+        "label": "2026-12-05T12:50:30.772Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5654,28 +5649,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-05T00:45:46.274Z",
+        "label": "2026-12-05T09:50:30.772Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-05T01:45:46.274Z",
+        "label": "2026-12-05T10:50:30.772Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-05T02:45:46.274Z",
+        "label": "2026-12-05T11:50:30.772Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-05T03:45:46.274Z",
+        "label": "2026-12-05T12:50:30.772Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5755,7 +5750,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-05T04:45:46.275Z",
+    "generatedAt": "2026-12-05T13:50:30.773Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5876,8 +5871,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 187,
-      "potusArticles": 56,
+      "usaArticles": 185,
+      "potusArticles": 50,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
