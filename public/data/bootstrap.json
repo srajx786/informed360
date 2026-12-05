@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T23:49:44.689Z",
+  "generatedAt": "2026-12-05T04:45:46.269Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 188,
-    "potusArticles": 50
+    "usaArticles": 187,
+    "potusArticles": 56
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-04T19:49:44.690Z",
+          "label": "2026-12-05T00:45:46.269Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-04T20:49:44.690Z",
+          "label": "2026-12-05T01:45:46.269Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-04T21:49:44.690Z",
+          "label": "2026-12-05T02:45:46.269Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-04T22:49:44.690Z",
+          "label": "2026-12-05T03:45:46.269Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-04T19:49:44.690Z",
+          "label": "2026-12-05T00:45:46.270Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-04T20:49:44.690Z",
+          "label": "2026-12-05T01:45:46.270Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-04T21:49:44.690Z",
+          "label": "2026-12-05T02:45:46.270Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-04T22:49:44.690Z",
+          "label": "2026-12-05T03:45:46.270Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,31 +4555,31 @@
       }
     ],
     "sentiment": {
-      "pos": 8.96,
-      "neu": 82.16,
-      "neg": 8.88,
-      "count": 188
+      "pos": 7.77,
+      "neu": 83.25,
+      "neg": 8.98,
+      "count": 187
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 9.65,
-        "neu": 83.03,
-        "neg": 7.33,
-        "count": 44
+        "pos": 8.38,
+        "neu": 84.81,
+        "neg": 6.82,
+        "count": 43
       },
       {
         "source": "Fox News",
-        "pos": 11.72,
-        "neu": 79.23,
-        "neg": 9.05,
+        "pos": 9.19,
+        "neu": 81.12,
+        "neg": 9.69,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 7.03,
-        "neu": 82.44,
-        "neg": 10.53,
+        "pos": 5.55,
+        "neu": 84.95,
+        "neg": 9.51,
         "count": 26
       },
       {
@@ -4591,23 +4591,23 @@
       },
       {
         "source": "NYT",
-        "pos": 9.03,
-        "neu": 83.89,
-        "neg": 7.08,
+        "pos": 6.39,
+        "neu": 82.42,
+        "neg": 11.19,
         "count": 20
       },
       {
         "source": "ABC News",
-        "pos": 11.74,
-        "neu": 81.9,
-        "neg": 6.36,
+        "pos": 11.18,
+        "neu": 84.3,
+        "neg": 4.51,
         "count": 20
       },
       {
         "source": "Washington Post",
-        "pos": 7.09,
-        "neu": 84.13,
-        "neg": 8.79,
+        "pos": 7.15,
+        "neu": 83.94,
+        "neg": 8.91,
         "count": 20
       },
       {
@@ -4635,127 +4635,127 @@
     "industryLeaderboard": {
       "rows": [
         {
+          "name": "Communication",
+          "bias": -7.95,
+          "count": 6
+        },
+        {
           "name": "Utilities",
-          "bias": -17,
-          "count": 1
+          "bias": -7.65,
+          "count": 2
         },
         {
           "name": "Manufacturing",
-          "bias": -11.45,
-          "count": 2
-        },
-        {
-          "name": "Communication",
-          "bias": -10.85,
-          "count": 2
+          "bias": -6.06,
+          "count": 5
         },
         {
           "name": "Real Estate",
-          "bias": 9.35,
-          "count": 2
+          "bias": 5.9,
+          "count": 1
         },
         {
           "name": "Energy",
-          "bias": 8.1,
-          "count": 12
-        },
-        {
-          "name": "Healthcare",
-          "bias": -2.98,
+          "bias": 4.42,
           "count": 9
         },
         {
-          "name": "Materials",
-          "bias": -2.67,
-          "count": 3
+          "name": "Finance",
+          "bias": -2.23,
+          "count": 18
         },
         {
-          "name": "Finance",
-          "bias": -1.99,
-          "count": 17
+          "name": "Healthcare",
+          "bias": -1.47,
+          "count": 10
         },
         {
           "name": "Technology",
-          "bias": 0.5,
-          "count": 142
+          "bias": -0.82,
+          "count": 140
+        },
+        {
+          "name": "Materials",
+          "bias": 0,
+          "count": 2
         }
       ],
       "pos": [
         {
           "name": "Real Estate",
-          "bias": 9.35,
-          "count": 2
+          "bias": 5.9,
+          "count": 1
         },
         {
           "name": "Energy",
-          "bias": 8.1,
-          "count": 12
+          "bias": 4.42,
+          "count": 9
         }
       ],
       "neu": [
         {
-          "name": "Healthcare",
-          "bias": -2.98,
-          "count": 9
-        },
-        {
-          "name": "Materials",
-          "bias": -2.67,
-          "count": 3
-        },
-        {
           "name": "Finance",
-          "bias": -1.99,
-          "count": 17
+          "bias": -2.23,
+          "count": 18
+        },
+        {
+          "name": "Healthcare",
+          "bias": -1.47,
+          "count": 10
+        },
+        {
+          "name": "Technology",
+          "bias": -0.82,
+          "count": 140
         }
       ],
       "neg": [
         {
+          "name": "Communication",
+          "bias": -7.95,
+          "count": 6
+        },
+        {
           "name": "Utilities",
-          "bias": -17,
-          "count": 1
+          "bias": -7.65,
+          "count": 2
         },
         {
           "name": "Manufacturing",
-          "bias": -11.45,
-          "count": 2
-        },
-        {
-          "name": "Communication",
-          "bias": -10.85,
-          "count": 2
+          "bias": -6.06,
+          "count": 5
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-04T19:49:44.693Z",
-          "pos": 10,
-          "neu": 83,
-          "neg": 7,
-          "count": 16
+          "label": "2026-12-05T00:45:46.271Z",
+          "pos": 7,
+          "neu": 85,
+          "neg": 8,
+          "count": 15
         },
         {
-          "label": "2026-12-04T20:49:44.693Z",
-          "pos": 8,
-          "neu": 83,
-          "neg": 9,
-          "count": 21
-        },
-        {
-          "label": "2026-12-04T21:49:44.693Z",
-          "pos": 10,
-          "neu": 82,
-          "neg": 7,
-          "count": 26
-        },
-        {
-          "label": "2026-12-04T22:49:44.693Z",
+          "label": "2026-12-05T01:45:46.271Z",
           "pos": 9,
           "neu": 83,
-          "neg": 8,
+          "neg": 7,
           "count": 18
+        },
+        {
+          "label": "2026-12-05T02:45:46.271Z",
+          "pos": 3,
+          "neu": 83,
+          "neg": 14,
+          "count": 5
+        },
+        {
+          "label": "2026-12-05T03:45:46.271Z",
+          "pos": 5,
+          "neu": 88,
+          "neg": 6,
+          "count": 13
         }
       ]
     }
@@ -4963,42 +4963,42 @@
         "category": "world"
       },
       {
-        "title": "Wrestling matches and 'Lion King' moments take center stage in Trump nominee's confirmation fight",
-        "link": "https://www.foxnews.com/politics/wrestling-matches-lion-king-moments-take-center-stage-trump-nominees-confirmation-fight",
+        "title": "Trump taps UN Ambassador Mike Waltz for White House press secretary role",
+        "link": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The ABA rated Texas Supreme Court Justice James Sullivan \"Not Qualified\" over his judicial temperament, citing an altercation and drinking allegations.",
+        "description": "President Donald Trump announced U.S. Ambassador to the United Nations Mike Waltz will serve as the next White House press secretary at the beginning of 2027.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-04T21:21:23.000Z",
+        "publishedAt": "2026-12-05T04:36:38.000Z",
         "sentiment": {
-          "posP": 16.8,
-          "negP": 6.3,
-          "neuP": 76.9,
+          "posP": 7,
+          "negP": 0,
+          "neuP": 93,
           "label": "positive",
-          "confidence": 0.66
+          "confidence": 0.42
         },
         "category": "usa"
       },
       {
-        "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
-        "link": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "Trump invokes Reagan's 'peace through strength' doctrine, calls for $1.5T defense budget",
+        "link": "https://www.foxnews.com/politics/trump-invokes-reagans-peace-through-strength-doctrine-calls-1-5t-defense-budget",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The prison sentence was a stunning fall for John Bolton, a hawkish foreign policy expert who clashed with the president as national security adviser in the first Trump administration.",
+        "description": "President Donald Trump invoked Reagan's \"peace through strength\" doctrine while pressing Congress to pass a $1.5 trillion defense budget at the forum.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-04T22:57:27.000Z",
+        "publishedAt": "2026-12-05T02:08:47.000Z",
         "sentiment": {
-          "posP": 14.8,
-          "negP": 10.3,
-          "neuP": 74.9,
+          "posP": 37.8,
+          "negP": 0,
+          "neuP": 62.2,
           "label": "positive",
-          "confidence": 0.23
+          "confidence": 0.94
         },
         "category": "usa"
       }
@@ -5205,22 +5205,82 @@
         "category": "world"
       },
       {
-        "title": "Wrestling matches and 'Lion King' moments take center stage in Trump nominee's confirmation fight",
-        "link": "https://www.foxnews.com/politics/wrestling-matches-lion-king-moments-take-center-stage-trump-nominees-confirmation-fight",
+        "title": "Trump taps UN Ambassador Mike Waltz for White House press secretary role",
+        "link": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The ABA rated Texas Supreme Court Justice James Sullivan \"Not Qualified\" over his judicial temperament, citing an altercation and drinking allegations.",
+        "description": "President Donald Trump announced U.S. Ambassador to the United Nations Mike Waltz will serve as the next White House press secretary at the beginning of 2027.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-04T21:21:23.000Z",
+        "publishedAt": "2026-12-05T04:36:38.000Z",
         "sentiment": {
-          "posP": 16.8,
-          "negP": 6.3,
-          "neuP": 76.9,
+          "posP": 7,
+          "negP": 0,
+          "neuP": 93,
           "label": "positive",
-          "confidence": 0.66
+          "confidence": 0.42
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump invokes Reagan's 'peace through strength' doctrine, calls for $1.5T defense budget",
+        "link": "https://www.foxnews.com/politics/trump-invokes-reagans-peace-through-strength-doctrine-calls-1-5t-defense-budget",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Donald Trump invoked Reagan's \"peace through strength\" doctrine while pressing Congress to pass a $1.5 trillion defense budget at the forum.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-05T02:08:47.000Z",
+        "sentiment": {
+          "posP": 37.8,
+          "negP": 0,
+          "neuP": 62.2,
+          "label": "positive",
+          "confidence": 0.94
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump announces plans to rename California mountain peak, national forest in honor of John Wayne",
+        "link": "https://www.foxnews.com/politics/trump-announces-plans-rename-california-mountain-peak-national-forest-honor-john-wayne",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Trump announced plans Friday to rename a California mountain peak and the San Bernardino National Forest in honor of Old Hollywood legend John Wayne.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-05T01:24:23.000Z",
+        "sentiment": {
+          "posP": 14.7,
+          "negP": 0,
+          "neuP": 85.3,
+          "label": "positive",
+          "confidence": 0.75
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+        "link": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-05T03:37:41.000Z",
+        "sentiment": {
+          "posP": 6.9,
+          "negP": 0,
+          "neuP": 93.1,
+          "label": "positive",
+          "confidence": 0.48
         },
         "category": "usa"
       },
@@ -5234,53 +5294,13 @@
         "description": "The prison sentence was a stunning fall for John Bolton, a hawkish foreign policy expert who clashed with the president as national security adviser in the first Trump administration.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-04T22:57:27.000Z",
+        "publishedAt": "2026-12-05T00:39:36.000Z",
         "sentiment": {
           "posP": 14.8,
           "negP": 10.3,
           "neuP": 74.9,
           "label": "positive",
           "confidence": 0.23
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Judge Allows Closure of Kennedy Center for Trump’s Renovation Plan",
-        "link": "https://www.nytimes.com/2026/12/04/arts/kennedy-center-closure-renovation-allowed.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The center says shuttering the center’s main building is the best way to make necessary repairs. The president suggested they would not begin until his efforts were recognized.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-04T20:52:45.000Z",
-        "sentiment": {
-          "posP": 10.2,
-          "negP": 0,
-          "neuP": 89.8,
-          "label": "positive",
-          "confidence": 0.64
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Siding With D.C. and Virginia, Judge Keeps Trump’s Triumphal Arch on Hold",
-        "link": "https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Construction had been temporarily halted in parallel cases in two districts, with Democrats poised to scrutinize the project further after taking control of Congress.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-04T20:45:37.000Z",
-        "sentiment": {
-          "posP": 12.8,
-          "negP": 0,
-          "neuP": 87.2,
-          "label": "positive",
-          "confidence": 0.61
         },
         "category": "usa"
       },
@@ -5294,7 +5314,7 @@
         "description": "President Trump blasted as “cancel culture” a vote by Orange County leaders to remove the film star’s name from the California airport.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-04T22:40:33.000Z",
+        "publishedAt": "2026-12-05T01:35:26.000Z",
         "sentiment": {
           "posP": 9.4,
           "negP": 0,
@@ -5305,20 +5325,60 @@
         "category": "usa"
       },
       {
-        "title": "How Trump and Kennedy Have Overruled F.D.A. Scientists on Product Safety",
-        "link": "https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html",
+        "title": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War",
+        "link": "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The actions represent an unusual level of interference in an agency that is supposed to be nonpolitical and driven by science.",
+        "description": "Speaking to a hawkish audience a month after his party’s midterm elections losses, the president said that in the Iran war, the United States could “finish them off whenever we want.”",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-04T17:26:04.000Z",
+        "publishedAt": "2026-12-05T03:11:56.000Z",
         "sentiment": {
-          "posP": 8.3,
+          "posP": 5.3,
+          "negP": 19.7,
+          "neuP": 75,
+          "label": "negative",
+          "confidence": 0.83
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Three Writers Debate Ultraprocessed Food",
+        "link": "https://www.nytimes.com/2026/12/04/opinion/ultraprocessed-foods-maha-rfk-jr.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The Trump administration proposed a new definition for ultraprocessed foods.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-04T21:59:40.000Z",
+        "sentiment": {
+          "posP": 0,
           "negP": 0,
-          "neuP": 91.7,
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump names Mike Waltz as White House press secretary",
+        "link": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Trump announced late Friday that U.S. Ambassador to the United Nations Mike Waltz will serve as his next White House press secretary starting in January.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-05T04:25:37.000Z",
+        "sentiment": {
+          "posP": 7.6,
+          "negP": 0,
+          "neuP": 92.4,
           "label": "positive",
           "confidence": 0.42
         },
@@ -5334,7 +5394,7 @@
         "description": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-04T23:35:04.000Z",
+        "publishedAt": "2026-12-05T03:48:14.000Z",
         "sentiment": {
           "posP": 0,
           "negP": 23.1,
@@ -5345,102 +5405,42 @@
         "category": "usa"
       },
       {
-        "title": "Trump pardons singer Billie Holiday, golfer Stephen Ames",
-        "link": "https://www.cbsnews.com/news/trump-pardons-billie-holiday-stephen-ames-clemency/",
+        "title": "Trump renames Southern California forest, mountain after John Wayne",
+        "link": "https://www.cbsnews.com/news/trump-rename-san-bernardino-national-forest-santiago-peak-john-wayne/",
         "source": "CBS News",
         "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Trump granted clemency to dozens of people this week, including a posthumous pardon for jazz singer Billie Holiday and a pardon for professional golfer Stephen Ames.",
+        "description": "President Trump announced he will rename the San Bernardino National Forest after John Wayne, following Orange County's decision to remove the actor's name from its Southern California airport.​",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-04T22:17:00.000Z",
+        "publishedAt": "2026-12-05T01:53:00.000Z",
         "sentiment": {
-          "posP": 34.5,
+          "posP": 0,
           "negP": 0,
-          "neuP": 65.5,
-          "label": "positive",
-          "confidence": 0.9
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
         },
         "category": "usa"
       },
       {
-        "title": "Bolton sentenced to 6 months in prison and supervised release",
-        "link": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/",
+        "title": "Trump visits plant that makes AI chips for Nvidia without Huang",
+        "link": "https://www.cbsnews.com/video/trump-visits-plant-that-makes-ai-chips-for-nvidia-without-huang/",
         "source": "CBS News",
         "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "John Bolton, a former Trump national security adviser, was sentenced Friday after pleading guilty to retaining classified information. Prosecutors had asked for a five-year prison term.",
+        "description": "President Trump visited a manufacturing plant in Phoenix that makes AI chips for Nvidia, among other companies, without Jensen Huang on Friday, following the tech leader's intense Senate grilling. Nvidia says Huang is taking care of company matters. Nancy Cordes has more.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-04T19:22:00.000Z",
+        "publishedAt": "2026-12-05T01:40:43.000Z",
         "sentiment": {
-          "posP": 5.9,
-          "negP": 28.3,
-          "neuP": 65.8,
-          "label": "negative",
-          "confidence": 0.8
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Former national security adviser John Bolton sentenced to six months in prison",
-        "link": "https://www.nbcnews.com/now/video/former-national-security-adviser-john-bolton-sentenced-to-six-months-in-prison-274674245540",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Trump's former national security adviser John Bolton has been sentenced to six months in prison and ordered to pay a fine of more than $2 million, after he pleaded guilty in June to mishandling classified information.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-04T19:26:33.000Z",
-        "sentiment": {
-          "posP": 11.3,
-          "negP": 22.2,
-          "neuP": 66.5,
-          "label": "negative",
-          "confidence": 0.66
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Jensen Huang lost his security clearance and is ‘unlikely’ to get it back, Trump official says",
-        "link": "https://www.nbcnews.com/politics/national-security/jensen-huang-lost-security-clearance-unlikely-get-back-chris-wright-rcna612905",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Energy Secretary Chris Wright said “no one’s made a request” to reinstate the NVIDIA CEO’s clearance, which gave him access to national security projects.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-04T23:12:44.000Z",
-        "sentiment": {
-          "posP": 15.6,
-          "negP": 5.2,
-          "neuP": 79.2,
+          "posP": 10.3,
+          "negP": 0,
+          "neuP": 89.7,
           "label": "positive",
           "confidence": 0.56
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Republicans seek rare distance from Trump on Jensen Huang: From the Politics Desk",
-        "link": "https://www.nbcnews.com/politics/politics-news/republicans-seek-rare-distance-trump-jensen-huang-politics-desk-rcna612894",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Welcome to From the Politics Desk, a daily newsletter that brings you the NBC News Politics team’s latest reporting and analysis from the White House, Capitol Hill and the campaign trail.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-04T22:00:00.000Z",
-        "sentiment": {
-          "posP": 6.7,
-          "negP": 0,
-          "neuP": 93.3,
-          "label": "positive",
-          "confidence": 0.46
         },
         "category": "usa"
       },
@@ -5486,45 +5486,52 @@
       }
     ],
     "sentiment": {
-      "pos": 8.15,
-      "neu": 83.89,
-      "neg": 7.96,
-      "count": 50
+      "pos": 7.61,
+      "neu": 85.37,
+      "neg": 7.02,
+      "count": 56
     },
     "sourceLeaderboard": [
       {
         "source": "Washington Post",
-        "pos": 6.74,
-        "neu": 84.23,
-        "neg": 9.03,
+        "pos": 6.81,
+        "neu": 83.99,
+        "neg": 9.19,
         "count": 16
       },
       {
-        "source": "NYT",
-        "pos": 9.79,
-        "neu": 87.03,
-        "neg": 3.19,
-        "count": 7
+        "source": "NBC News",
+        "pos": 7.79,
+        "neu": 85.96,
+        "neg": 6.26,
+        "count": 9
       },
       {
-        "source": "NBC News",
-        "pos": 8.87,
-        "neu": 83.09,
-        "neg": 8.04,
+        "source": "NYT",
+        "pos": 7.06,
+        "neu": 86.94,
+        "neg": 6,
         "count": 7
       },
       {
         "source": "ABC News",
-        "pos": 12.54,
-        "neu": 82.9,
-        "neg": 4.56,
-        "count": 5
+        "pos": 11.85,
+        "neu": 83.17,
+        "neg": 4.98,
+        "count": 6
       },
       {
         "source": "CBS News",
-        "pos": 11.1,
-        "neu": 72.55,
-        "neg": 16.35,
+        "pos": 4.38,
+        "neu": 88.2,
+        "neg": 7.42,
+        "count": 5
+      },
+      {
+        "source": "Fox News",
+        "pos": 17.13,
+        "neu": 82.88,
+        "neg": 0,
         "count": 4
       },
       {
@@ -5542,13 +5549,6 @@
         "count": 3
       },
       {
-        "source": "Fox News",
-        "pos": 12.9,
-        "neu": 83.95,
-        "neg": 3.15,
-        "count": 2
-      },
-      {
         "source": "Bloomberg",
         "pos": 3,
         "neu": 88,
@@ -5559,31 +5559,31 @@
     "topicSentiment": [
       {
         "topic": "Campaign / Politics",
-        "pos": 7.92,
-        "neu": 79.8,
-        "neg": 12.28,
-        "count": 21
+        "pos": 8,
+        "neu": 81.17,
+        "neg": 10.83,
+        "count": 23
       },
       {
         "topic": "Policy",
-        "pos": 8.42,
-        "neu": 87.81,
-        "neg": 3.77,
-        "count": 14
+        "pos": 5.91,
+        "neu": 89.63,
+        "neg": 4.47,
+        "count": 15
       },
       {
-        "topic": "Legal",
-        "pos": 9.93,
-        "neu": 85.93,
-        "neg": 4.13,
-        "count": 6
+        "topic": "Public Statements",
+        "pos": 11.79,
+        "neu": 86.35,
+        "neg": 1.86,
+        "count": 8
       },
       {
         "topic": "Foreign Policy",
-        "pos": 3.7,
-        "neu": 87.3,
-        "neg": 9,
-        "count": 5
+        "pos": 4.23,
+        "neu": 88.27,
+        "neg": 7.5,
+        "count": 6
       },
       {
         "topic": "Economy",
@@ -5593,10 +5593,10 @@
         "count": 2
       },
       {
-        "topic": "Public Statements",
-        "pos": 13.1,
-        "neu": 84.1,
-        "neg": 2.8,
+        "topic": "Legal",
+        "pos": 7.5,
+        "neu": 90.1,
+        "neg": 2.4,
         "count": 2
       }
     ]
@@ -5624,28 +5624,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-04T19:49:44.696Z",
+        "label": "2026-12-05T00:45:46.274Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-04T20:49:44.696Z",
+        "label": "2026-12-05T01:45:46.274Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-04T21:49:44.696Z",
+        "label": "2026-12-05T02:45:46.274Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-04T22:49:44.696Z",
+        "label": "2026-12-05T03:45:46.274Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5654,28 +5654,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-04T19:49:44.696Z",
+        "label": "2026-12-05T00:45:46.274Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-04T20:49:44.696Z",
+        "label": "2026-12-05T01:45:46.274Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-04T21:49:44.696Z",
+        "label": "2026-12-05T02:45:46.274Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-04T22:49:44.696Z",
+        "label": "2026-12-05T03:45:46.274Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5755,7 +5755,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T23:49:44.696Z",
+    "generatedAt": "2026-12-05T04:45:46.275Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5876,8 +5876,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 188,
-      "potusArticles": 50,
+      "usaArticles": 187,
+      "potusArticles": 56,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
