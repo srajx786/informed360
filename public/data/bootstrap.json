@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T02:41:29.503Z",
+  "generatedAt": "2026-12-06T10:56:40.694Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 185,
-    "potusArticles": 45
+    "usaArticles": 183,
+    "potusArticles": 39
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-05T22:41:29.503Z",
+          "label": "2026-12-06T06:56:40.694Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-05T23:41:29.503Z",
+          "label": "2026-12-06T07:56:40.694Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-06T00:41:29.503Z",
+          "label": "2026-12-06T08:56:40.694Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-06T01:41:29.503Z",
+          "label": "2026-12-06T09:56:40.694Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-05T22:41:29.503Z",
+          "label": "2026-12-06T06:56:40.694Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-05T23:41:29.503Z",
+          "label": "2026-12-06T07:56:40.694Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-06T00:41:29.503Z",
+          "label": "2026-12-06T08:56:40.694Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-06T01:41:29.503Z",
+          "label": "2026-12-06T09:56:40.694Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,31 +4555,31 @@
       }
     ],
     "sentiment": {
-      "pos": 8.07,
-      "neu": 81.62,
-      "neg": 10.31,
-      "count": 185
+      "pos": 7.44,
+      "neu": 81.79,
+      "neg": 10.77,
+      "count": 183
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 8.05,
-        "neu": 84.75,
-        "neg": 7.2,
+        "pos": 7.98,
+        "neu": 84.24,
+        "neg": 7.78,
         "count": 43
       },
       {
         "source": "Fox News",
-        "pos": 12.98,
-        "neu": 76.06,
-        "neg": 10.96,
+        "pos": 12.03,
+        "neu": 76.2,
+        "neg": 11.77,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 3.9,
-        "neu": 83.21,
-        "neg": 12.89,
+        "pos": 3.29,
+        "neu": 82.9,
+        "neg": 13.81,
         "count": 26
       },
       {
@@ -4591,24 +4591,24 @@
       },
       {
         "source": "ABC News",
-        "pos": 10.86,
-        "neu": 83.25,
-        "neg": 5.88,
+        "pos": 7.9,
+        "neu": 85.67,
+        "neg": 6.43,
         "count": 20
       },
       {
         "source": "Washington Post",
-        "pos": 6.97,
-        "neu": 83.94,
-        "neg": 9.09,
+        "pos": 6.17,
+        "neu": 84.27,
+        "neg": 9.56,
         "count": 20
       },
       {
         "source": "NYT",
-        "pos": 7.53,
-        "neu": 76.66,
-        "neg": 15.81,
-        "count": 18
+        "pos": 7.64,
+        "neu": 76.23,
+        "neg": 16.14,
+        "count": 16
       },
       {
         "source": "NPR",
@@ -4635,9 +4635,9 @@
     "industryLeaderboard": {
       "rows": [
         {
-          "name": "Manufacturing",
-          "bias": -20.15,
-          "count": 2
+          "name": "Utilities",
+          "bias": -17,
+          "count": 1
         },
         {
           "name": "Materials",
@@ -4655,29 +4655,29 @@
           "count": 1
         },
         {
-          "name": "Finance",
-          "bias": -4.32,
-          "count": 13
-        },
-        {
-          "name": "Healthcare",
-          "bias": -4.01,
-          "count": 9
-        },
-        {
-          "name": "Technology",
-          "bias": -3.19,
-          "count": 136
-        },
-        {
-          "name": "Utilities",
-          "bias": -0.9,
+          "name": "Manufacturing",
+          "bias": -3.85,
           "count": 2
         },
         {
+          "name": "Healthcare",
+          "bias": -3.71,
+          "count": 10
+        },
+        {
+          "name": "Finance",
+          "bias": -2.91,
+          "count": 13
+        },
+        {
+          "name": "Technology",
+          "bias": -2.86,
+          "count": 131
+        },
+        {
           "name": "Energy",
-          "bias": 0.82,
-          "count": 11
+          "bias": 1.28,
+          "count": 13
         }
       ],
       "pos": [
@@ -4689,26 +4689,26 @@
       ],
       "neu": [
         {
-          "name": "Finance",
-          "bias": -4.32,
-          "count": 13
+          "name": "Manufacturing",
+          "bias": -3.85,
+          "count": 2
         },
         {
           "name": "Healthcare",
-          "bias": -4.01,
-          "count": 9
+          "bias": -3.71,
+          "count": 10
         },
         {
-          "name": "Technology",
-          "bias": -3.19,
-          "count": 136
+          "name": "Finance",
+          "bias": -2.91,
+          "count": 13
         }
       ],
       "neg": [
         {
-          "name": "Manufacturing",
-          "bias": -20.15,
-          "count": 2
+          "name": "Utilities",
+          "bias": -17,
+          "count": 1
         },
         {
           "name": "Materials",
@@ -4725,32 +4725,32 @@
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-05T22:41:29.505Z",
-          "pos": 11,
-          "neu": 80,
-          "neg": 9,
-          "count": 8
+          "label": "2026-12-06T06:56:40.696Z",
+          "pos": 7,
+          "neu": 77,
+          "neg": 16,
+          "count": 3
         },
         {
-          "label": "2026-12-05T23:41:29.505Z",
-          "pos": 11,
-          "neu": 79,
+          "label": "2026-12-06T07:56:40.696Z",
+          "pos": 0,
+          "neu": 0,
+          "neg": 0,
+          "count": 0
+        },
+        {
+          "label": "2026-12-06T08:56:40.696Z",
+          "pos": 4,
+          "neu": 83,
+          "neg": 13,
+          "count": 2
+        },
+        {
+          "label": "2026-12-06T09:56:40.696Z",
+          "pos": 3,
+          "neu": 86,
           "neg": 11,
-          "count": 12
-        },
-        {
-          "label": "2026-12-06T00:41:29.505Z",
-          "pos": 15,
-          "neu": 73,
-          "neg": 11,
-          "count": 10
-        },
-        {
-          "label": "2026-12-06T01:41:29.505Z",
-          "pos": 2,
-          "neu": 84,
-          "neg": 14,
-          "count": 15
+          "count": 11
         }
       ]
     }
@@ -4958,6 +4958,26 @@
         "category": "world"
       },
       {
+        "title": "CIA director reveals warning to Cuban regime as Trump administration turns its attention to Havana",
+        "link": "https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "CIA Director John Ratcliffe says he warned Havana officials in May not to share Nicolás Maduro's fate, claiming Trump won't tolerate adversaries there.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-06T07:01:57.000Z",
+        "sentiment": {
+          "posP": 4.1,
+          "negP": 15.2,
+          "neuP": 80.7,
+          "label": "negative",
+          "confidence": 0.56
+        },
+        "category": "usa"
+      },
+      {
         "title": "Trump’s transportation chief Sean Duffy orders FAA to protect John Wayne Airport name in California",
         "link": "https://www.foxnews.com/politics/trumps-transportation-chief-sean-duffy-orders-faa-protect-john-wayne-airport-name-california",
         "source": "Fox News",
@@ -4974,26 +4994,6 @@
           "neuP": 93.7,
           "label": "positive",
           "confidence": 0.38
-        },
-        "category": "usa"
-      },
-      {
-        "title": "National Guard brings Christmas cheer to DC children as Trump's capital safety crackdown tops 20,000 arrests",
-        "link": "https://www.foxnews.com/politics/national-guard-brings-christmas-cheer-dc-children-trumps-capital-safety-crackdown-tops-20000-arrests",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "National Guard troops marched five miles through Washington, D.C., carrying Christmas presents for young patients at Children's National Hospital.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-06T01:28:16.000Z",
-        "sentiment": {
-          "posP": 21.7,
-          "negP": 6.7,
-          "neuP": 71.6,
-          "label": "positive",
-          "confidence": 0.76
         },
         "category": "usa"
       }
@@ -5200,6 +5200,26 @@
         "category": "world"
       },
       {
+        "title": "CIA director reveals warning to Cuban regime as Trump administration turns its attention to Havana",
+        "link": "https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "CIA Director John Ratcliffe says he warned Havana officials in May not to share Nicolás Maduro's fate, claiming Trump won't tolerate adversaries there.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-06T07:01:57.000Z",
+        "sentiment": {
+          "posP": 4.1,
+          "negP": 15.2,
+          "neuP": 80.7,
+          "label": "negative",
+          "confidence": 0.56
+        },
+        "category": "usa"
+      },
+      {
         "title": "Trump’s transportation chief Sean Duffy orders FAA to protect John Wayne Airport name in California",
         "link": "https://www.foxnews.com/politics/trumps-transportation-chief-sean-duffy-orders-faa-protect-john-wayne-airport-name-california",
         "source": "Fox News",
@@ -5240,46 +5260,6 @@
         "category": "usa"
       },
       {
-        "title": "The Americans Who Are Giving Up on Polarized Politics",
-        "link": "https://www.nytimes.com/2026/12/05/us/politics/grass-roots-politics.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "A decade into the Trump era, the grimly familiar patterns of American partisanship may be changing.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-05T10:00:56.000Z",
-        "sentiment": {
-          "posP": 9,
-          "negP": 8.6,
-          "neuP": 82.4,
-          "label": "neutral",
-          "confidence": 0.03
-        },
-        "category": "usa"
-      },
-      {
-        "title": "G.O.P. Leadership Fight Reveals the Party’s Trump Conundrum",
-        "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-republican-party-chairman-fight.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The president’s handpicked chair of the Republican National Committee is facing a challenge that has exposed the party’s divide over how to move forward after brutal midterm defeats.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-05T10:01:59.000Z",
-        "sentiment": {
-          "posP": 3.1,
-          "negP": 24.8,
-          "neuP": 72.1,
-          "label": "negative",
-          "confidence": 0.84
-        },
-        "category": "usa"
-      },
-      {
         "title": "Trump Golf Course Case Takes Toxic Turn in Judge Reyes’s Inbox",
         "link": "https://www.nytimes.com/2026/12/05/us/politics/judge-reyes-threats-golf-course-trump.html",
         "source": "NYT",
@@ -5316,6 +5296,26 @@
           "neuP": 80.2,
           "label": "positive",
           "confidence": 0.78
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump names Mike Waltz as White House press secretary",
+        "link": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Trump announced late Friday that U.S. Ambassador to the United Nations Mike Waltz will serve as his next White House press secretary starting in January.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-06T03:13:00.000Z",
+        "sentiment": {
+          "posP": 7.6,
+          "negP": 0,
+          "neuP": 92.4,
+          "label": "positive",
+          "confidence": 0.42
         },
         "category": "usa"
       },
@@ -5380,86 +5380,6 @@
         "category": "usa"
       },
       {
-        "title": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
-        "link": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-05T23:12:01.000Z",
-        "sentiment": {
-          "posP": 4.8,
-          "negP": 15.7,
-          "neuP": 79.5,
-          "label": "negative",
-          "confidence": 0.59
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Man shot by ICE agent in San Antonio \"didn't do anything,\" witness says",
-        "link": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The shooting was the latest involving federal immigration agents during President Trump's second term.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-05T21:03:52.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump names Mike Waltz as White House press secretary",
-        "link": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Trump announced late Friday that U.S. Ambassador to the United Nations Mike Waltz will serve as his next White House press secretary starting in January.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-05T19:43:19.000Z",
-        "sentiment": {
-          "posP": 7.6,
-          "negP": 0,
-          "neuP": 92.4,
-          "label": "positive",
-          "confidence": 0.42
-        },
-        "category": "usa"
-      },
-      {
-        "title": "U.N. Ambassador Mike Waltz named as new White House press secretary",
-        "link": "https://www.nbcnews.com/politics/politics-news/un-ambassador-michael-waltz-press-secretary-rcna612944",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Donald Trump said late Friday that U.S.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-05T04:40:33.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
-        },
-        "category": "usa"
-      },
-      {
         "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
         "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
         "source": "CNBC",
@@ -5478,55 +5398,135 @@
           "confidence": 0.62
         },
         "category": "usa"
+      },
+      {
+        "title": "Trump names Michael Waltz as White House press secretary",
+        "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-05T15:01:02.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 0,
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump Says Colombia Will Accept Deportees, Ending Tariff Standoff",
+        "link": "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497",
+        "source": "WSJ",
+        "sourceDomain": "wsj.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The president has made immigration an early priority to start second term, with ICE making more than 900 arrests Sunday.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2025-01-27T03:59:00.000Z",
+        "sentiment": {
+          "posP": 7.9,
+          "negP": 9.7,
+          "neuP": 82.4,
+          "label": "neutral",
+          "confidence": 0.14
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump Says He Wants to 'Clean Out' Gaza, Send Refugees to Egypt and Jordan",
+        "link": "https://www.wsj.com/articles/trump-says-he-wants-to-clean-out-gaza-send-refugees-to-egypt-and-jordan-d90beccc",
+        "source": "WSJ",
+        "sourceDomain": "wsj.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The president, calling the heavily bombed enclave “a demolition site,” proposed relocating Palestinians temporarily or long-term, a move rejected by Arab countries since the war began.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2025-01-26T23:30:00.000Z",
+        "sentiment": {
+          "posP": 5.9,
+          "negP": 15.7,
+          "neuP": 78.4,
+          "label": "negative",
+          "confidence": 0.67
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Beijing Signals Readiness to Talk to Trump's Team, Even Old Foes",
+        "link": "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec",
+        "source": "WSJ",
+        "sourceDomain": "wsj.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The Chinese foreign minister spoke by phone with Marco Rubio, the new secretary of state who has been a critic of Beijing.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2025-01-25T00:58:00.000Z",
+        "sentiment": {
+          "posP": 5.5,
+          "negP": 14.1,
+          "neuP": 80.4,
+          "label": "negative",
+          "confidence": 0.48
+        },
+        "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 6.36,
-      "neu": 86.77,
-      "neg": 6.87,
-      "count": 45
+      "pos": 5.99,
+      "neu": 87.51,
+      "neg": 6.5,
+      "count": 39
     },
     "sourceLeaderboard": [
       {
         "source": "Washington Post",
-        "pos": 5.9,
-        "neu": 86.56,
-        "neg": 7.54,
+        "pos": 4.31,
+        "neu": 87.21,
+        "neg": 8.48,
         "count": 10
       },
       {
         "source": "CBS News",
-        "pos": 3.17,
-        "neu": 91.6,
-        "neg": 5.23,
-        "count": 7
+        "pos": 3.48,
+        "neu": 92.34,
+        "neg": 4.18,
+        "count": 5
       },
       {
         "source": "NYT",
-        "pos": 7.48,
-        "neu": 82.37,
-        "neg": 10.15,
-        "count": 6
+        "pos": 8.2,
+        "neu": 84.92,
+        "neg": 6.88,
+        "count": 4
       },
       {
-        "source": "NBC News",
-        "pos": 6.26,
-        "neu": 92.14,
-        "neg": 1.6,
-        "count": 5
-      },
-      {
-        "source": "ABC News",
-        "pos": 11.1,
-        "neu": 80.68,
-        "neg": 8.22,
-        "count": 5
+        "source": "Fox News",
+        "pos": 10.27,
+        "neu": 84.25,
+        "neg": 5.47,
+        "count": 4
       },
       {
         "source": "WSJ",
         "pos": 4.83,
         "neu": 85.3,
         "neg": 9.88,
+        "count": 4
+      },
+      {
+        "source": "ABC News",
+        "pos": 9.52,
+        "neu": 88.03,
+        "neg": 2.45,
         "count": 4
       },
       {
@@ -5537,10 +5537,10 @@
         "count": 3
       },
       {
-        "source": "Fox News",
-        "pos": 12.33,
-        "neu": 85.43,
-        "neg": 2.23,
+        "source": "NBC News",
+        "pos": 8.27,
+        "neu": 89.07,
+        "neg": 2.67,
         "count": 3
       },
       {
@@ -5554,24 +5554,24 @@
     "topicSentiment": [
       {
         "topic": "Campaign / Politics",
-        "pos": 8.12,
-        "neu": 82.51,
-        "neg": 9.36,
-        "count": 21
+        "pos": 8.52,
+        "neu": 83.63,
+        "neg": 7.85,
+        "count": 16
       },
       {
         "topic": "Policy",
-        "pos": 3.91,
-        "neu": 92.3,
-        "neg": 3.79,
+        "pos": 3.64,
+        "neu": 90.88,
+        "neg": 5.48,
         "count": 9
       },
       {
         "topic": "Public Statements",
-        "pos": 5.36,
-        "neu": 93.27,
-        "neg": 1.36,
-        "count": 8
+        "pos": 4.5,
+        "neu": 93.68,
+        "neg": 1.82,
+        "count": 6
       },
       {
         "topic": "Foreign Policy",
@@ -5590,9 +5590,9 @@
       {
         "topic": "Legal",
         "pos": 0,
-        "neu": 84.5,
-        "neg": 15.5,
-        "count": 1
+        "neu": 92.25,
+        "neg": 7.75,
+        "count": 2
       }
     ]
   },
@@ -5619,28 +5619,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-05T22:41:29.506Z",
+        "label": "2026-12-06T06:56:40.700Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-05T23:41:29.506Z",
+        "label": "2026-12-06T07:56:40.700Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-06T00:41:29.506Z",
+        "label": "2026-12-06T08:56:40.700Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-06T01:41:29.506Z",
+        "label": "2026-12-06T09:56:40.700Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5649,28 +5649,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-05T22:41:29.506Z",
+        "label": "2026-12-06T06:56:40.700Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-05T23:41:29.506Z",
+        "label": "2026-12-06T07:56:40.700Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-06T00:41:29.506Z",
+        "label": "2026-12-06T08:56:40.700Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-06T01:41:29.506Z",
+        "label": "2026-12-06T09:56:40.700Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5750,7 +5750,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-06T02:41:29.507Z",
+    "generatedAt": "2026-12-06T10:56:40.702Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5871,8 +5871,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 185,
-      "potusArticles": 45,
+      "usaArticles": 183,
+      "potusArticles": 39,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
