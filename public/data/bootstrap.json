@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T10:56:40.694Z",
+  "generatedAt": "2026-12-06T19:10:13.359Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 183,
-    "potusArticles": 39
+    "usaArticles": 186,
+    "potusArticles": 36
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-06T06:56:40.694Z",
+          "label": "2026-12-06T15:10:13.359Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-06T07:56:40.694Z",
+          "label": "2026-12-06T16:10:13.359Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-06T08:56:40.694Z",
+          "label": "2026-12-06T17:10:13.359Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-06T09:56:40.694Z",
+          "label": "2026-12-06T18:10:13.359Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-06T06:56:40.694Z",
+          "label": "2026-12-06T15:10:13.360Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-06T07:56:40.694Z",
+          "label": "2026-12-06T16:10:13.360Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-06T08:56:40.694Z",
+          "label": "2026-12-06T17:10:13.360Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-06T09:56:40.694Z",
+          "label": "2026-12-06T18:10:13.360Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,32 +4555,39 @@
       }
     ],
     "sentiment": {
-      "pos": 7.44,
-      "neu": 81.79,
-      "neg": 10.77,
-      "count": 183
+      "pos": 7.63,
+      "neu": 83.89,
+      "neg": 8.48,
+      "count": 186
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 7.98,
-        "neu": 84.24,
-        "neg": 7.78,
-        "count": 43
+        "pos": 7.63,
+        "neu": 83.27,
+        "neg": 9.1,
+        "count": 41
       },
       {
         "source": "Fox News",
-        "pos": 12.03,
-        "neu": 76.2,
-        "neg": 11.77,
+        "pos": 11.67,
+        "neu": 79.97,
+        "neg": 8.35,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 3.29,
-        "neu": 82.9,
-        "neg": 13.81,
+        "pos": 5.23,
+        "neu": 89.85,
+        "neg": 4.92,
         "count": 26
+      },
+      {
+        "source": "NYT",
+        "pos": 7.8,
+        "neu": 83.02,
+        "neg": 9.19,
+        "count": 21
       },
       {
         "source": "WSJ",
@@ -4591,24 +4598,17 @@
       },
       {
         "source": "ABC News",
-        "pos": 7.9,
-        "neu": 85.67,
-        "neg": 6.43,
+        "pos": 8.27,
+        "neu": 85.42,
+        "neg": 6.31,
         "count": 20
       },
       {
         "source": "Washington Post",
-        "pos": 6.17,
-        "neu": 84.27,
-        "neg": 9.56,
+        "pos": 6.12,
+        "neu": 86.61,
+        "neg": 7.27,
         "count": 20
-      },
-      {
-        "source": "NYT",
-        "pos": 7.64,
-        "neu": 76.23,
-        "neg": 16.14,
-        "count": 16
       },
       {
         "source": "NPR",
@@ -4640,68 +4640,68 @@
           "count": 1
         },
         {
-          "name": "Materials",
-          "bias": -14.6,
-          "count": 1
-        },
-        {
           "name": "Communication",
           "bias": -14,
           "count": 1
         },
         {
+          "name": "Materials",
+          "bias": 6.94,
+          "count": 7
+        },
+        {
           "name": "Real Estate",
           "bias": 5.9,
           "count": 1
         },
         {
-          "name": "Manufacturing",
-          "bias": -3.85,
-          "count": 2
-        },
-        {
           "name": "Healthcare",
-          "bias": -3.71,
+          "bias": -4.15,
           "count": 10
         },
         {
+          "name": "Energy",
+          "bias": 3.57,
+          "count": 14
+        },
+        {
           "name": "Finance",
-          "bias": -2.91,
-          "count": 13
+          "bias": -1.76,
+          "count": 17
         },
         {
           "name": "Technology",
-          "bias": -2.86,
-          "count": 131
-        },
-        {
-          "name": "Energy",
-          "bias": 1.28,
-          "count": 13
+          "bias": -0.15,
+          "count": 138
         }
       ],
       "pos": [
         {
+          "name": "Materials",
+          "bias": 6.94,
+          "count": 7
+        },
+        {
           "name": "Real Estate",
           "bias": 5.9,
           "count": 1
+        },
+        {
+          "name": "Energy",
+          "bias": 3.57,
+          "count": 14
         }
       ],
       "neu": [
         {
-          "name": "Manufacturing",
-          "bias": -3.85,
-          "count": 2
-        },
-        {
-          "name": "Healthcare",
-          "bias": -3.71,
-          "count": 10
-        },
-        {
           "name": "Finance",
-          "bias": -2.91,
-          "count": 13
+          "bias": -1.76,
+          "count": 17
+        },
+        {
+          "name": "Technology",
+          "bias": -0.15,
+          "count": 138
         }
       ],
       "neg": [
@@ -4711,46 +4711,46 @@
           "count": 1
         },
         {
-          "name": "Materials",
-          "bias": -14.6,
-          "count": 1
-        },
-        {
           "name": "Communication",
           "bias": -14,
           "count": 1
+        },
+        {
+          "name": "Healthcare",
+          "bias": -4.15,
+          "count": 10
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-06T06:56:40.696Z",
-          "pos": 7,
-          "neu": 77,
-          "neg": 16,
-          "count": 3
-        },
-        {
-          "label": "2026-12-06T07:56:40.696Z",
-          "pos": 0,
-          "neu": 0,
-          "neg": 0,
-          "count": 0
-        },
-        {
-          "label": "2026-12-06T08:56:40.696Z",
-          "pos": 4,
-          "neu": 83,
-          "neg": 13,
-          "count": 2
-        },
-        {
-          "label": "2026-12-06T09:56:40.696Z",
+          "label": "2026-12-06T15:10:13.361Z",
           "pos": 3,
-          "neu": 86,
-          "neg": 11,
-          "count": 11
+          "neu": 95,
+          "neg": 2,
+          "count": 7
+        },
+        {
+          "label": "2026-12-06T16:10:13.361Z",
+          "pos": 9,
+          "neu": 83,
+          "neg": 8,
+          "count": 13
+        },
+        {
+          "label": "2026-12-06T17:10:13.361Z",
+          "pos": 7,
+          "neu": 85,
+          "neg": 8,
+          "count": 23
+        },
+        {
+          "label": "2026-12-06T18:10:13.361Z",
+          "pos": 10,
+          "neu": 85,
+          "neg": 5,
+          "count": 20
         }
       ]
     }
@@ -4958,42 +4958,42 @@
         "category": "world"
       },
       {
-        "title": "CIA director reveals warning to Cuban regime as Trump administration turns its attention to Havana",
-        "link": "https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana",
+        "title": "Incoming press secretary Mike Waltz vows to bring ‘fighter’ mentality to briefing room",
+        "link": "https://www.foxnews.com/media/incoming-press-secretary-mike-waltz-vows-bring-fighter-mentality-press-briefing-room",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "CIA Director John Ratcliffe says he warned Havana officials in May not to share Nicolás Maduro's fate, claiming Trump won't tolerate adversaries there.",
+        "description": "Mike Waltz says Trump wants a fighter in the White House briefing room as he compares handling reporters to confronting North Korea, Iran and terrorists.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-06T07:01:57.000Z",
+        "publishedAt": "2026-12-06T17:22:06.000Z",
         "sentiment": {
-          "posP": 4.1,
-          "negP": 15.2,
-          "neuP": 80.7,
+          "posP": 3.9,
+          "negP": 13.8,
+          "neuP": 82.3,
           "label": "negative",
-          "confidence": 0.56
+          "confidence": 0.62
         },
         "category": "usa"
       },
       {
-        "title": "Trump’s transportation chief Sean Duffy orders FAA to protect John Wayne Airport name in California",
-        "link": "https://www.foxnews.com/politics/trumps-transportation-chief-sean-duffy-orders-faa-protect-john-wayne-airport-name-california",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
+        "title": "For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality",
+        "link": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Sean Duffy says the FAA will keep John Wayne Airport's name on federal charts and add new waypoints JOHNW, WAYNN and TDUKE over Orange County.",
+        "description": "A president accustomed to dictating the terms of the debate misjudged the politics of the Nvidia scandal and is learning lessons about the limits of his power in a post-midterm Washington.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-06T01:52:45.000Z",
+        "publishedAt": "2026-12-06T18:26:27.000Z",
         "sentiment": {
-          "posP": 6.3,
-          "negP": 0,
-          "neuP": 93.7,
-          "label": "positive",
-          "confidence": 0.38
+          "posP": 0,
+          "negP": 13.6,
+          "neuP": 86.4,
+          "label": "negative",
+          "confidence": 0.7
         },
         "category": "usa"
       }
@@ -5200,182 +5200,122 @@
         "category": "world"
       },
       {
-        "title": "CIA director reveals warning to Cuban regime as Trump administration turns its attention to Havana",
-        "link": "https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana",
+        "title": "Incoming press secretary Mike Waltz vows to bring ‘fighter’ mentality to briefing room",
+        "link": "https://www.foxnews.com/media/incoming-press-secretary-mike-waltz-vows-bring-fighter-mentality-press-briefing-room",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "CIA Director John Ratcliffe says he warned Havana officials in May not to share Nicolás Maduro's fate, claiming Trump won't tolerate adversaries there.",
+        "description": "Mike Waltz says Trump wants a fighter in the White House briefing room as he compares handling reporters to confronting North Korea, Iran and terrorists.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-06T07:01:57.000Z",
+        "publishedAt": "2026-12-06T17:22:06.000Z",
         "sentiment": {
-          "posP": 4.1,
-          "negP": 15.2,
-          "neuP": 80.7,
+          "posP": 3.9,
+          "negP": 13.8,
+          "neuP": 82.3,
           "label": "negative",
-          "confidence": 0.56
+          "confidence": 0.62
         },
         "category": "usa"
       },
       {
-        "title": "Trump’s transportation chief Sean Duffy orders FAA to protect John Wayne Airport name in California",
-        "link": "https://www.foxnews.com/politics/trumps-transportation-chief-sean-duffy-orders-faa-protect-john-wayne-airport-name-california",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
+        "title": "For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality",
+        "link": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Sean Duffy says the FAA will keep John Wayne Airport's name on federal charts and add new waypoints JOHNW, WAYNN and TDUKE over Orange County.",
+        "description": "A president accustomed to dictating the terms of the debate misjudged the politics of the Nvidia scandal and is learning lessons about the limits of his power in a post-midterm Washington.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-06T01:52:45.000Z",
+        "publishedAt": "2026-12-06T18:26:27.000Z",
         "sentiment": {
-          "posP": 6.3,
-          "negP": 0,
-          "neuP": 93.7,
-          "label": "positive",
+          "posP": 0,
+          "negP": 13.6,
+          "neuP": 86.4,
+          "label": "negative",
+          "confidence": 0.7
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.",
+        "link": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The chemical industry has pushed the administration to exempt scores of polluters from new regulations.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-06T14:39:40.000Z",
+        "sentiment": {
+          "posP": 4.9,
+          "negP": 10.6,
+          "neuP": 84.5,
+          "label": "negative",
           "confidence": 0.38
         },
         "category": "usa"
       },
       {
-        "title": "National Guard brings Christmas cheer to DC children as Trump's capital safety crackdown tops 20,000 arrests",
-        "link": "https://www.foxnews.com/politics/national-guard-brings-christmas-cheer-dc-children-trumps-capital-safety-crackdown-tops-20000-arrests",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "National Guard troops marched five miles through Washington, D.C., carrying Christmas presents for young patients at Children's National Hospital.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-06T01:28:16.000Z",
-        "sentiment": {
-          "posP": 21.7,
-          "negP": 6.7,
-          "neuP": 71.6,
-          "label": "positive",
-          "confidence": 0.76
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump Golf Course Case Takes Toxic Turn in Judge Reyes’s Inbox",
-        "link": "https://www.nytimes.com/2026/12/05/us/politics/judge-reyes-threats-golf-course-trump.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "What began as a dispute over a D.C. golf course has become a magnet for bitter and belligerent letters to the judge handling it.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-05T10:00:30.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 15.5,
-          "neuP": 84.5,
-          "label": "negative",
-          "confidence": 0.67
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Casino Executive and Seller of Military Arms Among Trump’s Recent Pardon Recipients",
-        "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-pardon-recipients-casino-executive-arms-seller.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "In his second term, President Trump has used his clemency powers widely, including to grant relief to people convicted of white collar crimes.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-05T23:47:23.000Z",
-        "sentiment": {
-          "posP": 19.8,
-          "negP": 0,
-          "neuP": 80.2,
-          "label": "positive",
-          "confidence": 0.78
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump names Mike Waltz as White House press secretary",
-        "link": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
+        "title": "Blanche:  \"No evidence\" Jensen Huang has been offered pardon",
+        "link": "https://www.cbsnews.com/news/todd-blanche-jensen-huang-pardon-trump/",
         "source": "CBS News",
         "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Trump announced late Friday that U.S. Ambassador to the United Nations Mike Waltz will serve as his next White House press secretary starting in January.",
+        "description": "Attorney General Todd Blanche said that he's seen \"no evidence\" that Nvidia CEO Jensen Huang has been offered a pardon by President Trump.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-06T03:13:00.000Z",
+        "publishedAt": "2026-12-06T18:55:13.000Z",
         "sentiment": {
-          "posP": 7.6,
-          "negP": 0,
-          "neuP": 92.4,
-          "label": "positive",
-          "confidence": 0.42
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Head Start could soon see major changes under White House proposal",
-        "link": "https://www.cbsnews.com/news/head-start-could-see-major-changes-white-house-proposal/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Founded in 1965, Head Start, an early childhood education program, has historically seen itself as an anti-poverty program.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-06T02:20:26.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
+          "posP": 12.8,
+          "negP": 12.2,
+          "neuP": 75,
           "label": "neutral",
-          "confidence": 0
+          "confidence": 0.05
         },
         "category": "usa"
       },
       {
-        "title": "Trump administration set to overhaul early childhood education program that serves over 700,000",
-        "link": "https://www.cbsnews.com/video/trump-administration-to-overhaul-early-childhood-education-program-that-serves-over-700000/",
+        "title": "GOP lawmaker says midterms \"woke up a lot of the Republicans\" about White House relationship",
+        "link": "https://www.cbsnews.com/video/gop-lawmaker-says-midterms-woke-up-a-lot-of-the-republicans-about-white-house-relationship/",
         "source": "CBS News",
         "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The Trump administration is planning to overhaul Head Start, an early childhood education program that serves over 700,000 children, by slashing 80% of regulations. The Assistant Secretary at the Administration for Children and Families, Alex Adams, said the goal is \"flexibility.\" Mark Strassman reports.",
+        "description": "As part of a panel discussion from four outgoing GOP lawmakers on national security, Ukraine and other pressing issues, Rep. Don Bacon, who is retiring from Congress after this term, told \"Face the Nation with Margaret Brennan\" that the recent midterm election results \"woke up a lot of the Republicans\" about their relationship with the White House.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-06T01:55:00.000Z",
+        "publishedAt": "2026-12-06T18:26:32.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 3.6,
-          "neuP": 96.4,
-          "label": "negative",
-          "confidence": 0.27
+          "posP": 6.4,
+          "negP": 0,
+          "neuP": 93.6,
+          "label": "positive",
+          "confidence": 0.56
         },
         "category": "usa"
       },
       {
-        "title": "Trump says government has no plans to comply with John Wayne airport name change on maps",
-        "link": "https://www.cbsnews.com/video/trump-says-government-has-no-plans-to-comply-with-john-wayne-airport-name-change-on-maps/",
+        "title": "AG Todd Blanche says he's seen \"no evidence\" Nvidia's Jensen Huang has been offered a pardon",
+        "link": "https://www.cbsnews.com/video/ag-todd-blanche-says-hes-seen-no-evidence-nvidias-jensen-huang-has-been-offered-a-pardon/",
         "source": "CBS News",
         "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Trump doubled down on his support for actor John Wayne after a decision to strip his name from an Orange County airport over resurfaced remarks on white supremacy. Mr. Trump said the federal government will not comply with the change to aviation maps. Akiko Fujita has the details.",
+        "description": "Days after Nvidia CEO Jensen Huang faced hostile lawmakers from both parties on Capitol Hill, Attorney General Todd Blanche told \"Face the Nation with Margaret Brennan\" that he has \"no evidence\" that Huang has been offered a pardon or a shield from prosecution. Jensen Huang has not been charged with any crimes, and President Trump has said he believes he did nothing wrong.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-06T01:51:11.000Z",
+        "publishedAt": "2026-12-06T18:14:53.000Z",
         "sentiment": {
-          "posP": 5.8,
-          "negP": 3.3,
-          "neuP": 90.9,
+          "posP": 12.9,
+          "negP": 11.5,
+          "neuP": 75.6,
           "label": "neutral",
-          "confidence": 0.18
+          "confidence": 0.06
         },
         "category": "usa"
       },
@@ -5400,22 +5340,62 @@
         "category": "usa"
       },
       {
-        "title": "Trump names Michael Waltz as White House press secretary",
-        "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
+        "title": "Todd Blanche says he doesn’t believe Jensen Huang, Nvidia broke laws: Full interview",
+        "link": "https://www.nbcnews.com/meet-the-press/video/todd-blanche-says-he-doesn-t-believe-jensen-huang-nvidia-broke-laws-full-interview-274736709978",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
+        "description": "Attorney General Todd Blanche tells Meet the Press the White House and Justice Department need to let investigations into Jensen Huang and Nvidia “run their course.”",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-05T15:01:02.000Z",
+        "publishedAt": "2026-12-06T14:42:56.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
+          "posP": 7.9,
+          "negP": 6.5,
+          "neuP": 85.6,
           "label": "neutral",
-          "confidence": 0
+          "confidence": 0.15
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Chris Van Hollen says ‘the heart of’ Nvidia scrutiny is ‘political corruption in the White House’",
+        "link": "https://www.nbcnews.com/meet-the-press/video/chris-van-hollen-says-the-heart-of-nvidia-scrutiny-is-political-corruption-in-the-white-house-274735685992",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "In an exclusive interview with Meet the Press, Sen. Chris Van Hollen (D-Md.) reflects on Jensen Huang’s testimony before the Senate Banking Committee and shares his view of the White House’s role in role in Huang’s reinstatement as CEO of Nvidia.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-06T14:01:53.000Z",
+        "sentiment": {
+          "posP": 6.3,
+          "negP": 0,
+          "neuP": 93.7,
+          "label": "positive",
+          "confidence": 0.4
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump demands ‘giant’ Fed rate cut, days before an expected hike",
+        "link": "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Donald Trump on Sunday raged at the Federal Reserve in an all-caps post on social media, demanding a “giant” interest rate cut.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-06T18:09:29.000Z",
+        "sentiment": {
+          "posP": 7.5,
+          "negP": 22.7,
+          "neuP": 69.8,
+          "label": "negative",
+          "confidence": 0.62
         },
         "category": "usa"
       },
@@ -5478,41 +5458,61 @@
           "confidence": 0.48
         },
         "category": "usa"
+      },
+      {
+        "title": "Canada Is Becoming a Fentanyl Exporter, and a Target for Trump",
+        "link": "https://www.wsj.com/articles/canada-fentanyl-increase-organized-crime-00886863",
+        "source": "WSJ",
+        "sourceDomain": "wsj.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The drug is increasingly manufactured in and trafficked from the U.S.’s northern neighbor, though the numbers remain small compared with Mexico.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2025-01-24T22:56:00.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 0,
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
+        },
+        "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 5.99,
-      "neu": 87.51,
-      "neg": 6.5,
-      "count": 39
+      "pos": 5.77,
+      "neu": 87.37,
+      "neg": 6.86,
+      "count": 36
     },
     "sourceLeaderboard": [
       {
         "source": "Washington Post",
-        "pos": 4.31,
-        "neu": 87.21,
-        "neg": 8.48,
-        "count": 10
+        "pos": 2.49,
+        "neu": 93.54,
+        "neg": 3.98,
+        "count": 8
       },
       {
-        "source": "CBS News",
-        "pos": 3.48,
-        "neu": 92.34,
-        "neg": 4.18,
+        "source": "NBC News",
+        "pos": 9.3,
+        "neu": 83.26,
+        "neg": 7.44,
         "count": 5
       },
       {
         "source": "NYT",
-        "pos": 8.2,
-        "neu": 84.92,
-        "neg": 6.88,
+        "pos": 4.47,
+        "neu": 86.47,
+        "neg": 9.05,
         "count": 4
       },
       {
-        "source": "Fox News",
-        "pos": 10.27,
-        "neu": 84.25,
-        "neg": 5.47,
+        "source": "CBS News",
+        "pos": 9.03,
+        "neu": 81.55,
+        "neg": 9.43,
         "count": 4
       },
       {
@@ -5537,11 +5537,11 @@
         "count": 3
       },
       {
-        "source": "NBC News",
-        "pos": 8.27,
-        "neu": 89.07,
-        "neg": 2.67,
-        "count": 3
+        "source": "Fox News",
+        "pos": 6.45,
+        "neu": 86.65,
+        "neg": 6.9,
+        "count": 2
       },
       {
         "source": "Bloomberg",
@@ -5554,31 +5554,31 @@
     "topicSentiment": [
       {
         "topic": "Campaign / Politics",
-        "pos": 8.52,
-        "neu": 83.63,
-        "neg": 7.85,
-        "count": 16
+        "pos": 8.92,
+        "neu": 81.58,
+        "neg": 9.5,
+        "count": 12
       },
       {
         "topic": "Policy",
-        "pos": 3.64,
-        "neu": 90.88,
-        "neg": 5.48,
-        "count": 9
-      },
-      {
-        "topic": "Public Statements",
-        "pos": 4.5,
-        "neu": 93.68,
-        "neg": 1.82,
-        "count": 6
+        "pos": 3.8,
+        "neu": 90.33,
+        "neg": 5.87,
+        "count": 7
       },
       {
         "topic": "Foreign Policy",
-        "pos": 4.63,
-        "neu": 85.35,
-        "neg": 10.03,
-        "count": 4
+        "pos": 4.39,
+        "neu": 89.04,
+        "neg": 6.57,
+        "count": 7
+      },
+      {
+        "topic": "Public Statements",
+        "pos": 4.07,
+        "neu": 92.55,
+        "neg": 3.38,
+        "count": 6
       },
       {
         "topic": "Economy",
@@ -5590,8 +5590,8 @@
       {
         "topic": "Legal",
         "pos": 0,
-        "neu": 92.25,
-        "neg": 7.75,
+        "neu": 93.2,
+        "neg": 6.8,
         "count": 2
       }
     ]
@@ -5619,28 +5619,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-06T06:56:40.700Z",
+        "label": "2026-12-06T15:10:13.362Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-06T07:56:40.700Z",
+        "label": "2026-12-06T16:10:13.362Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-06T08:56:40.700Z",
+        "label": "2026-12-06T17:10:13.362Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-06T09:56:40.700Z",
+        "label": "2026-12-06T18:10:13.362Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5649,28 +5649,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-06T06:56:40.700Z",
+        "label": "2026-12-06T15:10:13.362Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-06T07:56:40.700Z",
+        "label": "2026-12-06T16:10:13.362Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-06T08:56:40.700Z",
+        "label": "2026-12-06T17:10:13.362Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-06T09:56:40.700Z",
+        "label": "2026-12-06T18:10:13.362Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5750,7 +5750,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-06T10:56:40.702Z",
+    "generatedAt": "2026-12-06T19:10:13.363Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5871,8 +5871,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 183,
-      "potusArticles": 39,
+      "usaArticles": 186,
+      "potusArticles": 36,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
