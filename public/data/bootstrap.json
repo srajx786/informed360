@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T21:35:05.973Z",
+  "generatedAt": "2026-12-06T02:41:29.503Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 183,
-    "potusArticles": 44
+    "usaArticles": 185,
+    "potusArticles": 45
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-05T17:35:05.974Z",
+          "label": "2026-12-05T22:41:29.503Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-05T18:35:05.974Z",
+          "label": "2026-12-05T23:41:29.503Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-05T19:35:05.974Z",
+          "label": "2026-12-06T00:41:29.503Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-05T20:35:05.974Z",
+          "label": "2026-12-06T01:41:29.503Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-05T17:35:05.974Z",
+          "label": "2026-12-05T22:41:29.503Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-05T18:35:05.974Z",
+          "label": "2026-12-05T23:41:29.503Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-05T19:35:05.974Z",
+          "label": "2026-12-06T00:41:29.503Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-05T20:35:05.974Z",
+          "label": "2026-12-06T01:41:29.503Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,31 +4555,31 @@
       }
     ],
     "sentiment": {
-      "pos": 7.6,
-      "neu": 82.35,
-      "neg": 10.05,
-      "count": 183
+      "pos": 8.07,
+      "neu": 81.62,
+      "neg": 10.31,
+      "count": 185
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 6.5,
-        "neu": 85.64,
-        "neg": 7.86,
-        "count": 42
+        "pos": 8.05,
+        "neu": 84.75,
+        "neg": 7.2,
+        "count": 43
       },
       {
         "source": "Fox News",
-        "pos": 8.12,
-        "neu": 77.92,
-        "neg": 13.96,
+        "pos": 12.98,
+        "neu": 76.06,
+        "neg": 10.96,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 7.26,
-        "neu": 83.5,
-        "neg": 9.25,
+        "pos": 3.9,
+        "neu": 83.21,
+        "neg": 12.89,
         "count": 26
       },
       {
@@ -4591,24 +4591,24 @@
       },
       {
         "source": "ABC News",
-        "pos": 11.29,
-        "neu": 82.52,
-        "neg": 6.19,
+        "pos": 10.86,
+        "neu": 83.25,
+        "neg": 5.88,
         "count": 20
       },
       {
         "source": "Washington Post",
-        "pos": 7.65,
-        "neu": 83.27,
+        "pos": 6.97,
+        "neu": 83.94,
         "neg": 9.09,
         "count": 20
       },
       {
         "source": "NYT",
-        "pos": 7.29,
-        "neu": 80.56,
-        "neg": 12.14,
-        "count": 17
+        "pos": 7.53,
+        "neu": 76.66,
+        "neg": 15.81,
+        "count": 18
       },
       {
         "source": "NPR",
@@ -4636,8 +4636,13 @@
       "rows": [
         {
           "name": "Manufacturing",
-          "bias": -19.87,
-          "count": 3
+          "bias": -20.15,
+          "count": 2
+        },
+        {
+          "name": "Materials",
+          "bias": -14.6,
+          "count": 1
         },
         {
           "name": "Communication",
@@ -4645,79 +4650,74 @@
           "count": 1
         },
         {
-          "name": "Materials",
-          "bias": -9.6,
+          "name": "Real Estate",
+          "bias": 5.9,
           "count": 1
         },
         {
+          "name": "Finance",
+          "bias": -4.32,
+          "count": 13
+        },
+        {
           "name": "Healthcare",
-          "bias": -7.81,
-          "count": 14
-        },
-        {
-          "name": "Real Estate",
-          "bias": -7.65,
-          "count": 2
-        },
-        {
-          "name": "Energy",
-          "bias": 2.62,
-          "count": 17
+          "bias": -4.01,
+          "count": 9
         },
         {
           "name": "Technology",
-          "bias": -2.14,
-          "count": 134
-        },
-        {
-          "name": "Finance",
-          "bias": -1.61,
-          "count": 12
+          "bias": -3.19,
+          "count": 136
         },
         {
           "name": "Utilities",
           "bias": -0.9,
           "count": 2
+        },
+        {
+          "name": "Energy",
+          "bias": 0.82,
+          "count": 11
         }
       ],
       "pos": [
         {
-          "name": "Energy",
-          "bias": 2.62,
-          "count": 17
+          "name": "Real Estate",
+          "bias": 5.9,
+          "count": 1
         }
       ],
       "neu": [
         {
-          "name": "Healthcare",
-          "bias": -7.81,
-          "count": 14
+          "name": "Finance",
+          "bias": -4.32,
+          "count": 13
         },
         {
-          "name": "Real Estate",
-          "bias": -7.65,
-          "count": 2
+          "name": "Healthcare",
+          "bias": -4.01,
+          "count": 9
         },
         {
           "name": "Technology",
-          "bias": -2.14,
-          "count": 134
+          "bias": -3.19,
+          "count": 136
         }
       ],
       "neg": [
         {
           "name": "Manufacturing",
-          "bias": -19.87,
-          "count": 3
+          "bias": -20.15,
+          "count": 2
+        },
+        {
+          "name": "Materials",
+          "bias": -14.6,
+          "count": 1
         },
         {
           "name": "Communication",
           "bias": -14,
-          "count": 1
-        },
-        {
-          "name": "Materials",
-          "bias": -9.6,
           "count": 1
         }
       ]
@@ -4725,32 +4725,32 @@
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-05T17:35:05.976Z",
+          "label": "2026-12-05T22:41:29.505Z",
           "pos": 11,
-          "neu": 82,
-          "neg": 7,
-          "count": 11
+          "neu": 80,
+          "neg": 9,
+          "count": 8
         },
         {
-          "label": "2026-12-05T18:35:05.976Z",
+          "label": "2026-12-05T23:41:29.505Z",
           "pos": 11,
-          "neu": 76,
-          "neg": 14,
+          "neu": 79,
+          "neg": 11,
+          "count": 12
+        },
+        {
+          "label": "2026-12-06T00:41:29.505Z",
+          "pos": 15,
+          "neu": 73,
+          "neg": 11,
           "count": 10
         },
         {
-          "label": "2026-12-05T19:35:05.976Z",
-          "pos": 6,
-          "neu": 79,
-          "neg": 15,
-          "count": 13
-        },
-        {
-          "label": "2026-12-05T20:35:05.976Z",
-          "pos": 4,
-          "neu": 83,
-          "neg": 12,
-          "count": 16
+          "label": "2026-12-06T01:41:29.505Z",
+          "pos": 2,
+          "neu": 84,
+          "neg": 14,
+          "count": 15
         }
       ]
     }
@@ -4958,42 +4958,42 @@
         "category": "world"
       },
       {
-        "title": "Billie Holiday pardoned by President Donald Trump nearly 80 years after notorious hotel room drug raid",
-        "link": "https://www.foxnews.com/entertainment/billie-holiday-pardoned-president-donald-trump-nearly-80-years-notorious-hotel-room-drug-raid",
+        "title": "Trump’s transportation chief Sean Duffy orders FAA to protect John Wayne Airport name in California",
+        "link": "https://www.foxnews.com/politics/trumps-transportation-chief-sean-duffy-orders-faa-protect-john-wayne-airport-name-california",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The posthumous pardon clears Billie Holiday's 1947 narcotics conviction from a Philadelphia raid that sent the jazz icon to prison for a year and a day.",
+        "description": "Sean Duffy says the FAA will keep John Wayne Airport's name on federal charts and add new waypoints JOHNW, WAYNN and TDUKE over Orange County.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-05T20:26:50.000Z",
+        "publishedAt": "2026-12-06T01:52:45.000Z",
         "sentiment": {
-          "posP": 17.3,
-          "negP": 13.1,
-          "neuP": 69.6,
-          "label": "neutral",
-          "confidence": 0
+          "posP": 6.3,
+          "negP": 0,
+          "neuP": 93.7,
+          "label": "positive",
+          "confidence": 0.38
         },
         "category": "usa"
       },
       {
-        "title": "Trump pumps brakes on 35,000 truckers who failed English checks in sweeping crackdown",
-        "link": "https://www.foxnews.com/politics/trump-pumps-brakes-35000-truckers-who-failed-english-checks-sweeping-crackdown",
+        "title": "National Guard brings Christmas cheer to DC children as Trump's capital safety crackdown tops 20,000 arrests",
+        "link": "https://www.foxnews.com/politics/national-guard-brings-christmas-cheer-dc-children-trumps-capital-safety-crackdown-tops-20000-arrests",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The Trump administration pulled over 35,000 truck drivers off roads over failed English proficiency tests in a crackdown on commercial trucking safety.",
+        "description": "National Guard troops marched five miles through Washington, D.C., carrying Christmas presents for young patients at Children's National Hospital.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-05T19:21:02.000Z",
+        "publishedAt": "2026-12-06T01:28:16.000Z",
         "sentiment": {
-          "posP": 6.9,
-          "negP": 16.3,
-          "neuP": 76.8,
-          "label": "negative",
-          "confidence": 0.59
+          "posP": 21.7,
+          "negP": 6.7,
+          "neuP": 71.6,
+          "label": "positive",
+          "confidence": 0.76
         },
         "category": "usa"
       }
@@ -5200,62 +5200,42 @@
         "category": "world"
       },
       {
-        "title": "Billie Holiday pardoned by President Donald Trump nearly 80 years after notorious hotel room drug raid",
-        "link": "https://www.foxnews.com/entertainment/billie-holiday-pardoned-president-donald-trump-nearly-80-years-notorious-hotel-room-drug-raid",
+        "title": "Trump’s transportation chief Sean Duffy orders FAA to protect John Wayne Airport name in California",
+        "link": "https://www.foxnews.com/politics/trumps-transportation-chief-sean-duffy-orders-faa-protect-john-wayne-airport-name-california",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The posthumous pardon clears Billie Holiday's 1947 narcotics conviction from a Philadelphia raid that sent the jazz icon to prison for a year and a day.",
+        "description": "Sean Duffy says the FAA will keep John Wayne Airport's name on federal charts and add new waypoints JOHNW, WAYNN and TDUKE over Orange County.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-05T20:26:50.000Z",
+        "publishedAt": "2026-12-06T01:52:45.000Z",
         "sentiment": {
-          "posP": 17.3,
-          "negP": 13.1,
-          "neuP": 69.6,
-          "label": "neutral",
-          "confidence": 0
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump pumps brakes on 35,000 truckers who failed English checks in sweeping crackdown",
-        "link": "https://www.foxnews.com/politics/trump-pumps-brakes-35000-truckers-who-failed-english-checks-sweeping-crackdown",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The Trump administration pulled over 35,000 truck drivers off roads over failed English proficiency tests in a crackdown on commercial trucking safety.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-05T19:21:02.000Z",
-        "sentiment": {
-          "posP": 6.9,
-          "negP": 16.3,
-          "neuP": 76.8,
-          "label": "negative",
-          "confidence": 0.59
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
-        "link": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-05T13:08:28.000Z",
-        "sentiment": {
-          "posP": 6.9,
+          "posP": 6.3,
           "negP": 0,
-          "neuP": 93.1,
+          "neuP": 93.7,
           "label": "positive",
-          "confidence": 0.48
+          "confidence": 0.38
+        },
+        "category": "usa"
+      },
+      {
+        "title": "National Guard brings Christmas cheer to DC children as Trump's capital safety crackdown tops 20,000 arrests",
+        "link": "https://www.foxnews.com/politics/national-guard-brings-christmas-cheer-dc-children-trumps-capital-safety-crackdown-tops-20000-arrests",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "National Guard troops marched five miles through Washington, D.C., carrying Christmas presents for young patients at Children's National Hospital.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-06T01:28:16.000Z",
+        "sentiment": {
+          "posP": 21.7,
+          "negP": 6.7,
+          "neuP": 71.6,
+          "label": "positive",
+          "confidence": 0.76
         },
         "category": "usa"
       },
@@ -5320,22 +5300,102 @@
         "category": "usa"
       },
       {
-        "title": "Jensen Huang Is Republicans’ Get-Out-of-Trump-Free Card",
-        "link": "https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-congress.html",
+        "title": "Casino Executive and Seller of Military Arms Among Trump’s Recent Pardon Recipients",
+        "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-pardon-recipients-casino-executive-arms-seller.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "This week in politics: the unlikely scandal giving Republicans and Democrats common ground.",
+        "description": "In his second term, President Trump has used his clemency powers widely, including to grant relief to people convicted of white collar crimes.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-05T18:09:30.000Z",
+        "publishedAt": "2026-12-05T23:47:23.000Z",
         "sentiment": {
-          "posP": 10.8,
-          "negP": 13,
-          "neuP": 76.2,
+          "posP": 19.8,
+          "negP": 0,
+          "neuP": 80.2,
+          "label": "positive",
+          "confidence": 0.78
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Head Start could soon see major changes under White House proposal",
+        "link": "https://www.cbsnews.com/news/head-start-could-see-major-changes-white-house-proposal/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Founded in 1965, Head Start, an early childhood education program, has historically seen itself as an anti-poverty program.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-06T02:20:26.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 0,
+          "neuP": 100,
           "label": "neutral",
-          "confidence": 0.13
+          "confidence": 0
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump administration set to overhaul early childhood education program that serves over 700,000",
+        "link": "https://www.cbsnews.com/video/trump-administration-to-overhaul-early-childhood-education-program-that-serves-over-700000/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The Trump administration is planning to overhaul Head Start, an early childhood education program that serves over 700,000 children, by slashing 80% of regulations. The Assistant Secretary at the Administration for Children and Families, Alex Adams, said the goal is \"flexibility.\" Mark Strassman reports.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-06T01:55:00.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 3.6,
+          "neuP": 96.4,
+          "label": "negative",
+          "confidence": 0.27
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump says government has no plans to comply with John Wayne airport name change on maps",
+        "link": "https://www.cbsnews.com/video/trump-says-government-has-no-plans-to-comply-with-john-wayne-airport-name-change-on-maps/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Trump doubled down on his support for actor John Wayne after a decision to strip his name from an Orange County airport over resurfaced remarks on white supremacy. Mr. Trump said the federal government will not comply with the change to aviation maps. Akiko Fujita has the details.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-06T01:51:11.000Z",
+        "sentiment": {
+          "posP": 5.8,
+          "negP": 3.3,
+          "neuP": 90.9,
+          "label": "neutral",
+          "confidence": 0.18
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
+        "link": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-05T23:12:01.000Z",
+        "sentiment": {
+          "posP": 4.8,
+          "negP": 15.7,
+          "neuP": 79.5,
+          "label": "negative",
+          "confidence": 0.59
         },
         "category": "usa"
       },
@@ -5360,26 +5420,6 @@
         "category": "usa"
       },
       {
-        "title": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
-        "link": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-05T19:49:19.000Z",
-        "sentiment": {
-          "posP": 4.8,
-          "negP": 15.7,
-          "neuP": 79.5,
-          "label": "negative",
-          "confidence": 0.59
-        },
-        "category": "usa"
-      },
-      {
         "title": "Trump names Mike Waltz as White House press secretary",
         "link": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
         "source": "CBS News",
@@ -5396,66 +5436,6 @@
           "neuP": 92.4,
           "label": "positive",
           "confidence": 0.42
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-        "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-05T16:58:33.000Z",
-        "sentiment": {
-          "posP": 11.8,
-          "negP": 0,
-          "neuP": 88.2,
-          "label": "positive",
-          "confidence": 0.62
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump names Michael Waltz as White House press secretary",
-        "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-05T15:01:02.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
-        },
-        "category": "usa"
-      },
-      {
-        "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-        "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-04T22:03:36.000Z",
-        "sentiment": {
-          "posP": 6.5,
-          "negP": 0,
-          "neuP": 93.5,
-          "label": "positive",
-          "confidence": 0.27
         },
         "category": "usa"
       },
@@ -5478,49 +5458,69 @@
           "confidence": 0
         },
         "category": "usa"
+      },
+      {
+        "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+        "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-05T16:58:33.000Z",
+        "sentiment": {
+          "posP": 11.8,
+          "negP": 0,
+          "neuP": 88.2,
+          "label": "positive",
+          "confidence": 0.62
+        },
+        "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 6.9,
-      "neu": 85.67,
-      "neg": 7.43,
-      "count": 44
+      "pos": 6.36,
+      "neu": 86.77,
+      "neg": 6.87,
+      "count": 45
     },
     "sourceLeaderboard": [
       {
         "source": "Washington Post",
-        "pos": 7.25,
-        "neu": 85.21,
+        "pos": 5.9,
+        "neu": 86.56,
         "neg": 7.54,
         "count": 10
       },
       {
-        "source": "NYT",
-        "pos": 6.11,
-        "neu": 83.33,
-        "neg": 10.56,
+        "source": "CBS News",
+        "pos": 3.17,
+        "neu": 91.6,
+        "neg": 5.23,
         "count": 7
       },
       {
-        "source": "NBC News",
-        "pos": 5.22,
-        "neu": 93.45,
-        "neg": 1.33,
+        "source": "NYT",
+        "pos": 7.48,
+        "neu": 82.37,
+        "neg": 10.15,
         "count": 6
       },
       {
-        "source": "ABC News",
-        "pos": 14.22,
-        "neu": 79.8,
-        "neg": 5.98,
+        "source": "NBC News",
+        "pos": 6.26,
+        "neu": 92.14,
+        "neg": 1.6,
         "count": 5
       },
       {
-        "source": "CBS News",
-        "pos": 4.1,
-        "neu": 88.47,
-        "neg": 7.42,
-        "count": 4
+        "source": "ABC News",
+        "pos": 11.1,
+        "neu": 80.68,
+        "neg": 8.22,
+        "count": 5
       },
       {
         "source": "WSJ",
@@ -5538,9 +5538,9 @@
       },
       {
         "source": "Fox News",
-        "pos": 11.07,
-        "neu": 79.13,
-        "neg": 9.8,
+        "pos": 12.33,
+        "neu": 85.43,
+        "neg": 2.23,
         "count": 3
       },
       {
@@ -5554,31 +5554,31 @@
     "topicSentiment": [
       {
         "topic": "Campaign / Politics",
-        "pos": 7.46,
-        "neu": 82.16,
-        "neg": 10.38,
-        "count": 18
+        "pos": 8.12,
+        "neu": 82.51,
+        "neg": 9.36,
+        "count": 21
       },
       {
         "topic": "Policy",
-        "pos": 5.4,
-        "neu": 89.15,
-        "neg": 5.45,
-        "count": 11
+        "pos": 3.91,
+        "neu": 92.3,
+        "neg": 3.79,
+        "count": 9
       },
       {
         "topic": "Public Statements",
-        "pos": 8.43,
-        "neu": 90.3,
-        "neg": 1.27,
-        "count": 6
+        "pos": 5.36,
+        "neu": 93.27,
+        "neg": 1.36,
+        "count": 8
       },
       {
         "topic": "Foreign Policy",
-        "pos": 5.08,
-        "neu": 86.9,
-        "neg": 8.02,
-        "count": 5
+        "pos": 4.63,
+        "neu": 85.35,
+        "neg": 10.03,
+        "count": 4
       },
       {
         "topic": "Economy",
@@ -5589,10 +5589,10 @@
       },
       {
         "topic": "Legal",
-        "pos": 7.5,
-        "neu": 82.35,
-        "neg": 10.15,
-        "count": 2
+        "pos": 0,
+        "neu": 84.5,
+        "neg": 15.5,
+        "count": 1
       }
     ]
   },
@@ -5619,28 +5619,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-05T17:35:05.978Z",
+        "label": "2026-12-05T22:41:29.506Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-05T18:35:05.978Z",
+        "label": "2026-12-05T23:41:29.506Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-05T19:35:05.978Z",
+        "label": "2026-12-06T00:41:29.506Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-05T20:35:05.978Z",
+        "label": "2026-12-06T01:41:29.506Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5649,28 +5649,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-05T17:35:05.978Z",
+        "label": "2026-12-05T22:41:29.506Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-05T18:35:05.978Z",
+        "label": "2026-12-05T23:41:29.506Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-05T19:35:05.978Z",
+        "label": "2026-12-06T00:41:29.506Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-05T20:35:05.978Z",
+        "label": "2026-12-06T01:41:29.506Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5750,7 +5750,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-05T21:35:05.979Z",
+    "generatedAt": "2026-12-06T02:41:29.507Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5871,8 +5871,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 183,
-      "potusArticles": 44,
+      "usaArticles": 185,
+      "potusArticles": 45,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
