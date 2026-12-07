@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T01:15:26.767Z",
+  "generatedAt": "2026-12-07T09:54:19.054Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 186,
-    "potusArticles": 38
+    "usaArticles": 189,
+    "potusArticles": 37
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-06T21:15:26.767Z",
+          "label": "2026-12-07T05:54:19.054Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-06T22:15:26.767Z",
+          "label": "2026-12-07T06:54:19.054Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-06T23:15:26.767Z",
+          "label": "2026-12-07T07:54:19.054Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-07T00:15:26.767Z",
+          "label": "2026-12-07T08:54:19.054Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-06T21:15:26.768Z",
+          "label": "2026-12-07T05:54:19.054Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-06T22:15:26.768Z",
+          "label": "2026-12-07T06:54:19.054Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-06T23:15:26.768Z",
+          "label": "2026-12-07T07:54:19.054Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-07T00:15:26.768Z",
+          "label": "2026-12-07T08:54:19.054Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,32 +4555,39 @@
       }
     ],
     "sentiment": {
-      "pos": 7.6,
-      "neu": 83.21,
-      "neg": 9.19,
-      "count": 186
+      "pos": 7.62,
+      "neu": 82.93,
+      "neg": 9.45,
+      "count": 189
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 9.02,
-        "neu": 82.07,
-        "neg": 8.91,
+        "pos": 9.68,
+        "neu": 82.18,
+        "neg": 8.15,
         "count": 42
       },
       {
         "source": "Fox News",
-        "pos": 6.5,
-        "neu": 79.08,
-        "neg": 14.43,
+        "pos": 6.61,
+        "neu": 78.41,
+        "neg": 14.98,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 7.2,
-        "neu": 86.62,
-        "neg": 6.19,
+        "pos": 5.26,
+        "neu": 86.11,
+        "neg": 8.63,
         "count": 26
+      },
+      {
+        "source": "NYT",
+        "pos": 7.46,
+        "neu": 82.68,
+        "neg": 9.87,
+        "count": 23
       },
       {
         "source": "WSJ",
@@ -4590,24 +4597,17 @@
         "count": 20
       },
       {
-        "source": "NYT",
-        "pos": 7.57,
-        "neu": 83.95,
-        "neg": 8.49,
-        "count": 20
-      },
-      {
         "source": "ABC News",
-        "pos": 7.84,
-        "neu": 86.75,
-        "neg": 5.42,
+        "pos": 9.2,
+        "neu": 86.11,
+        "neg": 4.7,
         "count": 20
       },
       {
         "source": "Washington Post",
-        "pos": 7.72,
-        "neu": 85.91,
-        "neg": 6.37,
+        "pos": 7.71,
+        "neu": 86.55,
+        "neg": 5.73,
         "count": 20
       },
       {
@@ -4635,19 +4635,14 @@
     "industryLeaderboard": {
       "rows": [
         {
-          "name": "Utilities",
-          "bias": -17,
-          "count": 1
-        },
-        {
           "name": "Communication",
           "bias": -14,
           "count": 1
         },
         {
           "name": "Materials",
-          "bias": 13.6,
-          "count": 2
+          "bias": 7.23,
+          "count": 4
         },
         {
           "name": "Real Estate",
@@ -4655,31 +4650,36 @@
           "count": 1
         },
         {
-          "name": "Energy",
-          "bias": -3.78,
-          "count": 14
+          "name": "Healthcare",
+          "bias": -4.21,
+          "count": 9
         },
         {
           "name": "Finance",
-          "bias": -2.36,
-          "count": 16
+          "bias": -3.31,
+          "count": 15
         },
         {
-          "name": "Healthcare",
-          "bias": -1.24,
-          "count": 13
+          "name": "Utilities",
+          "bias": 1.6,
+          "count": 2
         },
         {
           "name": "Technology",
-          "bias": -1.2,
-          "count": 137
+          "bias": -1.35,
+          "count": 140
+        },
+        {
+          "name": "Energy",
+          "bias": -1.32,
+          "count": 13
         }
       ],
       "pos": [
         {
           "name": "Materials",
-          "bias": 13.6,
-          "count": 2
+          "bias": 7.23,
+          "count": 4
         },
         {
           "name": "Real Estate",
@@ -4689,68 +4689,68 @@
       ],
       "neu": [
         {
-          "name": "Finance",
-          "bias": -2.36,
-          "count": 16
-        },
-        {
-          "name": "Healthcare",
-          "bias": -1.24,
-          "count": 13
+          "name": "Utilities",
+          "bias": 1.6,
+          "count": 2
         },
         {
           "name": "Technology",
-          "bias": -1.2,
-          "count": 137
+          "bias": -1.35,
+          "count": 140
+        },
+        {
+          "name": "Energy",
+          "bias": -1.32,
+          "count": 13
         }
       ],
       "neg": [
-        {
-          "name": "Utilities",
-          "bias": -17,
-          "count": 1
-        },
         {
           "name": "Communication",
           "bias": -14,
           "count": 1
         },
         {
-          "name": "Energy",
-          "bias": -3.78,
-          "count": 14
+          "name": "Healthcare",
+          "bias": -4.21,
+          "count": 9
+        },
+        {
+          "name": "Finance",
+          "bias": -3.31,
+          "count": 15
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-06T21:15:26.769Z",
-          "pos": 10,
-          "neu": 82,
+          "label": "2026-12-07T05:54:19.057Z",
+          "pos": 8,
+          "neu": 86,
+          "neg": 6,
+          "count": 4
+        },
+        {
+          "label": "2026-12-07T06:54:19.057Z",
+          "pos": 6,
+          "neu": 71,
+          "neg": 23,
+          "count": 2
+        },
+        {
+          "label": "2026-12-07T07:54:19.057Z",
+          "pos": 8,
+          "neu": 84,
           "neg": 8,
-          "count": 6
+          "count": 5
         },
         {
-          "label": "2026-12-06T22:15:26.769Z",
-          "pos": 4,
-          "neu": 87,
-          "neg": 9,
-          "count": 10
-        },
-        {
-          "label": "2026-12-06T23:15:26.769Z",
-          "pos": 7,
-          "neu": 81,
-          "neg": 12,
-          "count": 14
-        },
-        {
-          "label": "2026-12-07T00:15:26.769Z",
-          "pos": 7,
-          "neu": 85,
-          "neg": 8,
-          "count": 13
+          "label": "2026-12-07T08:54:19.057Z",
+          "pos": 6,
+          "neu": 84,
+          "neg": 10,
+          "count": 5
         }
       ]
     }
@@ -4958,42 +4958,42 @@
         "category": "world"
       },
       {
-        "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
-        "link": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "Trump reveals stunning vision for Lincoln Memorial waterfront promenade",
+        "link": "https://www.foxnews.com/politics/trump-reveals-stunning-vision-lincoln-memorial-waterfront-promenade",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the capital.",
+        "description": "President Donald Trump is moving forward with a promenade linking the Lincoln Memorial to the Potomac River, reviving a century-old waterfront vision.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-07T01:12:51.000Z",
+        "publishedAt": "2026-12-07T03:51:23.000Z",
         "sentiment": {
-          "posP": 3,
-          "negP": 4.4,
-          "neuP": 92.6,
-          "label": "neutral",
-          "confidence": 0.13
+          "posP": 20.2,
+          "negP": 0,
+          "neuP": 79.8,
+          "label": "positive",
+          "confidence": 0.68
         },
         "category": "usa"
       },
       {
-        "title": "Trump Posts Renderings of a Transformed Kennedy Center to Truth Social",
-        "link": "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "'Who is the boss, Trump or Putin?' Zelenskyy dares Russian leader to meet him after G20 snub",
+        "link": "https://www.foxnews.com/world/who-boss-trump-putin-zelenskyy-dares-russian-leader-meet-him-after-g20-snub",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "A day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted to social media renderings of the venue wreathed in neoclassical columns.",
+        "description": "Volodymyr Zelenskyy dared Vladimir Putin to attend the Florida G20 summit and offered to meet if invited, questioning why President Trump left Ukraine off the guest list.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-06T20:18:18.000Z",
+        "publishedAt": "2026-12-07T02:47:51.000Z",
         "sentiment": {
-          "posP": 5.9,
-          "negP": 0,
-          "neuP": 94.1,
-          "label": "positive",
-          "confidence": 0.32
+          "posP": 0,
+          "negP": 9.1,
+          "neuP": 90.9,
+          "label": "negative",
+          "confidence": 0.49
         },
         "category": "usa"
       }
@@ -5200,6 +5200,66 @@
         "category": "world"
       },
       {
+        "title": "Trump reveals stunning vision for Lincoln Memorial waterfront promenade",
+        "link": "https://www.foxnews.com/politics/trump-reveals-stunning-vision-lincoln-memorial-waterfront-promenade",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Donald Trump is moving forward with a promenade linking the Lincoln Memorial to the Potomac River, reviving a century-old waterfront vision.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-07T03:51:23.000Z",
+        "sentiment": {
+          "posP": 20.2,
+          "negP": 0,
+          "neuP": 79.8,
+          "label": "positive",
+          "confidence": 0.68
+        },
+        "category": "usa"
+      },
+      {
+        "title": "'Who is the boss, Trump or Putin?' Zelenskyy dares Russian leader to meet him after G20 snub",
+        "link": "https://www.foxnews.com/world/who-boss-trump-putin-zelenskyy-dares-russian-leader-meet-him-after-g20-snub",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Volodymyr Zelenskyy dared Vladimir Putin to attend the Florida G20 summit and offered to meet if invited, questioning why President Trump left Ukraine off the guest list.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-07T02:47:51.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 9.1,
+          "neuP": 90.9,
+          "label": "negative",
+          "confidence": 0.49
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump offers immediate federal intervention in NYC following 42-year-old chef's fatal subway beating",
+        "link": "https://www.foxnews.com/politics/trump-offers-immediate-federal-intervention-nyc-following-42-year-old-chefs-fatal-subway-beating",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Donald Trump is offering NYC Mayor Zohran Mamdani immediate federal intervention to address subway crime after a 42-year-old man was beaten to death.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-07T01:15:32.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 35,
+          "neuP": 65,
+          "label": "negative",
+          "confidence": 0.95
+        },
+        "category": "usa"
+      },
+      {
         "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
         "link": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
         "source": "NYT",
@@ -5209,7 +5269,7 @@
         "description": "The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the capital.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-07T01:12:51.000Z",
+        "publishedAt": "2026-12-07T08:24:52.000Z",
         "sentiment": {
           "posP": 3,
           "negP": 4.4,
@@ -5226,10 +5286,10 @@
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "A day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted to social media renderings of the venue wreathed in neoclassical columns.",
+        "description": "A day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted to social media renderings of the venue wreathed in neo-Classical columns.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-06T20:18:18.000Z",
+        "publishedAt": "2026-12-07T02:05:50.000Z",
         "sentiment": {
           "posP": 5.9,
           "negP": 0,
@@ -5280,162 +5340,122 @@
         "category": "usa"
       },
       {
-        "title": "Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.",
-        "link": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+        "title": "Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S.",
+        "link": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The chemical industry has pushed the administration to exempt scores of polluters from new regulations.",
+        "description": "Delcy Rodríguez, the interim president, made clear in an interview with The Times that she wanted to avoid open confrontation with the Trump administration.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-06T14:39:40.000Z",
+        "publishedAt": "2026-12-07T01:44:22.000Z",
         "sentiment": {
-          "posP": 4.9,
-          "negP": 10.6,
-          "neuP": 84.5,
+          "posP": 6.6,
+          "negP": 22.7,
+          "neuP": 70.7,
           "label": "negative",
-          "confidence": 0.38
+          "confidence": 0.66
         },
         "category": "usa"
       },
       {
-        "title": "The Hitchhiker’s Guide to how Schumer’s retirement is really about Ocasio-Cortez",
-        "link": "https://www.foxnews.com/politics/hitchhikers-guide-how-schumers-retirement-really-about-ocasio-cortez",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
+        "title": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
+        "link": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Chuck Schumer's retirement sets up a 2028 dilemma for Alexandria Ocasio-Cortez: run for his New York Senate seat or launch a White House bid.",
+        "description": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-06T21:50:49.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 5,
-          "neuP": 95,
-          "label": "neutral",
-          "confidence": 0.18
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Blanche:  \"No evidence\" Jensen Huang has been offered pardon",
-        "link": "https://www.cbsnews.com/news/todd-blanche-jensen-huang-pardon-trump/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Attorney General Todd Blanche said that he's seen \"no evidence\" that Nvidia CEO Jensen Huang has been offered a pardon by President Trump.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-06T18:55:13.000Z",
-        "sentiment": {
-          "posP": 12.8,
-          "negP": 12.2,
-          "neuP": 75,
-          "label": "neutral",
-          "confidence": 0.05
-        },
-        "category": "usa"
-      },
-      {
-        "title": "GOP lawmaker says midterms \"woke up a lot of the Republicans\" about White House relationship",
-        "link": "https://www.cbsnews.com/video/gop-lawmaker-says-midterms-woke-up-a-lot-of-the-republicans-about-white-house-relationship/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "As part of a panel discussion from four outgoing GOP lawmakers on national security, Ukraine and other pressing issues, Rep. Don Bacon, who is retiring from Congress after this term, told \"Face the Nation with Margaret Brennan\" that the recent midterm election results \"woke up a lot of the Republicans\" about their relationship with the White House.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-06T18:26:32.000Z",
-        "sentiment": {
-          "posP": 6.4,
-          "negP": 0,
-          "neuP": 93.6,
-          "label": "positive",
-          "confidence": 0.56
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump Says Colombia Will Accept Deportees, Ending Tariff Standoff",
-        "link": "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The president has made immigration an early priority to start second term, with ICE making more than 900 arrests Sunday.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2025-01-27T03:59:00.000Z",
-        "sentiment": {
-          "posP": 7.9,
-          "negP": 9.7,
-          "neuP": 82.4,
-          "label": "neutral",
-          "confidence": 0.14
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump Says He Wants to 'Clean Out' Gaza, Send Refugees to Egypt and Jordan",
-        "link": "https://www.wsj.com/articles/trump-says-he-wants-to-clean-out-gaza-send-refugees-to-egypt-and-jordan-d90beccc",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The president, calling the heavily bombed enclave “a demolition site,” proposed relocating Palestinians temporarily or long-term, a move rejected by Arab countries since the war began.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2025-01-26T23:30:00.000Z",
-        "sentiment": {
-          "posP": 5.9,
-          "negP": 15.7,
-          "neuP": 78.4,
-          "label": "negative",
-          "confidence": 0.67
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Beijing Signals Readiness to Talk to Trump's Team, Even Old Foes",
-        "link": "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The Chinese foreign minister spoke by phone with Marco Rubio, the new secretary of state who has been a critic of Beijing.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2025-01-25T00:58:00.000Z",
-        "sentiment": {
-          "posP": 5.5,
-          "negP": 14.1,
-          "neuP": 80.4,
-          "label": "negative",
-          "confidence": 0.48
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Canada Is Becoming a Fentanyl Exporter, and a Target for Trump",
-        "link": "https://www.wsj.com/articles/canada-fentanyl-increase-organized-crime-00886863",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The drug is increasingly manufactured in and trafficked from the U.S.’s northern neighbor, though the numbers remain small compared with Mexico.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2025-01-24T22:56:00.000Z",
+        "publishedAt": "2026-12-07T05:49:05.000Z",
         "sentiment": {
           "posP": 0,
           "negP": 0,
           "neuP": 100,
           "label": "neutral",
           "confidence": 0
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
+        "link": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-07T02:20:00.000Z",
+        "sentiment": {
+          "posP": 20,
+          "negP": 0,
+          "neuP": 80,
+          "label": "positive",
+          "confidence": 0.54
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump demands ‘giant’ Fed rate cut, days before an expected hike",
+        "link": "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Donald Trump on Sunday raged at the Federal Reserve in an all-caps post on social media, demanding a “giant” interest rate cut.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-06T18:09:29.000Z",
+        "sentiment": {
+          "posP": 7.5,
+          "negP": 22.7,
+          "neuP": 69.8,
+          "label": "negative",
+          "confidence": 0.62
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks",
+        "link": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944",
+        "source": "ABC News",
+        "sourceDomain": "abcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Donald Trump announced \"major combat operations\" against Iran on Feb. 28.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-07T09:43:05.000Z",
+        "sentiment": {
+          "posP": 11.8,
+          "negP": 14.1,
+          "neuP": 74.1,
+          "label": "neutral",
+          "confidence": 0.08
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Kennedy Center Honors move across town as the venue itself is closed for repairs",
+        "link": "https://abcnews.com/Entertainment/wireStory/kennedy-center-honors-move-town-monday-venue-closed-138714910",
+        "source": "ABC News",
+        "sourceDomain": "abcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Donald Trump celebrates the artists receiving the 2026 Kennedy Center Honors on Monday",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-07T08:18:21.000Z",
+        "sentiment": {
+          "posP": 29.2,
+          "negP": 0,
+          "neuP": 70.8,
+          "label": "positive",
+          "confidence": 0.88
         },
         "category": "usa"
       },
@@ -5458,55 +5478,42 @@
           "confidence": 0
         },
         "category": "usa"
-      },
-      {
-        "title": "Judge allows Kennedy Center closure, but Trump seeks 'recognition' before renovations",
-        "link": "https://abcnews.com/Politics/judge-allows-kennedy-center-closure-renovation-proceed/story?id=138669828",
-        "source": "ABC News",
-        "sourceDomain": "abcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The judge said the 55-year-old structure is sorely in need of repair.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-04T20:55:13.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
-        },
-        "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 5.94,
-      "neu": 87.45,
-      "neg": 6.61,
-      "count": 38
+      "pos": 6.32,
+      "neu": 86.24,
+      "neg": 7.45,
+      "count": 37
     },
     "sourceLeaderboard": [
       {
         "source": "Washington Post",
-        "pos": 3.92,
-        "neu": 91.22,
-        "neg": 4.86,
+        "pos": 3.9,
+        "neu": 92.64,
+        "neg": 3.46,
         "count": 9
       },
       {
         "source": "NYT",
-        "pos": 6.56,
-        "neu": 86.46,
-        "neg": 6.99,
+        "pos": 6.8,
+        "neu": 84.49,
+        "neg": 8.71,
         "count": 7
       },
       {
+        "source": "Fox News",
+        "pos": 7.3,
+        "neu": 81.68,
+        "neg": 11.03,
+        "count": 4
+      },
+      {
         "source": "NBC News",
-        "pos": 9.3,
-        "neu": 83.26,
-        "neg": 7.44,
-        "count": 5
+        "pos": 10.13,
+        "neu": 82.2,
+        "neg": 7.67,
+        "count": 4
       },
       {
         "source": "WSJ",
@@ -5523,25 +5530,11 @@
         "count": 3
       },
       {
-        "source": "CBS News",
-        "pos": 7.73,
-        "neu": 83.53,
-        "neg": 8.73,
-        "count": 3
-      },
-      {
         "source": "ABC News",
-        "pos": 9.8,
-        "neu": 86.93,
-        "neg": 3.27,
+        "pos": 13.67,
+        "neu": 81.63,
+        "neg": 4.7,
         "count": 3
-      },
-      {
-        "source": "Fox News",
-        "pos": 4.5,
-        "neu": 93,
-        "neg": 2.5,
-        "count": 2
       },
       {
         "source": "Bloomberg",
@@ -5554,31 +5547,31 @@
     "topicSentiment": [
       {
         "topic": "Campaign / Politics",
-        "pos": 8.71,
-        "neu": 82.38,
-        "neg": 8.91,
-        "count": 13
+        "pos": 9.19,
+        "neu": 81.69,
+        "neg": 9.12,
+        "count": 14
       },
       {
         "topic": "Foreign Policy",
-        "pos": 4.39,
-        "neu": 89.04,
-        "neg": 6.57,
+        "pos": 3.47,
+        "neu": 88.66,
+        "neg": 7.87,
         "count": 7
       },
       {
         "topic": "Policy",
-        "pos": 3.48,
-        "neu": 88.93,
-        "neg": 7.58,
-        "count": 6
+        "pos": 4.52,
+        "neu": 87.26,
+        "neg": 8.22,
+        "count": 5
       },
       {
         "topic": "Public Statements",
-        "pos": 5.98,
-        "neu": 92.93,
-        "neg": 1.08,
-        "count": 6
+        "pos": 4.3,
+        "neu": 95.7,
+        "neg": 0,
+        "count": 5
       },
       {
         "topic": "Economy",
@@ -5589,9 +5582,9 @@
       },
       {
         "topic": "Legal",
-        "pos": 1.97,
-        "neu": 93.5,
-        "neg": 4.53,
+        "pos": 5.9,
+        "neu": 84.87,
+        "neg": 9.23,
         "count": 3
       }
     ]
@@ -5619,28 +5612,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-06T21:15:26.770Z",
+        "label": "2026-12-07T05:54:19.059Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-06T22:15:26.770Z",
+        "label": "2026-12-07T06:54:19.059Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-06T23:15:26.770Z",
+        "label": "2026-12-07T07:54:19.059Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-07T00:15:26.770Z",
+        "label": "2026-12-07T08:54:19.059Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5649,28 +5642,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-06T21:15:26.770Z",
+        "label": "2026-12-07T05:54:19.059Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-06T22:15:26.770Z",
+        "label": "2026-12-07T06:54:19.059Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-06T23:15:26.770Z",
+        "label": "2026-12-07T07:54:19.059Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-07T00:15:26.770Z",
+        "label": "2026-12-07T08:54:19.059Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5750,7 +5743,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-07T01:15:26.771Z",
+    "generatedAt": "2026-12-07T09:54:19.061Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5871,8 +5864,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 186,
-      "potusArticles": 38,
+      "usaArticles": 189,
+      "potusArticles": 37,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
