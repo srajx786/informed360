@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T19:10:13.359Z",
+  "generatedAt": "2026-12-07T01:15:26.767Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
     "usaArticles": 186,
-    "potusArticles": 36
+    "potusArticles": 38
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-06T15:10:13.359Z",
+          "label": "2026-12-06T21:15:26.767Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-06T16:10:13.359Z",
+          "label": "2026-12-06T22:15:26.767Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-06T17:10:13.359Z",
+          "label": "2026-12-06T23:15:26.767Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-06T18:10:13.359Z",
+          "label": "2026-12-07T00:15:26.767Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-06T15:10:13.360Z",
+          "label": "2026-12-06T21:15:26.768Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-06T16:10:13.360Z",
+          "label": "2026-12-06T22:15:26.768Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-06T17:10:13.360Z",
+          "label": "2026-12-06T23:15:26.768Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-06T18:10:13.360Z",
+          "label": "2026-12-07T00:15:26.768Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,39 +4555,32 @@
       }
     ],
     "sentiment": {
-      "pos": 7.63,
-      "neu": 83.89,
-      "neg": 8.48,
+      "pos": 7.6,
+      "neu": 83.21,
+      "neg": 9.19,
       "count": 186
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 7.63,
-        "neu": 83.27,
-        "neg": 9.1,
-        "count": 41
+        "pos": 9.02,
+        "neu": 82.07,
+        "neg": 8.91,
+        "count": 42
       },
       {
         "source": "Fox News",
-        "pos": 11.67,
-        "neu": 79.97,
-        "neg": 8.35,
+        "pos": 6.5,
+        "neu": 79.08,
+        "neg": 14.43,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 5.23,
-        "neu": 89.85,
-        "neg": 4.92,
+        "pos": 7.2,
+        "neu": 86.62,
+        "neg": 6.19,
         "count": 26
-      },
-      {
-        "source": "NYT",
-        "pos": 7.8,
-        "neu": 83.02,
-        "neg": 9.19,
-        "count": 21
       },
       {
         "source": "WSJ",
@@ -4597,17 +4590,24 @@
         "count": 20
       },
       {
+        "source": "NYT",
+        "pos": 7.57,
+        "neu": 83.95,
+        "neg": 8.49,
+        "count": 20
+      },
+      {
         "source": "ABC News",
-        "pos": 8.27,
-        "neu": 85.42,
-        "neg": 6.31,
+        "pos": 7.84,
+        "neu": 86.75,
+        "neg": 5.42,
         "count": 20
       },
       {
         "source": "Washington Post",
-        "pos": 6.12,
-        "neu": 86.61,
-        "neg": 7.27,
+        "pos": 7.72,
+        "neu": 85.91,
+        "neg": 6.37,
         "count": 20
       },
       {
@@ -4646,8 +4646,8 @@
         },
         {
           "name": "Materials",
-          "bias": 6.94,
-          "count": 7
+          "bias": 13.6,
+          "count": 2
         },
         {
           "name": "Real Estate",
@@ -4655,53 +4655,53 @@
           "count": 1
         },
         {
-          "name": "Healthcare",
-          "bias": -4.15,
-          "count": 10
-        },
-        {
           "name": "Energy",
-          "bias": 3.57,
+          "bias": -3.78,
           "count": 14
         },
         {
           "name": "Finance",
-          "bias": -1.76,
-          "count": 17
+          "bias": -2.36,
+          "count": 16
+        },
+        {
+          "name": "Healthcare",
+          "bias": -1.24,
+          "count": 13
         },
         {
           "name": "Technology",
-          "bias": -0.15,
-          "count": 138
+          "bias": -1.2,
+          "count": 137
         }
       ],
       "pos": [
         {
           "name": "Materials",
-          "bias": 6.94,
-          "count": 7
+          "bias": 13.6,
+          "count": 2
         },
         {
           "name": "Real Estate",
           "bias": 5.9,
           "count": 1
-        },
-        {
-          "name": "Energy",
-          "bias": 3.57,
-          "count": 14
         }
       ],
       "neu": [
         {
           "name": "Finance",
-          "bias": -1.76,
-          "count": 17
+          "bias": -2.36,
+          "count": 16
+        },
+        {
+          "name": "Healthcare",
+          "bias": -1.24,
+          "count": 13
         },
         {
           "name": "Technology",
-          "bias": -0.15,
-          "count": 138
+          "bias": -1.2,
+          "count": 137
         }
       ],
       "neg": [
@@ -4716,41 +4716,41 @@
           "count": 1
         },
         {
-          "name": "Healthcare",
-          "bias": -4.15,
-          "count": 10
+          "name": "Energy",
+          "bias": -3.78,
+          "count": 14
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-06T15:10:13.361Z",
-          "pos": 3,
-          "neu": 95,
-          "neg": 2,
-          "count": 7
-        },
-        {
-          "label": "2026-12-06T16:10:13.361Z",
-          "pos": 9,
-          "neu": 83,
+          "label": "2026-12-06T21:15:26.769Z",
+          "pos": 10,
+          "neu": 82,
           "neg": 8,
-          "count": 13
+          "count": 6
         },
         {
-          "label": "2026-12-06T17:10:13.361Z",
+          "label": "2026-12-06T22:15:26.769Z",
+          "pos": 4,
+          "neu": 87,
+          "neg": 9,
+          "count": 10
+        },
+        {
+          "label": "2026-12-06T23:15:26.769Z",
+          "pos": 7,
+          "neu": 81,
+          "neg": 12,
+          "count": 14
+        },
+        {
+          "label": "2026-12-07T00:15:26.769Z",
           "pos": 7,
           "neu": 85,
           "neg": 8,
-          "count": 23
-        },
-        {
-          "label": "2026-12-06T18:10:13.361Z",
-          "pos": 10,
-          "neu": 85,
-          "neg": 5,
-          "count": 20
+          "count": 13
         }
       ]
     }
@@ -4958,42 +4958,42 @@
         "category": "world"
       },
       {
-        "title": "Incoming press secretary Mike Waltz vows to bring ‘fighter’ mentality to briefing room",
-        "link": "https://www.foxnews.com/media/incoming-press-secretary-mike-waltz-vows-bring-fighter-mentality-press-briefing-room",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Mike Waltz says Trump wants a fighter in the White House briefing room as he compares handling reporters to confronting North Korea, Iran and terrorists.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-06T17:22:06.000Z",
-        "sentiment": {
-          "posP": 3.9,
-          "negP": 13.8,
-          "neuP": 82.3,
-          "label": "negative",
-          "confidence": 0.62
-        },
-        "category": "usa"
-      },
-      {
-        "title": "For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality",
-        "link": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html",
+        "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+        "link": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "A president accustomed to dictating the terms of the debate misjudged the politics of the Nvidia scandal and is learning lessons about the limits of his power in a post-midterm Washington.",
+        "description": "The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the capital.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-06T18:26:27.000Z",
+        "publishedAt": "2026-12-07T01:12:51.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 13.6,
-          "neuP": 86.4,
-          "label": "negative",
-          "confidence": 0.7
+          "posP": 3,
+          "negP": 4.4,
+          "neuP": 92.6,
+          "label": "neutral",
+          "confidence": 0.13
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump Posts Renderings of a Transformed Kennedy Center to Truth Social",
+        "link": "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "A day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted to social media renderings of the venue wreathed in neoclassical columns.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-06T20:18:18.000Z",
+        "sentiment": {
+          "posP": 5.9,
+          "negP": 0,
+          "neuP": 94.1,
+          "label": "positive",
+          "confidence": 0.32
         },
         "category": "usa"
       }
@@ -5200,22 +5200,62 @@
         "category": "world"
       },
       {
-        "title": "Incoming press secretary Mike Waltz vows to bring ‘fighter’ mentality to briefing room",
-        "link": "https://www.foxnews.com/media/incoming-press-secretary-mike-waltz-vows-bring-fighter-mentality-press-briefing-room",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
+        "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+        "link": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Mike Waltz says Trump wants a fighter in the White House briefing room as he compares handling reporters to confronting North Korea, Iran and terrorists.",
+        "description": "The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the capital.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-06T17:22:06.000Z",
+        "publishedAt": "2026-12-07T01:12:51.000Z",
         "sentiment": {
-          "posP": 3.9,
-          "negP": 13.8,
-          "neuP": 82.3,
-          "label": "negative",
-          "confidence": 0.62
+          "posP": 3,
+          "negP": 4.4,
+          "neuP": 92.6,
+          "label": "neutral",
+          "confidence": 0.13
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump Posts Renderings of a Transformed Kennedy Center to Truth Social",
+        "link": "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "A day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted to social media renderings of the venue wreathed in neoclassical columns.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-06T20:18:18.000Z",
+        "sentiment": {
+          "posP": 5.9,
+          "negP": 0,
+          "neuP": 94.1,
+          "label": "positive",
+          "confidence": 0.32
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Schumer’s Retirement Sharpens a Dilemma for Ocasio-Cortez: Run for Senate or President?",
+        "link": "https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Representative Alexandria Ocasio-Cortez could pursue an open Senate seat she would be an early favorite to win, or a more challenging and risky bid for the White House.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-06T20:31:20.000Z",
+        "sentiment": {
+          "posP": 19.1,
+          "negP": 8.3,
+          "neuP": 72.6,
+          "label": "positive",
+          "confidence": 0.71
         },
         "category": "usa"
       },
@@ -5229,7 +5269,7 @@
         "description": "A president accustomed to dictating the terms of the debate misjudged the politics of the Nvidia scandal and is learning lessons about the limits of his power in a post-midterm Washington.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-06T18:26:27.000Z",
+        "publishedAt": "2026-12-06T19:53:48.000Z",
         "sentiment": {
           "posP": 0,
           "negP": 13.6,
@@ -5256,6 +5296,26 @@
           "neuP": 84.5,
           "label": "negative",
           "confidence": 0.38
+        },
+        "category": "usa"
+      },
+      {
+        "title": "The Hitchhiker’s Guide to how Schumer’s retirement is really about Ocasio-Cortez",
+        "link": "https://www.foxnews.com/politics/hitchhikers-guide-how-schumers-retirement-really-about-ocasio-cortez",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Chuck Schumer's retirement sets up a 2028 dilemma for Alexandria Ocasio-Cortez: run for his New York Senate seat or launch a White House bid.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-06T21:50:49.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 5,
+          "neuP": 95,
+          "label": "neutral",
+          "confidence": 0.18
         },
         "category": "usa"
       },
@@ -5296,106 +5356,6 @@
           "neuP": 93.6,
           "label": "positive",
           "confidence": 0.56
-        },
-        "category": "usa"
-      },
-      {
-        "title": "AG Todd Blanche says he's seen \"no evidence\" Nvidia's Jensen Huang has been offered a pardon",
-        "link": "https://www.cbsnews.com/video/ag-todd-blanche-says-hes-seen-no-evidence-nvidias-jensen-huang-has-been-offered-a-pardon/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Days after Nvidia CEO Jensen Huang faced hostile lawmakers from both parties on Capitol Hill, Attorney General Todd Blanche told \"Face the Nation with Margaret Brennan\" that he has \"no evidence\" that Huang has been offered a pardon or a shield from prosecution. Jensen Huang has not been charged with any crimes, and President Trump has said he believes he did nothing wrong.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-06T18:14:53.000Z",
-        "sentiment": {
-          "posP": 12.9,
-          "negP": 11.5,
-          "neuP": 75.6,
-          "label": "neutral",
-          "confidence": 0.06
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-        "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-05T16:58:33.000Z",
-        "sentiment": {
-          "posP": 11.8,
-          "negP": 0,
-          "neuP": 88.2,
-          "label": "positive",
-          "confidence": 0.62
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Todd Blanche says he doesn’t believe Jensen Huang, Nvidia broke laws: Full interview",
-        "link": "https://www.nbcnews.com/meet-the-press/video/todd-blanche-says-he-doesn-t-believe-jensen-huang-nvidia-broke-laws-full-interview-274736709978",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Attorney General Todd Blanche tells Meet the Press the White House and Justice Department need to let investigations into Jensen Huang and Nvidia “run their course.”",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-06T14:42:56.000Z",
-        "sentiment": {
-          "posP": 7.9,
-          "negP": 6.5,
-          "neuP": 85.6,
-          "label": "neutral",
-          "confidence": 0.15
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Chris Van Hollen says ‘the heart of’ Nvidia scrutiny is ‘political corruption in the White House’",
-        "link": "https://www.nbcnews.com/meet-the-press/video/chris-van-hollen-says-the-heart-of-nvidia-scrutiny-is-political-corruption-in-the-white-house-274735685992",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "In an exclusive interview with Meet the Press, Sen. Chris Van Hollen (D-Md.) reflects on Jensen Huang’s testimony before the Senate Banking Committee and shares his view of the White House’s role in role in Huang’s reinstatement as CEO of Nvidia.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-06T14:01:53.000Z",
-        "sentiment": {
-          "posP": 6.3,
-          "negP": 0,
-          "neuP": 93.7,
-          "label": "positive",
-          "confidence": 0.4
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump demands ‘giant’ Fed rate cut, days before an expected hike",
-        "link": "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Donald Trump on Sunday raged at the Federal Reserve in an all-caps post on social media, demanding a “giant” interest rate cut.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-06T18:09:29.000Z",
-        "sentiment": {
-          "posP": 7.5,
-          "negP": 22.7,
-          "neuP": 69.8,
-          "label": "negative",
-          "confidence": 0.62
         },
         "category": "usa"
       },
@@ -5478,21 +5438,68 @@
           "confidence": 0
         },
         "category": "usa"
+      },
+      {
+        "title": "Trump says he's naming Mike Waltz as new White House press secretary",
+        "link": "https://abcnews.com/Politics/trump-naming-mike-waltz-new-white-house-press/story?id=138684343",
+        "source": "ABC News",
+        "sourceDomain": "abcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Donald Trump announced he's naming U.N. Ambassador Mike Waltz as the new White House press secretary.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-05T04:38:29.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 0,
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Judge allows Kennedy Center closure, but Trump seeks 'recognition' before renovations",
+        "link": "https://abcnews.com/Politics/judge-allows-kennedy-center-closure-renovation-proceed/story?id=138669828",
+        "source": "ABC News",
+        "sourceDomain": "abcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The judge said the 55-year-old structure is sorely in need of repair.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-04T20:55:13.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 0,
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
+        },
+        "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 5.77,
-      "neu": 87.37,
-      "neg": 6.86,
-      "count": 36
+      "pos": 5.94,
+      "neu": 87.45,
+      "neg": 6.61,
+      "count": 38
     },
     "sourceLeaderboard": [
       {
         "source": "Washington Post",
-        "pos": 2.49,
-        "neu": 93.54,
-        "neg": 3.98,
-        "count": 8
+        "pos": 3.92,
+        "neu": 91.22,
+        "neg": 4.86,
+        "count": 9
+      },
+      {
+        "source": "NYT",
+        "pos": 6.56,
+        "neu": 86.46,
+        "neg": 6.99,
+        "count": 7
       },
       {
         "source": "NBC News",
@@ -5502,31 +5509,10 @@
         "count": 5
       },
       {
-        "source": "NYT",
-        "pos": 4.47,
-        "neu": 86.47,
-        "neg": 9.05,
-        "count": 4
-      },
-      {
-        "source": "CBS News",
-        "pos": 9.03,
-        "neu": 81.55,
-        "neg": 9.43,
-        "count": 4
-      },
-      {
         "source": "WSJ",
         "pos": 4.83,
         "neu": 85.3,
         "neg": 9.88,
-        "count": 4
-      },
-      {
-        "source": "ABC News",
-        "pos": 9.52,
-        "neu": 88.03,
-        "neg": 2.45,
         "count": 4
       },
       {
@@ -5537,10 +5523,24 @@
         "count": 3
       },
       {
+        "source": "CBS News",
+        "pos": 7.73,
+        "neu": 83.53,
+        "neg": 8.73,
+        "count": 3
+      },
+      {
+        "source": "ABC News",
+        "pos": 9.8,
+        "neu": 86.93,
+        "neg": 3.27,
+        "count": 3
+      },
+      {
         "source": "Fox News",
-        "pos": 6.45,
-        "neu": 86.65,
-        "neg": 6.9,
+        "pos": 4.5,
+        "neu": 93,
+        "neg": 2.5,
         "count": 2
       },
       {
@@ -5554,17 +5554,10 @@
     "topicSentiment": [
       {
         "topic": "Campaign / Politics",
-        "pos": 8.92,
-        "neu": 81.58,
-        "neg": 9.5,
-        "count": 12
-      },
-      {
-        "topic": "Policy",
-        "pos": 3.8,
-        "neu": 90.33,
-        "neg": 5.87,
-        "count": 7
+        "pos": 8.71,
+        "neu": 82.38,
+        "neg": 8.91,
+        "count": 13
       },
       {
         "topic": "Foreign Policy",
@@ -5574,25 +5567,32 @@
         "count": 7
       },
       {
+        "topic": "Policy",
+        "pos": 3.48,
+        "neu": 88.93,
+        "neg": 7.58,
+        "count": 6
+      },
+      {
         "topic": "Public Statements",
-        "pos": 4.07,
-        "neu": 92.55,
-        "neg": 3.38,
+        "pos": 5.98,
+        "neu": 92.93,
+        "neg": 1.08,
         "count": 6
       },
       {
         "topic": "Economy",
-        "pos": 9.5,
-        "neu": 84.5,
-        "neg": 6,
-        "count": 2
+        "pos": 6.33,
+        "neu": 85.7,
+        "neg": 7.97,
+        "count": 3
       },
       {
         "topic": "Legal",
-        "pos": 0,
-        "neu": 93.2,
-        "neg": 6.8,
-        "count": 2
+        "pos": 1.97,
+        "neu": 93.5,
+        "neg": 4.53,
+        "count": 3
       }
     ]
   },
@@ -5619,28 +5619,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-06T15:10:13.362Z",
+        "label": "2026-12-06T21:15:26.770Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-06T16:10:13.362Z",
+        "label": "2026-12-06T22:15:26.770Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-06T17:10:13.362Z",
+        "label": "2026-12-06T23:15:26.770Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-06T18:10:13.362Z",
+        "label": "2026-12-07T00:15:26.770Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5649,28 +5649,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-06T15:10:13.362Z",
+        "label": "2026-12-06T21:15:26.770Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-06T16:10:13.362Z",
+        "label": "2026-12-06T22:15:26.770Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-06T17:10:13.362Z",
+        "label": "2026-12-06T23:15:26.770Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-06T18:10:13.362Z",
+        "label": "2026-12-07T00:15:26.770Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5750,7 +5750,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-06T19:10:13.363Z",
+    "generatedAt": "2026-12-07T01:15:26.771Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5872,7 +5872,7 @@
       "articles": 120,
       "latestNews": 36,
       "usaArticles": 186,
-      "potusArticles": 36,
+      "potusArticles": 38,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
