@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07T23:44:23.050Z",
+  "generatedAt": "2026-12-08T08:38:23.178Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 187,
+    "usaArticles": 188,
     "potusArticles": 38
   },
   "version": 1,
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-07T19:44:23.050Z",
+          "label": "2026-12-08T04:38:23.178Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-07T20:44:23.050Z",
+          "label": "2026-12-08T05:38:23.178Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-07T21:44:23.050Z",
+          "label": "2026-12-08T06:38:23.178Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-07T22:44:23.050Z",
+          "label": "2026-12-08T07:38:23.178Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-07T19:44:23.050Z",
+          "label": "2026-12-08T04:38:23.179Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-07T20:44:23.050Z",
+          "label": "2026-12-08T05:38:23.179Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-07T21:44:23.050Z",
+          "label": "2026-12-08T06:38:23.179Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-07T22:44:23.050Z",
+          "label": "2026-12-08T07:38:23.179Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,39 +4555,39 @@
       }
     ],
     "sentiment": {
-      "pos": 7.64,
-      "neu": 83.13,
-      "neg": 9.23,
-      "count": 187
+      "pos": 7.91,
+      "neu": 82.1,
+      "neg": 9.98,
+      "count": 188
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 8.39,
-        "neu": 84.65,
-        "neg": 6.95,
-        "count": 39
+        "pos": 10.12,
+        "neu": 80.77,
+        "neg": 9.11,
+        "count": 41
       },
       {
         "source": "Fox News",
-        "pos": 7.83,
-        "neu": 80.88,
-        "neg": 11.29,
+        "pos": 8.06,
+        "neu": 76.35,
+        "neg": 15.6,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 7.13,
-        "neu": 81.65,
-        "neg": 11.23,
+        "pos": 5.95,
+        "neu": 84.85,
+        "neg": 9.2,
         "count": 26
       },
       {
         "source": "NYT",
-        "pos": 7.25,
-        "neu": 83.44,
-        "neg": 9.3,
-        "count": 24
+        "pos": 6.98,
+        "neu": 82.72,
+        "neg": 10.3,
+        "count": 23
       },
       {
         "source": "WSJ",
@@ -4598,16 +4598,16 @@
       },
       {
         "source": "ABC News",
-        "pos": 7.73,
-        "neu": 84.81,
-        "neg": 7.46,
+        "pos": 8.2,
+        "neu": 85.67,
+        "neg": 6.13,
         "count": 20
       },
       {
         "source": "Washington Post",
         "pos": 8.44,
-        "neu": 86.45,
-        "neg": 5.11,
+        "neu": 86.3,
+        "neg": 5.26,
         "count": 20
       },
       {
@@ -4636,126 +4636,121 @@
       "rows": [
         {
           "name": "Manufacturing",
-          "bias": 15.25,
-          "count": 2
+          "bias": 18.9,
+          "count": 1
+        },
+        {
+          "name": "Utilities",
+          "bias": -17,
+          "count": 1
+        },
+        {
+          "name": "Healthcare",
+          "bias": -7.36,
+          "count": 8
+        },
+        {
+          "name": "Finance",
+          "bias": -5.98,
+          "count": 14
         },
         {
           "name": "Communication",
-          "bias": -13.45,
+          "bias": -3.35,
           "count": 2
         },
         {
           "name": "Materials",
-          "bias": 5.35,
+          "bias": -2.75,
           "count": 2
-        },
-        {
-          "name": "Utilities",
-          "bias": -5.3,
-          "count": 2
-        },
-        {
-          "name": "Healthcare",
-          "bias": -3.74,
-          "count": 8
         },
         {
           "name": "Technology",
-          "bias": -2.3,
-          "count": 136
-        },
-        {
-          "name": "Finance",
-          "bias": -2.04,
-          "count": 20
+          "bias": -2.52,
+          "count": 149
         },
         {
           "name": "Energy",
-          "bias": -1.71,
-          "count": 10
+          "bias": -1.87,
+          "count": 9
         },
         {
           "name": "Real Estate",
-          "bias": -1.05,
-          "count": 4
+          "bias": 0.53,
+          "count": 3
         }
       ],
       "pos": [
         {
           "name": "Manufacturing",
-          "bias": 15.25,
-          "count": 2
-        },
-        {
-          "name": "Materials",
-          "bias": 5.35,
-          "count": 2
+          "bias": 18.9,
+          "count": 1
         }
       ],
       "neu": [
         {
+          "name": "Communication",
+          "bias": -3.35,
+          "count": 2
+        },
+        {
+          "name": "Materials",
+          "bias": -2.75,
+          "count": 2
+        },
+        {
           "name": "Technology",
-          "bias": -2.3,
-          "count": 136
-        },
-        {
-          "name": "Finance",
-          "bias": -2.04,
-          "count": 20
-        },
-        {
-          "name": "Energy",
-          "bias": -1.71,
-          "count": 10
+          "bias": -2.52,
+          "count": 149
         }
       ],
       "neg": [
         {
-          "name": "Communication",
-          "bias": -13.45,
-          "count": 2
-        },
-        {
           "name": "Utilities",
-          "bias": -5.3,
-          "count": 2
+          "bias": -17,
+          "count": 1
         },
         {
           "name": "Healthcare",
-          "bias": -3.74,
+          "bias": -7.36,
           "count": 8
+        },
+        {
+          "name": "Finance",
+          "bias": -5.98,
+          "count": 14
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-07T19:44:23.051Z",
-          "pos": 11,
-          "neu": 76,
-          "neg": 13,
-          "count": 14
-        },
-        {
-          "label": "2026-12-07T20:44:23.051Z",
+          "label": "2026-12-08T04:38:23.180Z",
           "pos": 9,
-          "neu": 83,
+          "neu": 76,
+          "neg": 15,
+          "count": 5
+        },
+        {
+          "label": "2026-12-08T05:38:23.180Z",
+          "pos": 0,
+          "neu": 55,
+          "neg": 45,
+          "count": 1
+        },
+        {
+          "label": "2026-12-08T06:38:23.180Z",
+          "pos": 10,
+          "neu": 90,
+          "neg": 0,
+          "count": 1
+        },
+        {
+          "label": "2026-12-08T07:38:23.180Z",
+          "pos": 12,
+          "neu": 80,
           "neg": 9,
-          "count": 21
-        },
-        {
-          "label": "2026-12-07T21:44:23.051Z",
-          "pos": 6,
-          "neu": 88,
-          "neg": 6,
-          "count": 25
-        },
-        {
-          "label": "2026-12-07T22:44:23.051Z",
-          "pos": 5,
-          "neu": 84,
-          "neg": 11,
-          "count": 14
+          "count": 5
         }
       ]
     }
@@ -4963,42 +4958,42 @@
         "category": "world"
       },
       {
-        "title": "Knicks owner James Dolan brushes off critics, delivers player-grade title ring to Donald Trump",
-        "link": "https://www.foxnews.com/outkick-sports/knicks-owner-james-dolan-brushes-off-critics-delivers-player-grade-title-ring-donald-trump",
+        "title": "Trump defends using funds from TikTok settlement to build triumphal arch: 'We're allowed to use that money'",
+        "link": "https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "James Dolan delivered a 2026 NBA championship ring and custom jersey to President Donald Trump in the Oval Office after Knicks players skipped the trip.",
+        "description": "President Donald Trump defended using TikTok settlement funds for his 250-foot arch near Arlington National Cemetery as the project faces legal challenges.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-07T22:39:56.000Z",
+        "publishedAt": "2026-12-08T08:12:17.000Z",
         "sentiment": {
-          "posP": 7.1,
-          "negP": 5.4,
-          "neuP": 87.5,
-          "label": "neutral",
-          "confidence": 0.18
+          "posP": 13.9,
+          "negP": 0,
+          "neuP": 86.1,
+          "label": "positive",
+          "confidence": 0.59
         },
         "category": "usa"
       },
       {
-        "title": "Fact-Checking Trump’s Statements on Nvidia’s Chips, A.I. and Data Centers",
-        "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "Trump demands 'retribution' after fatal NYC subway attack on chef: 'This kid is an animal'",
+        "link": "https://www.foxnews.com/politics/trump-demands-retribution-after-fatal-nyc-subway-attack-chef-this-kid-animal",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The president has overstated the United States’ lead on artificial intelligence globally and enthusiasm for data centers at home.",
+        "description": "Speaking at the Kennedy Center Honors, President Trump demanded \"retribution\" after prosecutors upgraded charges to murder in the fatal NYC subway beating of chef Jie Cai \"Jacky\" Liang.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-07T18:17:04.000Z",
+        "publishedAt": "2026-12-08T03:06:44.000Z",
         "sentiment": {
-          "posP": 25.3,
-          "negP": 0,
-          "neuP": 74.7,
-          "label": "positive",
-          "confidence": 0.83
+          "posP": 5.5,
+          "negP": 36.3,
+          "neuP": 58.2,
+          "label": "negative",
+          "confidence": 0.96
         },
         "category": "usa"
       }
@@ -5205,82 +5200,62 @@
         "category": "world"
       },
       {
-        "title": "Knicks owner James Dolan brushes off critics, delivers player-grade title ring to Donald Trump",
-        "link": "https://www.foxnews.com/outkick-sports/knicks-owner-james-dolan-brushes-off-critics-delivers-player-grade-title-ring-donald-trump",
+        "title": "Trump defends using funds from TikTok settlement to build triumphal arch: 'We're allowed to use that money'",
+        "link": "https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "James Dolan delivered a 2026 NBA championship ring and custom jersey to President Donald Trump in the Oval Office after Knicks players skipped the trip.",
+        "description": "President Donald Trump defended using TikTok settlement funds for his 250-foot arch near Arlington National Cemetery as the project faces legal challenges.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-07T22:39:56.000Z",
+        "publishedAt": "2026-12-08T08:12:17.000Z",
         "sentiment": {
-          "posP": 7.1,
-          "negP": 5.4,
-          "neuP": 87.5,
-          "label": "neutral",
-          "confidence": 0.18
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Fact-Checking Trump’s Statements on Nvidia’s Chips, A.I. and Data Centers",
-        "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The president has overstated the United States’ lead on artificial intelligence globally and enthusiasm for data centers at home.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-07T18:17:04.000Z",
-        "sentiment": {
-          "posP": 25.3,
+          "posP": 13.9,
           "negP": 0,
-          "neuP": 74.7,
+          "neuP": 86.1,
           "label": "positive",
-          "confidence": 0.83
+          "confidence": 0.59
         },
         "category": "usa"
       },
       {
-        "title": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
-        "link": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "Trump demands 'retribution' after fatal NYC subway attack on chef: 'This kid is an animal'",
+        "link": "https://www.foxnews.com/politics/trump-demands-retribution-after-fatal-nyc-subway-attack-chef-this-kid-animal",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The Democrat from Massachusetts is poised to lead the powerful Senate Banking Committee and dig into the risks of A.I. and the Trump administration’s rollback of regulations.",
+        "description": "Speaking at the Kennedy Center Honors, President Trump demanded \"retribution\" after prosecutors upgraded charges to murder in the fatal NYC subway beating of chef Jie Cai \"Jacky\" Liang.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-07T18:24:15.000Z",
+        "publishedAt": "2026-12-08T03:06:44.000Z",
         "sentiment": {
-          "posP": 16.1,
-          "negP": 4.6,
-          "neuP": 79.3,
-          "label": "positive",
-          "confidence": 0.64
+          "posP": 5.5,
+          "negP": 36.3,
+          "neuP": 58.2,
+          "label": "negative",
+          "confidence": 0.96
         },
         "category": "usa"
       },
       {
-        "title": "Trump Team Raised Over $250 Million in His First Year From Secret Donors",
-        "link": "https://www.nytimes.com/2026/12/07/us/politics/trump-fund-raising-secret-donors.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "Nigerian president warned of 'unpredictable' Trump at G20 as attacks on Christians mount",
+        "link": "https://www.foxnews.com/world/nigerian-president-warned-unpredictable-trump-g20-attacks-christians-mount",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Over a half-billion was raised in 2025 for the Trump political operation, money that he largely spent on his failed midterms campaign.",
+        "description": "Nigerian President Bola Tinubu was warned Trump's tongue \"can be unpredictable\" before their first G20 meeting, as CSW reports 90 killed in Plateau state.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-07T23:38:32.000Z",
+        "publishedAt": "2026-12-08T01:03:14.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 9.1,
-          "neuP": 90.9,
+          "negP": 26,
+          "neuP": 74,
           "label": "negative",
-          "confidence": 0.51
+          "confidence": 0.89
         },
         "category": "usa"
       },
@@ -5305,6 +5280,46 @@
         "category": "usa"
       },
       {
+        "title": "Trump Says He’s Paying for His D.C. Projects. He’s Actually Using Public Money.",
+        "link": "https://www.nytimes.com/2026/12/07/us/politics/trump-dc-projects-public-money.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Trump has quietly tapped into public money from increasingly hard-to-track revenue streams as he remakes much of Washington.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-08T03:45:42.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 0,
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump Team Raised Over $250 Million in His First Year From Secret Donors",
+        "link": "https://www.nytimes.com/2026/12/07/us/politics/trump-fund-raising-secret-donors.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Over a half-billion was raised in 2025 for the Trump political operation, money that he largely spent on his failed midterms campaign.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-07T23:38:32.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 9.1,
+          "neuP": 90.9,
+          "label": "negative",
+          "confidence": 0.51
+        },
+        "category": "usa"
+      },
+      {
         "title": "Haley Stevens, Democratic Outcast, Plans to Meet With Trump",
         "link": "https://www.nytimes.com/2026/12/07/us/politics/haley-stevens-trump-meeting.html",
         "source": "NYT",
@@ -5314,13 +5329,53 @@
         "description": "The Michigan representative, who angered her party with a late endorsement of the Republican in her state’s Senate race, said she expected to visit the president this week at the White House.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-07T22:00:34.000Z",
+        "publishedAt": "2026-12-08T02:43:35.000Z",
         "sentiment": {
           "posP": 11,
           "negP": 7.3,
           "neuP": 81.7,
           "label": "neutral",
           "confidence": 0.18
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump says Kennedy Center construction will start soon",
+        "link": "https://www.cbsnews.com/news/trump-kennedy-center-construction-renovation-renderings/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Days after a federal judge allowed the Kennedy Center building to close for renovations, President Trump said Monday he expects construction to start \"in the not-too-distant future.\"",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-08T01:30:51.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 0,
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump used DOJ's TikTok settlement funds to fund D.C. makeover projects",
+        "link": "https://www.cbsnews.com/video/trump-used-dojs-tiktok-settlement-funds-fund-dc-makeover-projects/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The Trump administration funneled a multi-million-dollar settlement from TikTok toward the president's beautification projects around Washington, D.C., Vice President JD Vance confirmed on Monday. CBS News' Ed O'Keefe has more.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-08T01:25:00.000Z",
+        "sentiment": {
+          "posP": 9.5,
+          "negP": 0,
+          "neuP": 90.5,
+          "label": "positive",
+          "confidence": 0.46
         },
         "category": "usa"
       },
@@ -5334,127 +5389,7 @@
         "description": "The Trump administration is using a $300 million payment from TikTok to settle claims regarding child privacy laws to remake part of the nation's capital.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-07T23:20:50.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Latest on the Nvidia scandal with Lutnick set to testify this week",
-        "link": "https://www.cbsnews.com/video/latest-on-the-nvidia-scandal/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "CBS News has learned the Justice Department is investigating Alice Huang, the woman at the center of the Jensen Huang sex and national security scandal. Meanwhile, Republican Sen. Tom Cotton said Sunday on \"60 Minutes\" President Trump's Commerce Department, which slow-walked or abandoned inquiries into Nvidia, has some explaining to do. CBS News' Ed O'Keefe and Aaron MacLean have more.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-07T23:17:08.000Z",
-        "sentiment": {
-          "posP": 7.1,
-          "negP": 10.8,
-          "neuP": 82.1,
-          "label": "negative",
-          "confidence": 0.46
-        },
-        "category": "usa"
-      },
-      {
-        "title": "DOJ orders antitrust lawyers to help with ICE detention lawsuits",
-        "link": "https://www.cbsnews.com/news/doj-stanley-woodward-antitrust-lawyers-immigration-detention-lawsuits/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Nearly all DOJ Antitrust Division lawyers have been ordered to help defend the Trump administration against lawsuits by immigrants challenging their detention, according to a memo.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-07T21:25:16.000Z",
-        "sentiment": {
-          "posP": 16.2,
-          "negP": 19,
-          "neuP": 64.8,
-          "label": "neutral",
-          "confidence": 0.05
-        },
-        "category": "usa"
-      },
-      {
-        "title": "White House tapping $300 million TikTok settlement to fund Trump’s arch and other projects",
-        "link": "https://www.nbcnews.com/politics/trump-administration/white-house-tiktok-settlement-trump-arch-rcna613292",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "A White House official confirmed cash from a settlement over TikTok’s alleged violations of children’s privacy is being used for construction of Trump’s arch.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-07T16:19:06.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 8.9,
-          "neuP": 91.1,
-          "label": "negative",
-          "confidence": 0.53
-        },
-        "category": "usa"
-      },
-      {
-        "title": "President Trump receives NBA championship ring, jersey from Knicks owner",
-        "link": "https://www.nbcnews.com/sports/nba/president-trump-nba-championship-ring-jersey-knicks-james-dolan-rcna613381",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Though New York Knicks players reportedly will not pay a visit to the White House to celebrate their 2025-26 NBA championship during the team’s trip through Washington this month, the owner James Dolan presented Donald Trump a customized jersey and a championship ring during his visit Monday, the team said.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-07T20:42:12.000Z",
-        "sentiment": {
-          "posP": 20.8,
-          "negP": 0,
-          "neuP": 79.2,
-          "label": "positive",
-          "confidence": 0.91
-        },
-        "category": "usa"
-      },
-      {
-        "title": "DOJ seeks to close East Potomac golf course with new law despite judge’s temporary block",
-        "link": "https://www.nbcnews.com/politics/trump-administration/trump-doj-permitting-law-east-potomac-golf-course-rcna613301",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Justice Department attorneys argue that the Bipartisan American Affordability and Jobs Act limits the judge’s power to halt President Trump’s passion project.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-07T19:45:22.000Z",
-        "sentiment": {
-          "posP": 19.9,
-          "negP": 5.4,
-          "neuP": 74.7,
-          "label": "positive",
-          "confidence": 0.75
-        },
-        "category": "usa"
-      },
-      {
-        "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
-        "link": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-07T23:10:17.000Z",
+        "publishedAt": "2026-12-08T01:14:53.000Z",
         "sentiment": {
           "posP": 0,
           "negP": 0,
@@ -5483,12 +5418,72 @@
           "confidence": 0.14
         },
         "category": "usa"
+      },
+      {
+        "title": "Trump Says He Wants to 'Clean Out' Gaza, Send Refugees to Egypt and Jordan",
+        "link": "https://www.wsj.com/articles/trump-says-he-wants-to-clean-out-gaza-send-refugees-to-egypt-and-jordan-d90beccc",
+        "source": "WSJ",
+        "sourceDomain": "wsj.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The president, calling the heavily bombed enclave “a demolition site,” proposed relocating Palestinians temporarily or long-term, a move rejected by Arab countries since the war began.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2025-01-26T23:30:00.000Z",
+        "sentiment": {
+          "posP": 5.9,
+          "negP": 15.7,
+          "neuP": 78.4,
+          "label": "negative",
+          "confidence": 0.67
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Beijing Signals Readiness to Talk to Trump's Team, Even Old Foes",
+        "link": "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec",
+        "source": "WSJ",
+        "sourceDomain": "wsj.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The Chinese foreign minister spoke by phone with Marco Rubio, the new secretary of state who has been a critic of Beijing.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2025-01-25T00:58:00.000Z",
+        "sentiment": {
+          "posP": 5.5,
+          "negP": 14.1,
+          "neuP": 80.4,
+          "label": "negative",
+          "confidence": 0.48
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Canada Is Becoming a Fentanyl Exporter, and a Target for Trump",
+        "link": "https://www.wsj.com/articles/canada-fentanyl-increase-organized-crime-00886863",
+        "source": "WSJ",
+        "sourceDomain": "wsj.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The drug is increasingly manufactured in and trafficked from the U.S.’s northern neighbor, though the numbers remain small compared with Mexico.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2025-01-24T22:56:00.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 0,
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
+        },
+        "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 6.88,
-      "neu": 86.44,
-      "neg": 6.68,
+      "pos": 6.24,
+      "neu": 86.69,
+      "neg": 7.08,
       "count": 38
     },
     "sourceLeaderboard": [
@@ -5501,23 +5496,30 @@
       },
       {
         "source": "NYT",
-        "pos": 9.34,
-        "neu": 83.09,
-        "neg": 7.57,
-        "count": 7
+        "pos": 4,
+        "neu": 87.93,
+        "neg": 8.07,
+        "count": 6
+      },
+      {
+        "source": "Fox News",
+        "pos": 7.1,
+        "neu": 77.33,
+        "neg": 15.57,
+        "count": 4
       },
       {
         "source": "NBC News",
-        "pos": 10.74,
-        "neu": 84.8,
-        "neg": 4.46,
-        "count": 5
+        "pos": 13.42,
+        "neu": 80.67,
+        "neg": 5.9,
+        "count": 4
       },
       {
         "source": "CBS News",
-        "pos": 6.82,
-        "neu": 82.23,
-        "neg": 10.95,
+        "pos": 3.38,
+        "neu": 93.13,
+        "neg": 3.5,
         "count": 4
       },
       {
@@ -5535,13 +5537,6 @@
         "count": 3
       },
       {
-        "source": "Fox News",
-        "pos": 8.05,
-        "neu": 89.25,
-        "neg": 2.7,
-        "count": 2
-      },
-      {
         "source": "Bloomberg",
         "pos": 3,
         "neu": 88,
@@ -5550,25 +5545,25 @@
       },
       {
         "source": "ABC News",
-        "pos": 5.9,
-        "neu": 82.65,
-        "neg": 11.45,
+        "pos": 15.1,
+        "neu": 77.85,
+        "neg": 7.05,
         "count": 2
       }
     ],
     "topicSentiment": [
       {
         "topic": "Campaign / Politics",
-        "pos": 6.93,
-        "neu": 86.83,
-        "neg": 6.23,
+        "pos": 6.35,
+        "neu": 84.84,
+        "neg": 8.81,
         "count": 15
       },
       {
         "topic": "Policy",
-        "pos": 6.54,
-        "neu": 87.63,
-        "neg": 5.84,
+        "pos": 5.99,
+        "neu": 91.13,
+        "neg": 2.89,
         "count": 8
       },
       {
@@ -5579,6 +5574,13 @@
         "count": 6
       },
       {
+        "topic": "Legal",
+        "pos": 9.12,
+        "neu": 86.12,
+        "neg": 4.76,
+        "count": 5
+      },
+      {
         "topic": "Economy",
         "pos": 6.33,
         "neu": 85.7,
@@ -5587,17 +5589,10 @@
       },
       {
         "topic": "Public Statements",
-        "pos": 12,
-        "neu": 88,
+        "pos": 10.7,
+        "neu": 89.3,
         "neg": 0,
-        "count": 3
-      },
-      {
-        "topic": "Legal",
-        "pos": 10.57,
-        "neu": 81.5,
-        "neg": 7.93,
-        "count": 3
+        "count": 1
       }
     ]
   },
@@ -5624,28 +5619,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-07T19:44:23.052Z",
+        "label": "2026-12-08T04:38:23.183Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-07T20:44:23.052Z",
+        "label": "2026-12-08T05:38:23.183Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-07T21:44:23.052Z",
+        "label": "2026-12-08T06:38:23.183Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-07T22:44:23.052Z",
+        "label": "2026-12-08T07:38:23.183Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5654,28 +5649,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-07T19:44:23.052Z",
+        "label": "2026-12-08T04:38:23.183Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-07T20:44:23.052Z",
+        "label": "2026-12-08T05:38:23.183Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-07T21:44:23.052Z",
+        "label": "2026-12-08T06:38:23.183Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-07T22:44:23.052Z",
+        "label": "2026-12-08T07:38:23.183Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5755,7 +5750,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-07T23:44:23.053Z",
+    "generatedAt": "2026-12-08T08:38:23.184Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5876,7 +5871,7 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 187,
+      "usaArticles": 188,
       "potusArticles": 38,
       "sourceRows": 12,
       "industryRows": 6,
