@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T05:30:53.775Z",
+  "generatedAt": "2026-12-09T19:19:30.069Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 190,
-    "potusArticles": 44
+    "usaArticles": 187,
+    "potusArticles": 36
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-09T01:30:53.775Z",
+          "label": "2026-12-09T15:19:30.069Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-09T02:30:53.775Z",
+          "label": "2026-12-09T16:19:30.069Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-09T03:30:53.775Z",
+          "label": "2026-12-09T17:19:30.069Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-09T04:30:53.775Z",
+          "label": "2026-12-09T18:19:30.069Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-09T01:30:53.776Z",
+          "label": "2026-12-09T15:19:30.069Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-09T02:30:53.776Z",
+          "label": "2026-12-09T16:19:30.069Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-09T03:30:53.776Z",
+          "label": "2026-12-09T17:19:30.069Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-09T04:30:53.776Z",
+          "label": "2026-12-09T18:19:30.069Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,39 +4555,39 @@
       }
     ],
     "sentiment": {
-      "pos": 7.72,
-      "neu": 81.43,
-      "neg": 10.85,
-      "count": 190
+      "pos": 7.23,
+      "neu": 83.26,
+      "neg": 9.51,
+      "count": 187
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 10.16,
-        "neu": 79.88,
-        "neg": 9.96,
-        "count": 43
+        "pos": 7.4,
+        "neu": 83.43,
+        "neg": 9.17,
+        "count": 41
       },
       {
         "source": "Fox News",
-        "pos": 9.33,
-        "neu": 77.83,
-        "neg": 12.85,
+        "pos": 7.69,
+        "neu": 82.18,
+        "neg": 10.13,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 4.6,
-        "neu": 83.73,
-        "neg": 11.67,
+        "pos": 5.67,
+        "neu": 83.4,
+        "neg": 10.93,
         "count": 26
       },
       {
         "source": "NYT",
-        "pos": 6.6,
-        "neu": 80.9,
-        "neg": 12.5,
-        "count": 23
+        "pos": 7.89,
+        "neu": 81.69,
+        "neg": 10.42,
+        "count": 22
       },
       {
         "source": "WSJ",
@@ -4598,16 +4598,16 @@
       },
       {
         "source": "ABC News",
-        "pos": 7.47,
-        "neu": 83.67,
-        "neg": 8.86,
+        "pos": 8.61,
+        "neu": 86.34,
+        "neg": 5.05,
         "count": 20
       },
       {
         "source": "Washington Post",
-        "pos": 7.53,
-        "neu": 85.59,
-        "neg": 6.88,
+        "pos": 6.96,
+        "neu": 86.48,
+        "neg": 6.55,
         "count": 20
       },
       {
@@ -4640,19 +4640,14 @@
           "count": 1
         },
         {
-          "name": "Materials",
-          "bias": 9.95,
-          "count": 2
-        },
-        {
-          "name": "Manufacturing",
-          "bias": -7.53,
+          "name": "Communication",
+          "bias": -8.83,
           "count": 3
         },
         {
-          "name": "Healthcare",
-          "bias": -7.15,
-          "count": 6
+          "name": "Energy",
+          "bias": -6.83,
+          "count": 15
         },
         {
           "name": "Real Estate",
@@ -4660,32 +4655,27 @@
           "count": 1
         },
         {
-          "name": "Communication",
-          "bias": -4.44,
-          "count": 5
+          "name": "Manufacturing",
+          "bias": -4.37,
+          "count": 3
         },
         {
           "name": "Technology",
-          "bias": -2.85,
-          "count": 150
+          "bias": -2.54,
+          "count": 142
+        },
+        {
+          "name": "Healthcare",
+          "bias": -1.3,
+          "count": 12
         },
         {
           "name": "Finance",
-          "bias": -2.19,
-          "count": 14
-        },
-        {
-          "name": "Energy",
-          "bias": -0.84,
-          "count": 11
+          "bias": -0.63,
+          "count": 15
         }
       ],
       "pos": [
-        {
-          "name": "Materials",
-          "bias": 9.95,
-          "count": 2
-        },
         {
           "name": "Real Estate",
           "bias": 5.9,
@@ -4694,19 +4684,19 @@
       ],
       "neu": [
         {
-          "name": "Communication",
-          "bias": -4.44,
-          "count": 5
+          "name": "Manufacturing",
+          "bias": -4.37,
+          "count": 3
         },
         {
           "name": "Technology",
-          "bias": -2.85,
-          "count": 150
+          "bias": -2.54,
+          "count": 142
         },
         {
-          "name": "Finance",
-          "bias": -2.19,
-          "count": 14
+          "name": "Healthcare",
+          "bias": -1.3,
+          "count": 12
         }
       ],
       "neg": [
@@ -4716,46 +4706,46 @@
           "count": 1
         },
         {
-          "name": "Manufacturing",
-          "bias": -7.53,
+          "name": "Communication",
+          "bias": -8.83,
           "count": 3
         },
         {
-          "name": "Healthcare",
-          "bias": -7.15,
-          "count": 6
+          "name": "Energy",
+          "bias": -6.83,
+          "count": 15
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-09T01:30:53.777Z",
-          "pos": 7,
-          "neu": 84,
-          "neg": 9,
-          "count": 23
-        },
-        {
-          "label": "2026-12-09T02:30:53.777Z",
-          "pos": 6,
-          "neu": 76,
-          "neg": 18,
-          "count": 11
-        },
-        {
-          "label": "2026-12-09T03:30:53.777Z",
-          "pos": 9,
-          "neu": 83,
-          "neg": 8,
-          "count": 5
-        },
-        {
-          "label": "2026-12-09T04:30:53.777Z",
-          "pos": 7,
-          "neu": 79,
-          "neg": 14,
+          "label": "2026-12-09T15:19:30.071Z",
+          "pos": 2,
+          "neu": 92,
+          "neg": 5,
           "count": 3
+        },
+        {
+          "label": "2026-12-09T16:19:30.071Z",
+          "pos": 9,
+          "neu": 79,
+          "neg": 12,
+          "count": 10
+        },
+        {
+          "label": "2026-12-09T17:19:30.071Z",
+          "pos": 7,
+          "neu": 85,
+          "neg": 9,
+          "count": 26
+        },
+        {
+          "label": "2026-12-09T18:19:30.071Z",
+          "pos": 7,
+          "neu": 86,
+          "neg": 7,
+          "count": 47
         }
       ]
     }
@@ -4963,42 +4953,42 @@
         "category": "world"
       },
       {
-        "title": "Bessent warns Iranian govt is collapsing after US intensifies economic strangulation campaign",
-        "link": "https://www.foxnews.com/media/bessent-warns-iranian-govt-collapsing-us-intensifies-economic-strangulation-campaign",
+        "title": "Supreme Court appears divided over deportations of noncitizens to third countries",
+        "link": "https://www.foxnews.com/politics/supreme-court-appears-divided-over-deportations-noncitizens-third-countries",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Treasury Secretary Scott Bessent says Iran's GDP may drop 25% as Trump's sanctions campaign marks its 100th day, pushing Tehran into a depression.",
+        "description": "The Supreme Court weighed Trump's third-country deportations as justices pressed the Department of Homeland Security over its 24-hour notice rule.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-09T02:15:02.000Z",
+        "publishedAt": "2026-12-09T19:12:02.000Z",
         "sentiment": {
-          "posP": 4.5,
-          "negP": 23.4,
-          "neuP": 72.1,
-          "label": "negative",
-          "confidence": 0.77
+          "posP": 25.5,
+          "negP": 0,
+          "neuP": 74.5,
+          "label": "positive",
+          "confidence": 0.86
         },
         "category": "usa"
       },
       {
-        "title": "Time Magazine names Bad Bunny 2026 Icon of the Year after Super Bowl halftime show backlash",
-        "link": "https://www.foxnews.com/media/time-magazine-names-bad-bunny-2026-icon-year-super-bowl-halftime-show-backlash",
+        "title": "Radioactive material in Iran poses troubling mystery as Trump seeks deal, UN nuclear chief warns",
+        "link": "https://www.foxnews.com/world/radioactive-material-iran-poses-troubling-mystery-trump-seeks-deal-un-nuclear-chief-warns",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Bad Bunny landed Time Magazine's 2026 Icon of the Year honor after his Spanish-language Super Bowl LX halftime show drew backlash from President Donald Trump.",
+        "description": "IAEA chief Rafael Grossi says inspectors have lost continuity of knowledge on Iran's enriched uranium, with Qatar and Pakistan mediating talks with Trump.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-09T02:00:29.000Z",
+        "publishedAt": "2026-12-09T18:35:32.000Z",
         "sentiment": {
-          "posP": 20.4,
-          "negP": 13,
-          "neuP": 66.6,
-          "label": "positive",
-          "confidence": 0.61
+          "posP": 0,
+          "negP": 17.1,
+          "neuP": 82.9,
+          "label": "negative",
+          "confidence": 0.74
         },
         "category": "usa"
       }
@@ -5205,256 +5195,216 @@
         "category": "world"
       },
       {
-        "title": "Bessent warns Iranian govt is collapsing after US intensifies economic strangulation campaign",
-        "link": "https://www.foxnews.com/media/bessent-warns-iranian-govt-collapsing-us-intensifies-economic-strangulation-campaign",
+        "title": "Supreme Court appears divided over deportations of noncitizens to third countries",
+        "link": "https://www.foxnews.com/politics/supreme-court-appears-divided-over-deportations-noncitizens-third-countries",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Treasury Secretary Scott Bessent says Iran's GDP may drop 25% as Trump's sanctions campaign marks its 100th day, pushing Tehran into a depression.",
+        "description": "The Supreme Court weighed Trump's third-country deportations as justices pressed the Department of Homeland Security over its 24-hour notice rule.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-09T02:15:02.000Z",
+        "publishedAt": "2026-12-09T19:12:02.000Z",
         "sentiment": {
-          "posP": 4.5,
-          "negP": 23.4,
-          "neuP": 72.1,
-          "label": "negative",
-          "confidence": 0.77
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Time Magazine names Bad Bunny 2026 Icon of the Year after Super Bowl halftime show backlash",
-        "link": "https://www.foxnews.com/media/time-magazine-names-bad-bunny-2026-icon-year-super-bowl-halftime-show-backlash",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Bad Bunny landed Time Magazine's 2026 Icon of the Year honor after his Spanish-language Super Bowl LX halftime show drew backlash from President Donald Trump.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-09T02:00:29.000Z",
-        "sentiment": {
-          "posP": 20.4,
-          "negP": 13,
-          "neuP": 66.6,
-          "label": "positive",
-          "confidence": 0.61
-        },
-        "category": "usa"
-      },
-      {
-        "title": "White House reporters brace for incoming press secretary Mike Waltz, following Trump's surprise appointment",
-        "link": "https://www.foxnews.com/media/white-house-reporters-brace-incoming-press-secretary-mike-waltz-following-trumps-surprise-appointment",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Michael Waltz steps into the White House press secretary role Jan. 1, and veteran reporters hope he'll defend an independent press, not just fight.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-09T01:00:57.000Z",
-        "sentiment": {
-          "posP": 17,
+          "posP": 25.5,
           "negP": 0,
-          "neuP": 83,
+          "neuP": 74.5,
           "label": "positive",
-          "confidence": 0.73
+          "confidence": 0.86
         },
         "category": "usa"
       },
       {
-        "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
-        "link": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "Radioactive material in Iran poses troubling mystery as Trump seeks deal, UN nuclear chief warns",
+        "link": "https://www.foxnews.com/world/radioactive-material-iran-poses-troubling-mystery-trump-seeks-deal-un-nuclear-chief-warns",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Trump reached out to members of the Federal Reserve’s Board of Governors on Saturday evening, according to people familiar with the matter.",
+        "description": "IAEA chief Rafael Grossi says inspectors have lost continuity of knowledge on Iran's enriched uranium, with Qatar and Pakistan mediating talks with Trump.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-09T03:57:22.000Z",
+        "publishedAt": "2026-12-09T18:35:32.000Z",
         "sentiment": {
-          "posP": 7,
-          "negP": 6.2,
-          "neuP": 86.8,
-          "label": "neutral",
-          "confidence": 0.18
+          "posP": 0,
+          "negP": 17.1,
+          "neuP": 82.9,
+          "label": "negative",
+          "confidence": 0.74
         },
         "category": "usa"
       },
       {
-        "title": "JD Vance and Other 2028 Republican Hopefuls Splinter Over Nvidia Scandal",
-        "link": "https://www.nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "Fed raises rates despite Trump's push for cuts",
+        "link": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The divergent reactions preview a broader battle over what principles the party will embrace after the exit of President Trump, who has upended many of its policy orthodoxies.",
+        "description": "Fed officials hiked interest rates for a second time this year despite White House pressure to lower borrowing costs.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-08T21:51:00.000Z",
+        "publishedAt": "2026-12-09T19:18:55.000Z",
         "sentiment": {
-          "posP": 11.2,
-          "negP": 12.4,
-          "neuP": 76.4,
+          "posP": 15.6,
+          "negP": 14.1,
+          "neuP": 70.3,
           "label": "neutral",
           "confidence": 0.13
         },
         "category": "usa"
       },
       {
-        "title": "Trump’s Latest Kennedy Center Vision? So Many Columns.",
-        "link": "https://www.nytimes.com/2026/12/08/arts/design/trump-kennedy-center-renovation-truth-social.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "Supreme Court grapples with Trump's third-country deportation policy",
+        "link": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The president’s Truth Social post imagines the building wrapped in tiered colonnades of Corinthian columns, making a mockery of classical architecture.",
+        "description": "The Supreme Court heard arguments Wednesday over the legality of the Trump administration's policy of sending deportees to so-called \"third countries.\"",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-08T13:52:31.000Z",
+        "publishedAt": "2026-12-09T18:12:33.000Z",
         "sentiment": {
-          "posP": 13.6,
-          "negP": 7.3,
-          "neuP": 79.1,
+          "posP": 20.1,
+          "negP": 7.5,
+          "neuP": 72.4,
           "label": "positive",
-          "confidence": 0.25
+          "confidence": 0.67
         },
         "category": "usa"
       },
       {
-        "title": "We Solved a $300 Million Mystery",
-        "link": "https://www.nytimes.com/video/us/100000011324366/we-solved-a-300-million-mystery.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "Supreme Court weighs case on Trump's third-country deportations",
+        "link": "https://www.cbsnews.com/video/supreme-court-weighs-case-on-trumps-third-country-deportations/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The New York Times investigative reporter David A. Fahrenthold explains how he and his colleagues figured out that a $300 million donation to a National Park Service account used to fund President Trump’s favored Washington projects was actually a settlement payment from TikTok.",
+        "description": "The Supreme Court is hearing arguments over the legality of the Trump administration's third-country deportations. CBS News' Katrina Kaufman reports.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-08T21:08:22.000Z",
+        "publishedAt": "2026-12-09T17:47:00.000Z",
         "sentiment": {
-          "posP": 10.2,
-          "negP": 0,
-          "neuP": 89.8,
+          "posP": 20.6,
+          "negP": 7.7,
+          "neuP": 71.7,
           "label": "positive",
-          "confidence": 0.6
+          "confidence": 0.67
         },
         "category": "usa"
       },
       {
-        "title": "Steven Cheung, Trump’s Communications Director, Will Leave the White House",
-        "link": "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html",
+        "title": "DOJ drops subpoenas against officials involved in Mar-a-Lago search",
+        "link": "https://www.cbsnews.com/news/mar-a-lago-search-2022-trump-investigation-subpoenas-dropped/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The Trump administration has accused Obama and Biden-era intelligence officials of conspiracy to keep President Trump out of office.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-09T17:36:31.000Z",
+        "sentiment": {
+          "posP": 9.2,
+          "negP": 16.6,
+          "neuP": 74.2,
+          "label": "negative",
+          "confidence": 0.36
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.",
+        "link": "https://www.nytimes.com/2026/12/09/business/economy/trump-wants-lower-interest-rates-heres-whats-driving-them-higher.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Mr. Cheung’s departure will leave the press office with even fewer people who have long tenures with President Trump.",
+        "description": "Few economists agreed with President Trump’s argument that high interest rates were stifling growth and threatening a fiscal “disaster.”",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-08T21:44:13.000Z",
+        "publishedAt": "2026-12-09T19:05:35.000Z",
+        "sentiment": {
+          "posP": 26.9,
+          "negP": 20.4,
+          "neuP": 52.7,
+          "label": "positive",
+          "confidence": 0.38
+        },
+        "category": "usa"
+      },
+      {
+        "title": "These Documents Are Missing From the Epstein Files",
+        "link": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "A Times analysis identified many absent files, including F.B.I. interviews with Jeffrey Epstein’s associates, a tip about President Trump and video footage of his interviews with Steve Bannon.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-09T19:03:50.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 8.2,
-          "neuP": 91.8,
-          "label": "neutral",
-          "confidence": 0.1
+          "negP": 6.3,
+          "neuP": 93.7,
+          "label": "negative",
+          "confidence": 0.3
         },
         "category": "usa"
       },
       {
-        "title": "Prosecutors Rescind Subpoenas to Key Witnesses in Trump Grand Conspiracy Case",
-        "link": "https://www.nytimes.com/2026/12/08/us/politics/prosecutors-rescind-subpoenas-trump-grand-conspiracy-case.html",
+        "title": "The Six Recent Memes That Help Explain Trump’s Psyche",
+        "link": "https://www.nytimes.com/2026/12/09/opinion/trump-ai-memes-social-media.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The decision not to seek testimony from several former F.B.I. agents was the latest stumble by prosecutors in the investigation into the president’s perceived enemies.",
+        "description": "Trump and his aides post a steady stream of images that depict Trump as superheroes, royalty, movie characters, even Jesus Christ. It’s worth looking closely.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-09T01:30:41.000Z",
+        "publishedAt": "2026-12-09T10:24:22.000Z",
         "sentiment": {
-          "posP": 7,
-          "negP": 15.5,
-          "neuP": 77.5,
-          "label": "negative",
+          "posP": 12.9,
+          "negP": 0,
+          "neuP": 87.1,
+          "label": "positive",
           "confidence": 0.56
         },
         "category": "usa"
       },
       {
-        "title": "Former White House Situation Room director on Jensen Huang's security clearance",
-        "link": "https://www.cbsnews.com/video/larry-pfeiffer-on-jensen-huangs-security-clearance/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
+        "title": "Not Fit to Print: What Steven Cheung’s Attack Dog Style Revealed About the White House",
+        "link": "https://www.nytimes.com/2026/12/09/us/politics/steven-cheung-trump-white-house.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Nvidia CEO Jensen Huang held a U.S. security clearance granted by the Energy Department, which was revoked when he resigned from his role and has not been restored, sources tell CBS News. Larry Pfeiffer, former senior director of the White House Situation Room, joins CBS News to discuss.",
+        "description": "Mr. Cheung never spoke from behind the White House lectern, but with his poisonous posts online, he made his voice heard.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-09T01:48:52.000Z",
+        "publishedAt": "2026-12-09T18:19:47.000Z",
         "sentiment": {
-          "posP": 13.7,
-          "negP": 6.2,
-          "neuP": 80.1,
-          "label": "positive",
-          "confidence": 0.59
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Legal expert on Trump's use of $300 million from TikTok settlement for D.C. makeover",
-        "link": "https://www.cbsnews.com/video/legal-expert-on-who-controls-settlement-funds-won-by-government/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "CBS News legal contributor Jessica Levinson explains who controls the use of settlement funds won by the U.S. government amid the Trump administration's admission that it used money from a TikTok settlement to pay for D.C. beautification projects.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-09T01:39:23.000Z",
-        "sentiment": {
-          "posP": 16.8,
-          "negP": 2.5,
-          "neuP": 80.7,
-          "label": "positive",
-          "confidence": 0.8
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Here's how much Trump's Iran war has cost American households",
-        "link": "https://www.cbsnews.com/video/heres-how-much-trumps-iran-war-has-cost-american-households/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Trump's war with Iran has cost the typical American household over $2,000 since the conflict began amid rising energy costs, according to a new report by Moody's Analytics. CBS News' Megan Cerullo has more.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-09T01:13:14.000Z",
-        "sentiment": {
-          "posP": 4,
-          "negP": 19.3,
-          "neuP": 76.7,
+          "posP": 4.2,
+          "negP": 17,
+          "neuP": 78.8,
           "label": "negative",
-          "confidence": 0.84
+          "confidence": 0.75
         },
         "category": "usa"
       },
       {
-        "title": "Steven Cheung, Trump communications director, to depart White House",
-        "link": "https://www.cbsnews.com/news/steven-cheung-leaving-trump-white-house/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
+        "title": "The AI industry’s era of ‘tremendous self-policing’ is over",
+        "link": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Steven Cheung was hired during President Trump's 2016 campaign and has worked for him since then.",
+        "description": "In the 10 weeks since President Trump hosted a lunch for leaders in AI, the regulatory outlook for those in attendance has dramatically stiffened.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-09T01:03:20.000Z",
+        "publishedAt": "2026-12-09T13:53:08.000Z",
         "sentiment": {
           "posP": 0,
           "negP": 0,
@@ -5465,66 +5415,99 @@
         "category": "usa"
       },
       {
-        "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
-        "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
+        "title": "Federal Reserve ignores Trump’s demands, raises interest rates",
+        "link": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-rcna613372",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
+        "description": "The Federal Reserve on Wednesday raised interest rates for the second time this year, ignoring President Donald Trump’s demands for a cut, as inflation remains high.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-09T03:01:08.000Z",
+        "publishedAt": "2026-12-09T19:01:51.000Z",
         "sentiment": {
-          "posP": 8,
-          "negP": 9.8,
-          "neuP": 82.2,
+          "posP": 14.7,
+          "negP": 16.9,
+          "neuP": 68.4,
           "label": "neutral",
-          "confidence": 0.08
+          "confidence": 0.03
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Supreme Court weighs policy that deports migrants to third-party countries",
+        "link": "https://www.nbcnews.com/video/supreme-court-hears-challenge-to-rapid-third-country-deportations-274958405887",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The Supreme Court is weighing the legality of a Trump administration policy that sent almost 30,000 immigrants to “third countries.” NBC News’ Gary Grumbach details when a decision could be reached and how it may affect people currently in detention.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-09T17:45:33.000Z",
+        "sentiment": {
+          "posP": 15.6,
+          "negP": 4.5,
+          "neuP": 79.9,
+          "label": "positive",
+          "confidence": 0.73
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump Says Colombia Will Accept Deportees, Ending Tariff Standoff",
+        "link": "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497",
+        "source": "WSJ",
+        "sourceDomain": "wsj.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The president has made immigration an early priority to start second term, with ICE making more than 900 arrests Sunday.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2025-01-27T03:59:00.000Z",
+        "sentiment": {
+          "posP": 7.9,
+          "negP": 9.7,
+          "neuP": 82.4,
+          "label": "neutral",
+          "confidence": 0.14
         },
         "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 7.34,
-      "neu": 82.84,
-      "neg": 9.82,
-      "count": 44
+      "pos": 7.77,
+      "neu": 83.77,
+      "neg": 8.46,
+      "count": 36
     },
     "sourceLeaderboard": [
       {
-        "source": "NYT",
-        "pos": 7.75,
-        "neu": 84.55,
-        "neg": 7.7,
-        "count": 8
-      },
-      {
-        "source": "NBC News",
-        "pos": 10.51,
-        "neu": 82.89,
-        "neg": 6.6,
-        "count": 8
-      },
-      {
         "source": "Washington Post",
-        "pos": 5.74,
-        "neu": 84.31,
-        "neg": 9.95,
+        "pos": 4.89,
+        "neu": 89.63,
+        "neg": 5.49,
         "count": 8
+      },
+      {
+        "source": "NYT",
+        "pos": 9.5,
+        "neu": 81.22,
+        "neg": 9.28,
+        "count": 6
       },
       {
         "source": "CBS News",
-        "pos": 7.7,
-        "neu": 83.9,
-        "neg": 8.4,
+        "pos": 13.9,
+        "neu": 74.12,
+        "neg": 11.98,
         "count": 5
       },
       {
-        "source": "Fox News",
-        "pos": 12.72,
-        "neu": 78.17,
-        "neg": 9.1,
+        "source": "NBC News",
+        "pos": 10.82,
+        "neu": 81.83,
+        "neg": 7.35,
         "count": 4
       },
       {
@@ -5542,55 +5525,62 @@
         "count": 3
       },
       {
+        "source": "Fox News",
+        "pos": 11.5,
+        "neu": 82.8,
+        "neg": 5.7,
+        "count": 3
+      },
+      {
         "source": "Bloomberg",
         "pos": 3,
         "neu": 88,
         "neg": 9,
-        "count": 2
-      },
-      {
-        "source": "ABC News",
-        "pos": 2.7,
-        "neu": 57.75,
-        "neg": 39.55,
         "count": 2
       }
     ],
     "topicSentiment": [
       {
         "topic": "Campaign / Politics",
-        "pos": 7.95,
-        "neu": 82,
-        "neg": 10.05,
-        "count": 27
+        "pos": 5.81,
+        "neu": 85.55,
+        "neg": 8.64,
+        "count": 14
       },
       {
         "topic": "Policy",
-        "pos": 6.74,
-        "neu": 82.7,
-        "neg": 10.56,
-        "count": 8
+        "pos": 8.76,
+        "neu": 83.39,
+        "neg": 7.85,
+        "count": 12
       },
       {
         "topic": "Foreign Policy",
-        "pos": 3.7,
-        "neu": 85.1,
-        "neg": 11.2,
-        "count": 5
+        "pos": 4.63,
+        "neu": 85.35,
+        "neg": 10.03,
+        "count": 4
       },
       {
         "topic": "Economy",
-        "pos": 9.5,
-        "neu": 84.5,
-        "neg": 6,
-        "count": 2
+        "pos": 11.23,
+        "neu": 79.13,
+        "neg": 9.63,
+        "count": 3
       },
       {
         "topic": "Public Statements",
-        "pos": 8.5,
-        "neu": 87.4,
-        "neg": 4.1,
+        "pos": 7.8,
+        "neu": 82,
+        "neg": 10.2,
         "count": 2
+      },
+      {
+        "topic": "Legal",
+        "pos": 25.5,
+        "neu": 74.5,
+        "neg": 0,
+        "count": 1
       }
     ]
   },
@@ -5617,28 +5607,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-09T01:30:53.779Z",
+        "label": "2026-12-09T15:19:30.073Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-09T02:30:53.779Z",
+        "label": "2026-12-09T16:19:30.073Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-09T03:30:53.779Z",
+        "label": "2026-12-09T17:19:30.073Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-09T04:30:53.779Z",
+        "label": "2026-12-09T18:19:30.073Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5647,28 +5637,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-09T01:30:53.779Z",
+        "label": "2026-12-09T15:19:30.073Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-09T02:30:53.779Z",
+        "label": "2026-12-09T16:19:30.073Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-09T03:30:53.779Z",
+        "label": "2026-12-09T17:19:30.073Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-09T04:30:53.779Z",
+        "label": "2026-12-09T18:19:30.073Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5748,7 +5738,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-09T05:30:53.780Z",
+    "generatedAt": "2026-12-09T19:19:30.074Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5869,8 +5859,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 190,
-      "potusArticles": 44,
+      "usaArticles": 187,
+      "potusArticles": 36,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
