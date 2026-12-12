@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T17:10:55.309Z",
+  "generatedAt": "2026-12-12T08:48:01.827Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 190,
-    "potusArticles": 42
+    "usaArticles": 189,
+    "potusArticles": 41
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-11T13:10:55.309Z",
+          "label": "2026-12-12T04:48:01.828Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-11T14:10:55.309Z",
+          "label": "2026-12-12T05:48:01.828Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-11T15:10:55.309Z",
+          "label": "2026-12-12T06:48:01.828Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-11T16:10:55.309Z",
+          "label": "2026-12-12T07:48:01.828Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-11T13:10:55.309Z",
+          "label": "2026-12-12T04:48:01.828Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-11T14:10:55.309Z",
+          "label": "2026-12-12T05:48:01.828Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-11T15:10:55.309Z",
+          "label": "2026-12-12T06:48:01.828Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-11T16:10:55.309Z",
+          "label": "2026-12-12T07:48:01.828Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,39 +4555,39 @@
       }
     ],
     "sentiment": {
-      "pos": 8.16,
-      "neu": 81.05,
-      "neg": 10.79,
-      "count": 190
+      "pos": 7.58,
+      "neu": 81.49,
+      "neg": 10.93,
+      "count": 189
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 8.07,
-        "neu": 79.92,
-        "neg": 12.01,
-        "count": 42
+        "pos": 7.89,
+        "neu": 82.88,
+        "neg": 9.22,
+        "count": 43
       },
       {
         "source": "Fox News",
-        "pos": 11.17,
-        "neu": 75.04,
-        "neg": 13.79,
+        "pos": 9.83,
+        "neu": 80.29,
+        "neg": 9.88,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 7.46,
-        "neu": 85.12,
-        "neg": 7.42,
+        "pos": 5.27,
+        "neu": 81.35,
+        "neg": 13.38,
         "count": 26
       },
       {
         "source": "NYT",
-        "pos": 6.55,
-        "neu": 82.15,
-        "neg": 11.29,
-        "count": 24
+        "pos": 5.3,
+        "neu": 80.21,
+        "neg": 14.48,
+        "count": 22
       },
       {
         "source": "WSJ",
@@ -4598,16 +4598,16 @@
       },
       {
         "source": "ABC News",
-        "pos": 9.29,
-        "neu": 80.19,
-        "neg": 10.53,
+        "pos": 11.44,
+        "neu": 79.45,
+        "neg": 9.12,
         "count": 20
       },
       {
         "source": "Washington Post",
-        "pos": 8.37,
-        "neu": 85.65,
-        "neg": 5.99,
+        "pos": 7,
+        "neu": 84.54,
+        "neg": 8.46,
         "count": 20
       },
       {
@@ -4635,8 +4635,8 @@
     "industryLeaderboard": {
       "rows": [
         {
-          "name": "Manufacturing",
-          "bias": -27.8,
+          "name": "Utilities",
+          "bias": -17,
           "count": 1
         },
         {
@@ -4645,63 +4645,69 @@
           "count": 1
         },
         {
-          "name": "Healthcare",
-          "bias": -9.94,
-          "count": 7
-        },
-        {
-          "name": "Technology",
-          "bias": -3.31,
-          "count": 149
-        },
-        {
-          "name": "Energy",
-          "bias": -2.37,
-          "count": 6
-        },
-        {
-          "name": "Finance",
-          "bias": -1.81,
-          "count": 21
-        },
-        {
-          "name": "Utilities",
-          "bias": 1.03,
-          "count": 3
+          "name": "Materials",
+          "bias": -11.45,
+          "count": 2
         },
         {
           "name": "Real Estate",
-          "bias": 0.97,
-          "count": 7
-        },
-        {
-          "name": "Materials",
-          "bias": -0.38,
-          "count": 4
-        }
-      ],
-      "pos": [],
-      "neu": [
-        {
-          "name": "Technology",
-          "bias": -3.31,
-          "count": 149
-        },
-        {
-          "name": "Energy",
-          "bias": -2.37,
-          "count": 6
+          "bias": 7.06,
+          "count": 5
         },
         {
           "name": "Finance",
-          "bias": -1.81,
-          "count": 21
+          "bias": -6.54,
+          "count": 15
+        },
+        {
+          "name": "Healthcare",
+          "bias": -5.9,
+          "count": 8
+        },
+        {
+          "name": "Technology",
+          "bias": -3.43,
+          "count": 139
+        },
+        {
+          "name": "Energy",
+          "bias": -1.45,
+          "count": 6
+        },
+        {
+          "name": "Manufacturing",
+          "bias": 1.05,
+          "count": 2
+        }
+      ],
+      "pos": [
+        {
+          "name": "Real Estate",
+          "bias": 7.06,
+          "count": 5
+        }
+      ],
+      "neu": [
+        {
+          "name": "Finance",
+          "bias": -6.54,
+          "count": 15
+        },
+        {
+          "name": "Healthcare",
+          "bias": -5.9,
+          "count": 8
+        },
+        {
+          "name": "Technology",
+          "bias": -3.43,
+          "count": 139
         }
       ],
       "neg": [
         {
-          "name": "Manufacturing",
-          "bias": -27.8,
+          "name": "Utilities",
+          "bias": -17,
           "count": 1
         },
         {
@@ -4710,41 +4716,41 @@
           "count": 1
         },
         {
-          "name": "Healthcare",
-          "bias": -9.94,
-          "count": 7
+          "name": "Materials",
+          "bias": -11.45,
+          "count": 2
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-11T13:10:55.312Z",
-          "pos": 10,
-          "neu": 72,
-          "neg": 18,
-          "count": 6
+          "label": "2026-12-12T04:48:01.830Z",
+          "pos": 13,
+          "neu": 73,
+          "neg": 14,
+          "count": 2
         },
         {
-          "label": "2026-12-11T14:10:55.312Z",
-          "pos": 9,
-          "neu": 82,
-          "neg": 10,
-          "count": 19
+          "label": "2026-12-12T05:48:01.830Z",
+          "pos": 4,
+          "neu": 75,
+          "neg": 21,
+          "count": 7
         },
         {
-          "label": "2026-12-11T15:10:55.312Z",
-          "pos": 8,
-          "neu": 82,
-          "neg": 10,
-          "count": 30
+          "label": "2026-12-12T06:48:01.830Z",
+          "pos": 0,
+          "neu": 0,
+          "neg": 0,
+          "count": 0
         },
         {
-          "label": "2026-12-11T16:10:55.312Z",
-          "pos": 9,
-          "neu": 82,
-          "neg": 9,
-          "count": 29
+          "label": "2026-12-12T07:48:01.830Z",
+          "pos": 0,
+          "neu": 88,
+          "neg": 12,
+          "count": 1
         }
       ]
     }
@@ -4952,42 +4958,42 @@
         "category": "world"
       },
       {
-        "title": "African Christian leaders issue urgent appeal to Trump as persecution exposes deeper threats",
-        "link": "https://www.foxnews.com/world/african-christian-leaders-issue-urgent-appeal-trump-persecution-exposes-deeper-threats",
+        "title": "Members of Cuban regime turn to Trump for 'safe passage' amid US intervention threat, official says",
+        "link": "https://www.foxnews.com/world/members-cuban-regime-turn-trump-safe-passage-official-says-us-intervention-threat",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "African religious leaders urge sustained Trump administration pressure as Nigeria seeks U.S. help against Islamist militants targeting Christians.",
+        "description": "Regime members have approached Washington about safe passage as exile offers in Turkey surface for Miguel Díaz-Canel and Raúl Castro, according to a U.S. official.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-11T14:17:27.000Z",
+        "publishedAt": "2026-12-12T02:07:09.000Z",
         "sentiment": {
-          "posP": 12.2,
-          "negP": 17.6,
-          "neuP": 70.2,
-          "label": "negative",
-          "confidence": 0.25
+          "posP": 12.6,
+          "negP": 7.4,
+          "neuP": 80,
+          "label": "positive",
+          "confidence": 0.34
         },
         "category": "usa"
       },
       {
-        "title": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War",
-        "link": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
+        "link": "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The move comes as the Trump administration tries to encourage Congress to cement in place some duties to protect vital industries",
+        "description": "The Trump administration reportedly offered up to $300 million in U.S.-made medicine for the Islamic Republic, but the IRGC rejected it as an \"insult.\"",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-11T16:05:50.000Z",
+        "publishedAt": "2026-12-12T00:53:12.000Z",
         "sentiment": {
-          "posP": 19.5,
-          "negP": 15.6,
-          "neuP": 64.9,
-          "label": "neutral",
-          "confidence": 0.15
+          "posP": 0,
+          "negP": 17.5,
+          "neuP": 82.5,
+          "label": "negative",
+          "confidence": 0.72
         },
         "category": "usa"
       }
@@ -5194,319 +5200,326 @@
         "category": "world"
       },
       {
-        "title": "African Christian leaders issue urgent appeal to Trump as persecution exposes deeper threats",
-        "link": "https://www.foxnews.com/world/african-christian-leaders-issue-urgent-appeal-trump-persecution-exposes-deeper-threats",
+        "title": "Members of Cuban regime turn to Trump for 'safe passage' amid US intervention threat, official says",
+        "link": "https://www.foxnews.com/world/members-cuban-regime-turn-trump-safe-passage-official-says-us-intervention-threat",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "African religious leaders urge sustained Trump administration pressure as Nigeria seeks U.S. help against Islamist militants targeting Christians.",
+        "description": "Regime members have approached Washington about safe passage as exile offers in Turkey surface for Miguel Díaz-Canel and Raúl Castro, according to a U.S. official.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-11T14:17:27.000Z",
+        "publishedAt": "2026-12-12T02:07:09.000Z",
         "sentiment": {
-          "posP": 12.2,
-          "negP": 17.6,
-          "neuP": 70.2,
-          "label": "negative",
-          "confidence": 0.25
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War",
-        "link": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The move comes as the Trump administration tries to encourage Congress to cement in place some duties to protect vital industries",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-11T16:05:50.000Z",
-        "sentiment": {
-          "posP": 19.5,
-          "negP": 15.6,
-          "neuP": 64.9,
-          "label": "neutral",
-          "confidence": 0.15
-        },
-        "category": "usa"
-      },
-      {
-        "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
-        "link": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "A law signed by President Trump streamlines federal approvals for infrastructure projects that energy companies had long sought.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-11T15:27:08.000Z",
-        "sentiment": {
-          "posP": 7.2,
-          "negP": 0,
-          "neuP": 92.8,
+          "posP": 12.6,
+          "negP": 7.4,
+          "neuP": 80,
           "label": "positive",
-          "confidence": 0.27
+          "confidence": 0.34
         },
         "category": "usa"
       },
       {
-        "title": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile",
-        "link": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
+        "link": "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The plan appears to be running into obstacles, with Cuban leaders doubting that the United States will carry out its threat to invade.",
+        "description": "The Trump administration reportedly offered up to $300 million in U.S.-made medicine for the Islamic Republic, but the IRGC rejected it as an \"insult.\"",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-11T16:44:00.000Z",
-        "sentiment": {
-          "posP": 6.8,
-          "negP": 25.6,
-          "neuP": 67.6,
-          "label": "negative",
-          "confidence": 0.78
-        },
-        "category": "usa"
-      },
-      {
-        "title": "What to Know About the U.S. Blockade of Cuba",
-        "link": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-11T15:39:36.000Z",
+        "publishedAt": "2026-12-12T00:53:12.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 31.5,
-          "neuP": 68.5,
-          "label": "negative",
-          "confidence": 0.85
-        },
-        "category": "usa"
-      },
-      {
-        "title": "How Trump’s Move Against Bar Association Accreditation Could Affect Law Education",
-        "link": "https://www.nytimes.com/2026/12/11/us/american-bar-association-accreditation-trump-administration.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The proposed ban on the American Bar Association’s accreditation of law schools was a warning to the profession that could eventually have broad repercussions.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-11T15:24:48.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 15.8,
-          "neuP": 84.2,
+          "negP": 17.5,
+          "neuP": 82.5,
           "label": "negative",
           "confidence": 0.72
         },
         "category": "usa"
       },
       {
-        "title": "Trump's mixed messages on working with Democrats after disastrous midterms for Republicans",
-        "link": "https://www.cbsnews.com/video/trumps-mixed-messages-on-working-with-democrats-after-disastrous-midterms-for-republicans/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
+        "title": "Zelenskyy invites Trump to war-torn Ukraine during phone call: 'See and hear for himself'",
+        "link": "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Trump has promised to use his veto powers against Democrats in the new legislative term, but he now appears more open to reaching deals with the new majority in Congress. CBS News' Weijia Jiang has more.",
+        "description": "Volodymyr Zelenskyy invited President Donald Trump to visit Ukraine after a 50-minute call, hoping he would hear firsthand that Ukrainians seek peace.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-11T16:00:00.000Z",
+        "publishedAt": "2026-12-12T00:23:59.000Z",
         "sentiment": {
-          "posP": 8.2,
-          "negP": 4.6,
-          "neuP": 87.2,
+          "posP": 16,
+          "negP": 0,
+          "neuP": 84,
           "label": "positive",
-          "confidence": 0.23
+          "confidence": 0.74
         },
         "category": "usa"
       },
       {
-        "title": "Trump congratulated Eisenkot on becoming prime minister. Netanyahu vowed to fight back.",
-        "link": "https://www.cbsnews.com/video/trump-congratulated-eisenkot-for-becoming-prime-minister-netanyahu-vowed-to-fight-back/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
+        "title": "Family of slain subway victim Jacky Liang arrives in NYC after Trump approves visas, Mamdani says",
+        "link": "https://www.foxnews.com/us/family-slain-subway-victim-jacky-liang-arrives-nyc-trump-approves-visas-mamdani-says",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Former Israeli Prime Minister Benjamin Netanyahu slammed opposition leader Gadi Eisenkot right before lawmakers formed a new government. CBS News' Trevor Phillips reports.",
+        "description": "Jie Cai \"Jacky\" Liang's family arrived in New York City from China after Donald Trump approved their U.S. visas, Mayor Zohran Mamdani said Friday.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-11T15:47:22.000Z",
+        "publishedAt": "2026-12-12T00:10:13.000Z",
         "sentiment": {
-          "posP": 0,
+          "posP": 12.3,
+          "negP": 4.7,
+          "neuP": 83,
+          "label": "positive",
+          "confidence": 0.53
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump plays Santa, gives federal workers an early Christmas present with executive order",
+        "link": "https://www.foxnews.com/politics/trump-plays-santa-gives-federal-workers-early-christmas-present-executive-order",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Donald Trump's executive order gives federal workers a four-day Christmas weekend, closing agencies Dec. 24 with OPM handling pay and leave.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-12T00:00:30.000Z",
+        "sentiment": {
+          "posP": 5.6,
           "negP": 7.3,
-          "neuP": 92.7,
-          "label": "negative",
-          "confidence": 0.38
-        },
-        "category": "usa"
-      },
-      {
-        "title": "New Israeli leader likely to visit D.C. quickly, U.S. envoy says",
-        "link": "https://www.cbsnews.com/news/israel-gadi-eisenkot-visit-us-trump-soon-huckabee-cbs-interview/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "New Prime Minister Gadi Eisenkot will likely visit the White House in \"a matter of weeks,\" U.S. Ambassador to Israel Mike Huckabee tells CBS News.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-11T15:15:44.000Z",
-        "sentiment": {
-          "posP": 3,
-          "negP": 0,
-          "neuP": 97,
+          "neuP": 87.1,
           "label": "neutral",
-          "confidence": 0.03
+          "confidence": 0.1
         },
         "category": "usa"
       },
       {
-        "title": "Trump predicts Israeli foreign relations to improve under Eisenkot",
-        "link": "https://www.cbsnews.com/news/trump-netanyahu-israel-foreign-relations-eisenkot/",
+        "title": "Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears",
+        "link": "https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The Republican-written provision will empower the White House to shape intellectual property regulation in the age of A.I., fueling worries among Democrats.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-12T02:18:53.000Z",
+        "sentiment": {
+          "posP": 8.7,
+          "negP": 14.8,
+          "neuP": 76.5,
+          "label": "negative",
+          "confidence": 0.32
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Supreme Court Will Review Trump’s U.S. Attorney Appointments",
+        "link": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The justices will decide whether the administration’s appointments violate a federal law outlining the process for filling federal government vacancies.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-11T22:44:54.000Z",
+        "sentiment": {
+          "posP": 11.3,
+          "negP": 10.1,
+          "neuP": 78.6,
+          "label": "neutral",
+          "confidence": 0.1
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Senate passes House-approved spending bill to avoid government shutdown",
+        "link": "https://www.cbsnews.com/video/senate-passes-house-approved-spending-bill-to-avoid-government-shutdown/",
         "source": "CBS News",
         "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Trump says \"it was time\" for Netanyahu to go, and he predicts Israel will have \"much better\" relations with the world under new Prime Minister Gadi Eisenkot.",
+        "description": "The Senate on Friday passed a House-approved government funding bill before the shutdown deadline. The legislation now goes to President Trump for signature. Caitlin Huey-Burns reports.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-11T15:14:46.000Z",
-        "sentiment": {
-          "posP": 14.2,
-          "negP": 0,
-          "neuP": 85.8,
-          "label": "positive",
-          "confidence": 0.7
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Senate taking test vote on funding bill to avoid shutdown",
-        "link": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
-        "source": "ABC News",
-        "sourceDomain": "abcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The Senate is taking up the House-passed measure before it can go to Trump.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-11T16:55:34.000Z",
+        "publishedAt": "2026-12-12T02:12:00.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 8.7,
-          "neuP": 91.3,
+          "negP": 6.3,
+          "neuP": 93.7,
           "label": "negative",
           "confidence": 0.3
         },
         "category": "usa"
       },
       {
-        "title": "Senate Majority Leader John Thune signals government shutdown is all but averted",
-        "link": "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147",
-        "source": "ABC News",
-        "sourceDomain": "abcnews.com",
+        "title": "Commerce officials say Nvidia CEO's clout with Trump slowed probes",
+        "link": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Thune told reporters he'll try to send the House-passed bill to Trump's desk.",
+        "description": "\"It was clear that a decision was made to not shine a bad light on a company that's 10% of the S&P 500,\" a former Commerce Department official said of Nvidia.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-11T12:41:01.000Z",
+        "publishedAt": "2026-12-12T01:24:58.000Z",
+        "sentiment": {
+          "posP": 13.5,
+          "negP": 0,
+          "neuP": 86.5,
+          "label": "positive",
+          "confidence": 0.67
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump invites Eisenkot to White House, tells Axios \"it was time\" for Netanyahu's departure",
+        "link": "https://www.cbsnews.com/video/trump-invites-eisenkot-to-white-house-tells-axios-it-was-time-for-netanyahus-departure/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Trump has invited new Israeli Prime Minister Gadi Eisenkot to the White House. CBS News' Ed O'Keefe and Sam Vinograd have more.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-12T01:21:14.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 5.7,
-          "neuP": 94.3,
+          "negP": 0,
+          "neuP": 100,
           "label": "neutral",
-          "confidence": 0.12
+          "confidence": 0
         },
         "category": "usa"
       },
       {
-        "title": "Trump Says Colombia Will Accept Deportees, Ending Tariff Standoff",
-        "link": "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
+        "title": "Supreme Court to hear Trump appeal over U.S. attorney appointments",
+        "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-hear-trump-appeal-us-attorney-appointments-rcna610290",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The president has made immigration an early priority to start second term, with ICE making more than 900 arrests Sunday.",
+        "description": "WASHINGTON — The Supreme Court on Friday agreed to consider the Trump administration’s attempt to circumvent the Senate in appointing U.S. attorneys.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2025-01-27T03:59:00.000Z",
+        "publishedAt": "2026-12-11T20:59:43.000Z",
         "sentiment": {
-          "posP": 7.9,
-          "negP": 9.7,
-          "neuP": 82.4,
-          "label": "neutral",
-          "confidence": 0.14
+          "posP": 24.9,
+          "negP": 0,
+          "neuP": 75.1,
+          "label": "positive",
+          "confidence": 0.85
         },
         "category": "usa"
       },
       {
-        "title": "Trump Says He Wants to 'Clean Out' Gaza, Send Refugees to Egypt and Jordan",
-        "link": "https://www.wsj.com/articles/trump-says-he-wants-to-clean-out-gaza-send-refugees-to-egypt-and-jordan-d90beccc",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
+        "title": "Trump says Putin has agreed to holiday ceasefires in Ukraine",
+        "link": "https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The president, calling the heavily bombed enclave “a demolition site,” proposed relocating Palestinians temporarily or long-term, a move rejected by Arab countries since the war began.",
+        "description": "Vladimir Putin has agreed to two brief ceasefires in Ukraine over the holiday period, President Donald Trump announced Friday after a call with his Russian counterpart.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2025-01-26T23:30:00.000Z",
+        "publishedAt": "2026-12-11T18:23:20.000Z",
         "sentiment": {
-          "posP": 5.9,
-          "negP": 15.7,
-          "neuP": 78.4,
+          "posP": 23.6,
+          "negP": 0,
+          "neuP": 76.4,
+          "label": "positive",
+          "confidence": 0.82
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+        "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-11T22:29:18.000Z",
+        "sentiment": {
+          "posP": 6,
+          "negP": 17.1,
+          "neuP": 76.9,
           "label": "negative",
-          "confidence": 0.67
+          "confidence": 0.6
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+        "link": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Donald Trump said that in a conversation with Russian leader Vladimir Putin they finalized details of a 3,404-person prisoner exchange with Ukraine.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-11T18:05:32.000Z",
+        "sentiment": {
+          "posP": 5.5,
+          "negP": 19.2,
+          "neuP": 75.3,
+          "label": "negative",
+          "confidence": 0.74
         },
         "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 6.84,
-      "neu": 85.02,
-      "neg": 8.14,
-      "count": 42
+      "pos": 8.46,
+      "neu": 83.71,
+      "neg": 7.83,
+      "count": 41
     },
     "sourceLeaderboard": [
       {
         "source": "Washington Post",
-        "pos": 9.42,
-        "neu": 85.59,
-        "neg": 4.99,
-        "count": 13
-      },
-      {
-        "source": "NYT",
-        "pos": 6.64,
-        "neu": 79,
-        "neg": 14.36,
-        "count": 7
-      },
-      {
-        "source": "CBS News",
-        "pos": 5.88,
-        "neu": 88.94,
-        "neg": 5.18,
-        "count": 5
+        "pos": 10.72,
+        "neu": 80.84,
+        "neg": 8.44,
+        "count": 10
       },
       {
         "source": "NBC News",
-        "pos": 7.9,
-        "neu": 82.58,
-        "neg": 9.53,
+        "pos": 13.93,
+        "neu": 77.93,
+        "neg": 8.14,
+        "count": 7
+      },
+      {
+        "source": "Fox News",
+        "pos": 9.25,
+        "neu": 84.6,
+        "neg": 6.15,
+        "count": 6
+      },
+      {
+        "source": "NYT",
+        "pos": 8.25,
+        "neu": 82.53,
+        "neg": 9.22,
+        "count": 4
+      },
+      {
+        "source": "CBS News",
+        "pos": 4.38,
+        "neu": 90.55,
+        "neg": 5.08,
         "count": 4
       },
       {
@@ -5524,48 +5537,41 @@
         "count": 3
       },
       {
-        "source": "Fox News",
-        "pos": 10.6,
-        "neu": 80.6,
-        "neg": 8.8,
-        "count": 2
-      },
-      {
         "source": "Bloomberg",
         "pos": 3,
         "neu": 88,
         "neg": 9,
         "count": 2
-      },
-      {
-        "source": "ABC News",
-        "pos": 0,
-        "neu": 92.8,
-        "neg": 7.2,
-        "count": 2
       }
     ],
     "topicSentiment": [
       {
-        "topic": "Campaign / Politics",
-        "pos": 6.35,
-        "neu": 86.55,
-        "neg": 7.1,
-        "count": 18
+        "topic": "Policy",
+        "pos": 7.44,
+        "neu": 85.24,
+        "neg": 7.32,
+        "count": 14
       },
       {
-        "topic": "Policy",
-        "pos": 7.09,
-        "neu": 83.43,
-        "neg": 9.48,
-        "count": 16
+        "topic": "Campaign / Politics",
+        "pos": 7.95,
+        "neu": 84.22,
+        "neg": 7.83,
+        "count": 14
       },
       {
         "topic": "Foreign Policy",
-        "pos": 6.54,
-        "neu": 85.44,
-        "neg": 8.02,
-        "count": 5
+        "pos": 9.49,
+        "neu": 82.51,
+        "neg": 8,
+        "count": 8
+      },
+      {
+        "topic": "Legal",
+        "pos": 12.2,
+        "neu": 76.83,
+        "neg": 10.97,
+        "count": 3
       },
       {
         "topic": "Economy",
@@ -5573,13 +5579,6 @@
         "neu": 84.5,
         "neg": 6,
         "count": 2
-      },
-      {
-        "topic": "Legal",
-        "pos": 7.9,
-        "neu": 81.7,
-        "neg": 10.4,
-        "count": 1
       }
     ]
   },
@@ -5606,28 +5605,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-11T13:10:55.314Z",
+        "label": "2026-12-12T04:48:01.833Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-11T14:10:55.314Z",
+        "label": "2026-12-12T05:48:01.833Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-11T15:10:55.314Z",
+        "label": "2026-12-12T06:48:01.833Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-11T16:10:55.314Z",
+        "label": "2026-12-12T07:48:01.833Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5636,28 +5635,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-11T13:10:55.314Z",
+        "label": "2026-12-12T04:48:01.833Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-11T14:10:55.314Z",
+        "label": "2026-12-12T05:48:01.833Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-11T15:10:55.314Z",
+        "label": "2026-12-12T06:48:01.833Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-11T16:10:55.314Z",
+        "label": "2026-12-12T07:48:01.833Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5737,7 +5736,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-11T17:10:55.315Z",
+    "generatedAt": "2026-12-12T08:48:01.834Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5858,8 +5857,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 190,
-      "potusArticles": 42,
+      "usaArticles": 189,
+      "potusArticles": 41,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
