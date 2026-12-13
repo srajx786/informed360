@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-12T08:48:01.827Z",
+  "generatedAt": "2026-12-13T00:37:09.367Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 189,
-    "potusArticles": 41
+    "usaArticles": 184,
+    "potusArticles": 38
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-12T04:48:01.828Z",
+          "label": "2026-12-12T20:37:09.368Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-12T05:48:01.828Z",
+          "label": "2026-12-12T21:37:09.368Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-12T06:48:01.828Z",
+          "label": "2026-12-12T22:37:09.368Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-12T07:48:01.828Z",
+          "label": "2026-12-12T23:37:09.368Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-12T04:48:01.828Z",
+          "label": "2026-12-12T20:37:09.368Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-12T05:48:01.828Z",
+          "label": "2026-12-12T21:37:09.368Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-12T06:48:01.828Z",
+          "label": "2026-12-12T22:37:09.368Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-12T07:48:01.828Z",
+          "label": "2026-12-12T23:37:09.368Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,39 +4555,32 @@
       }
     ],
     "sentiment": {
-      "pos": 7.58,
-      "neu": 81.49,
-      "neg": 10.93,
-      "count": 189
+      "pos": 8.2,
+      "neu": 80.55,
+      "neg": 11.25,
+      "count": 184
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 7.89,
-        "neu": 82.88,
-        "neg": 9.22,
-        "count": 43
+        "pos": 8.23,
+        "neu": 79.99,
+        "neg": 11.78,
+        "count": 40
       },
       {
         "source": "Fox News",
-        "pos": 9.83,
-        "neu": 80.29,
-        "neg": 9.88,
+        "pos": 9.05,
+        "neu": 78.38,
+        "neg": 12.57,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 5.27,
-        "neu": 81.35,
-        "neg": 13.38,
+        "pos": 7.58,
+        "neu": 81.48,
+        "neg": 10.93,
         "count": 26
-      },
-      {
-        "source": "NYT",
-        "pos": 5.3,
-        "neu": 80.21,
-        "neg": 14.48,
-        "count": 22
       },
       {
         "source": "WSJ",
@@ -4597,17 +4590,24 @@
         "count": 20
       },
       {
+        "source": "NYT",
+        "pos": 9.93,
+        "neu": 77.84,
+        "neg": 12.23,
+        "count": 20
+      },
+      {
         "source": "ABC News",
-        "pos": 11.44,
-        "neu": 79.45,
-        "neg": 9.12,
+        "pos": 11.18,
+        "neu": 81.69,
+        "neg": 7.13,
         "count": 20
       },
       {
         "source": "Washington Post",
-        "pos": 7,
-        "neu": 84.54,
-        "neg": 8.46,
+        "pos": 5.44,
+        "neu": 84.23,
+        "neg": 10.33,
         "count": 20
       },
       {
@@ -4635,122 +4635,122 @@
     "industryLeaderboard": {
       "rows": [
         {
-          "name": "Utilities",
-          "bias": -17,
-          "count": 1
-        },
-        {
           "name": "Communication",
           "bias": -14,
           "count": 1
         },
         {
-          "name": "Materials",
-          "bias": -11.45,
-          "count": 2
-        },
-        {
-          "name": "Real Estate",
-          "bias": 7.06,
+          "name": "Manufacturing",
+          "bias": -13.46,
           "count": 5
         },
         {
-          "name": "Finance",
-          "bias": -6.54,
-          "count": 15
+          "name": "Healthcare",
+          "bias": -6.89,
+          "count": 10
         },
         {
-          "name": "Healthcare",
-          "bias": -5.9,
-          "count": 8
+          "name": "Real Estate",
+          "bias": 5.9,
+          "count": 1
+        },
+        {
+          "name": "Utilities",
+          "bias": -5.3,
+          "count": 2
+        },
+        {
+          "name": "Finance",
+          "bias": -3.42,
+          "count": 18
         },
         {
           "name": "Technology",
-          "bias": -3.43,
-          "count": 139
+          "bias": -3.32,
+          "count": 134
         },
         {
           "name": "Energy",
-          "bias": -1.45,
-          "count": 6
-        },
-        {
-          "name": "Manufacturing",
-          "bias": 1.05,
-          "count": 2
+          "bias": 2.66,
+          "count": 11
         }
       ],
       "pos": [
         {
           "name": "Real Estate",
-          "bias": 7.06,
-          "count": 5
+          "bias": 5.9,
+          "count": 1
+        },
+        {
+          "name": "Energy",
+          "bias": 2.66,
+          "count": 11
         }
       ],
       "neu": [
         {
-          "name": "Finance",
-          "bias": -6.54,
-          "count": 15
+          "name": "Utilities",
+          "bias": -5.3,
+          "count": 2
         },
         {
-          "name": "Healthcare",
-          "bias": -5.9,
-          "count": 8
+          "name": "Finance",
+          "bias": -3.42,
+          "count": 18
         },
         {
           "name": "Technology",
-          "bias": -3.43,
-          "count": 139
+          "bias": -3.32,
+          "count": 134
         }
       ],
       "neg": [
-        {
-          "name": "Utilities",
-          "bias": -17,
-          "count": 1
-        },
         {
           "name": "Communication",
           "bias": -14,
           "count": 1
         },
         {
-          "name": "Materials",
-          "bias": -11.45,
-          "count": 2
+          "name": "Manufacturing",
+          "bias": -13.46,
+          "count": 5
+        },
+        {
+          "name": "Healthcare",
+          "bias": -6.89,
+          "count": 10
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-12T04:48:01.830Z",
-          "pos": 13,
-          "neu": 73,
-          "neg": 14,
-          "count": 2
+          "label": "2026-12-12T20:37:09.369Z",
+          "pos": 9,
+          "neu": 85,
+          "neg": 7,
+          "count": 6
         },
         {
-          "label": "2026-12-12T05:48:01.830Z",
-          "pos": 4,
-          "neu": 75,
-          "neg": 21,
-          "count": 7
+          "label": "2026-12-12T21:37:09.369Z",
+          "pos": 3,
+          "neu": 76,
+          "neg": 22,
+          "count": 6
         },
         {
-          "label": "2026-12-12T06:48:01.830Z",
-          "pos": 0,
-          "neu": 0,
-          "neg": 0,
-          "count": 0
+          "label": "2026-12-12T22:37:09.369Z",
+          "pos": 7,
+          "neu": 83,
+          "neg": 10,
+          "count": 9
         },
         {
-          "label": "2026-12-12T07:48:01.830Z",
-          "pos": 0,
-          "neu": 88,
-          "neg": 12,
-          "count": 1
+          "label": "2026-12-12T23:37:09.369Z",
+          "pos": 7,
+          "neu": 78,
+          "neg": 15,
+          "count": 10
         }
       ]
     }
@@ -4958,42 +4958,42 @@
         "category": "world"
       },
       {
-        "title": "Members of Cuban regime turn to Trump for 'safe passage' amid US intervention threat, official says",
-        "link": "https://www.foxnews.com/world/members-cuban-regime-turn-trump-safe-passage-official-says-us-intervention-threat",
+        "title": "Army defeats Navy 27-24 in thriller featuring Trump, Air Force One flyover and record field goal",
+        "link": "https://www.foxnews.com/outkick-sports/army-defeats-navy-27-24-thriller-featuring-trump-air-force-one-flyover-record-field-goal",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Regime members have approached Washington about safe passage as exile offers in Turkey surface for Miguel Díaz-Canel and Raúl Castro, according to a U.S. official.",
+        "description": "The Army-Navy Game delivered a shootout at MetLife Stadium as Nolan Bartley nailed a record 53-yard field goal and Air Force One flew overhead.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-12T02:07:09.000Z",
+        "publishedAt": "2026-12-12T23:55:07.000Z",
         "sentiment": {
-          "posP": 12.6,
-          "negP": 7.4,
-          "neuP": 80,
-          "label": "positive",
-          "confidence": 0.34
+          "posP": 3.5,
+          "negP": 5.8,
+          "neuP": 90.7,
+          "label": "negative",
+          "confidence": 0.23
         },
         "category": "usa"
       },
       {
-        "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
-        "link": "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report",
+        "title": "Trump cheered at Army-Navy game ahead of coin toss",
+        "link": "https://www.foxnews.com/outkick-sports/trump-cheered-army-navy-game-ahead-coin-toss",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The Trump administration reportedly offered up to $300 million in U.S.-made medicine for the Islamic Republic, but the IRGC rejected it as an \"insult.\"",
+        "description": "President Donald Trump's coin toss landed on tails as Navy deferred at the Army-Navy game at MetLife Stadium, his seventh time attending the rivalry.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-12T00:53:12.000Z",
+        "publishedAt": "2026-12-12T20:45:13.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 17.5,
-          "neuP": 82.5,
-          "label": "negative",
-          "confidence": 0.72
+          "posP": 9.3,
+          "negP": 0,
+          "neuP": 90.7,
+          "label": "positive",
+          "confidence": 0.51
         },
         "category": "usa"
       }
@@ -5200,196 +5200,216 @@
         "category": "world"
       },
       {
-        "title": "Members of Cuban regime turn to Trump for 'safe passage' amid US intervention threat, official says",
-        "link": "https://www.foxnews.com/world/members-cuban-regime-turn-trump-safe-passage-official-says-us-intervention-threat",
+        "title": "Army defeats Navy 27-24 in thriller featuring Trump, Air Force One flyover and record field goal",
+        "link": "https://www.foxnews.com/outkick-sports/army-defeats-navy-27-24-thriller-featuring-trump-air-force-one-flyover-record-field-goal",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Regime members have approached Washington about safe passage as exile offers in Turkey surface for Miguel Díaz-Canel and Raúl Castro, according to a U.S. official.",
+        "description": "The Army-Navy Game delivered a shootout at MetLife Stadium as Nolan Bartley nailed a record 53-yard field goal and Air Force One flew overhead.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-12T02:07:09.000Z",
+        "publishedAt": "2026-12-12T23:55:07.000Z",
         "sentiment": {
-          "posP": 12.6,
-          "negP": 7.4,
-          "neuP": 80,
-          "label": "positive",
-          "confidence": 0.34
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
-        "link": "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The Trump administration reportedly offered up to $300 million in U.S.-made medicine for the Islamic Republic, but the IRGC rejected it as an \"insult.\"",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-12T00:53:12.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 17.5,
-          "neuP": 82.5,
+          "posP": 3.5,
+          "negP": 5.8,
+          "neuP": 90.7,
           "label": "negative",
-          "confidence": 0.72
+          "confidence": 0.23
         },
         "category": "usa"
       },
       {
-        "title": "Zelenskyy invites Trump to war-torn Ukraine during phone call: 'See and hear for himself'",
-        "link": "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself",
+        "title": "Trump cheered at Army-Navy game ahead of coin toss",
+        "link": "https://www.foxnews.com/outkick-sports/trump-cheered-army-navy-game-ahead-coin-toss",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Volodymyr Zelenskyy invited President Donald Trump to visit Ukraine after a 50-minute call, hoping he would hear firsthand that Ukrainians seek peace.",
+        "description": "President Donald Trump's coin toss landed on tails as Navy deferred at the Army-Navy game at MetLife Stadium, his seventh time attending the rivalry.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-12T00:23:59.000Z",
+        "publishedAt": "2026-12-12T20:45:13.000Z",
         "sentiment": {
-          "posP": 16,
+          "posP": 9.3,
           "negP": 0,
-          "neuP": 84,
+          "neuP": 90.7,
           "label": "positive",
-          "confidence": 0.74
+          "confidence": 0.51
         },
         "category": "usa"
       },
       {
-        "title": "Family of slain subway victim Jacky Liang arrives in NYC after Trump approves visas, Mamdani says",
-        "link": "https://www.foxnews.com/us/family-slain-subway-victim-jacky-liang-arrives-nyc-trump-approves-visas-mamdani-says",
+        "title": "Venezuelan opposition leader backs Trump admin's 2027 'transition to democracy' timeline",
+        "link": "https://www.foxnews.com/media/venezuelan-opposition-leader-backs-trump-admin-2027-transition-democracy-timeline",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Jie Cai \"Jacky\" Liang's family arrived in New York City from China after Donald Trump approved their U.S. visas, Mayor Zohran Mamdani said Friday.",
+        "description": "María Corina Machado thanked President Donald Trump and backed Sec. Rubio's six-month election timeline, pledging to protect U.S. energy investments.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-12T00:10:13.000Z",
+        "publishedAt": "2026-12-12T19:30:48.000Z",
         "sentiment": {
-          "posP": 12.3,
-          "negP": 4.7,
-          "neuP": 83,
+          "posP": 24.2,
+          "negP": 3.3,
+          "neuP": 72.5,
           "label": "positive",
-          "confidence": 0.53
+          "confidence": 0.76
         },
         "category": "usa"
       },
       {
-        "title": "Trump plays Santa, gives federal workers an early Christmas present with executive order",
-        "link": "https://www.foxnews.com/politics/trump-plays-santa-gives-federal-workers-early-christmas-present-executive-order",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Donald Trump's executive order gives federal workers a four-day Christmas weekend, closing agencies Dec. 24 with OPM handling pay and leave.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-12T00:00:30.000Z",
-        "sentiment": {
-          "posP": 5.6,
-          "negP": 7.3,
-          "neuP": 87.1,
-          "label": "neutral",
-          "confidence": 0.1
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears",
-        "link": "https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html",
+        "title": "‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations",
+        "link": "https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The Republican-written provision will empower the White House to shape intellectual property regulation in the age of A.I., fueling worries among Democrats.",
+        "description": "Washington is entering a two-year transition marked by uncertainty and generational change as both parties begin to redefine themselves for the post-Trump era.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-12T02:18:53.000Z",
+        "publishedAt": "2026-12-12T17:59:34.000Z",
         "sentiment": {
-          "posP": 8.7,
-          "negP": 14.8,
-          "neuP": 76.5,
-          "label": "negative",
-          "confidence": 0.32
+          "posP": 6.9,
+          "negP": 6.1,
+          "neuP": 87,
+          "label": "neutral",
+          "confidence": 0.08
         },
         "category": "usa"
       },
       {
-        "title": "Supreme Court Will Review Trump’s U.S. Attorney Appointments",
-        "link": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html",
+        "title": "The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday.",
+        "link": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The justices will decide whether the administration’s appointments violate a federal law outlining the process for filling federal government vacancies.",
+        "description": "President Trump won both districts by more than 30 points in 2024. Democratic victories would give the party its 261st and 262nd seats in Congress.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-11T22:44:54.000Z",
+        "publishedAt": "2026-12-12T21:23:59.000Z",
         "sentiment": {
-          "posP": 11.3,
-          "negP": 10.1,
-          "neuP": 78.6,
-          "label": "neutral",
-          "confidence": 0.1
+          "posP": 15.5,
+          "negP": 0,
+          "neuP": 84.5,
+          "label": "positive",
+          "confidence": 0.75
         },
         "category": "usa"
       },
       {
-        "title": "Senate passes House-approved spending bill to avoid government shutdown",
-        "link": "https://www.cbsnews.com/video/senate-passes-house-approved-spending-bill-to-avoid-government-shutdown/",
+        "title": "Trump Expands Use of Political Appointees Across Federal Government",
+        "link": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "In his second term, President Trump has placed more allies who do not need Senate confirmation in key agencies, helping drive his agenda as the civilian work force has shrunk.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-12T10:00:26.000Z",
+        "sentiment": {
+          "posP": 8.9,
+          "negP": 0,
+          "neuP": 91.1,
+          "label": "positive",
+          "confidence": 0.38
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Sarah Huckabee Sanders Says MAGA Isn’t Dead",
+        "link": "https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The governor of Arkansas and Trump loyalist on what comes next for Republicans.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-12T15:21:48.000Z",
+        "sentiment": {
+          "posP": 10.1,
+          "negP": 17.3,
+          "neuP": 72.6,
+          "label": "negative",
+          "confidence": 0.42
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump says Ukraine war needs to end, confident Putin will stop escalations",
+        "link": "https://www.cbsnews.com/news/trump-ukraine-russia-war-putin-escalations/",
         "source": "CBS News",
         "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The Senate on Friday passed a House-approved government funding bill before the shutdown deadline. The legislation now goes to President Trump for signature. Caitlin Huey-Burns reports.",
+        "description": "The president's comments come after he said Friday that Putin had agreed to a ceasefire with Ukraine to mark the new year and Orthodox Christmas later this month.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-12T02:12:00.000Z",
+        "publishedAt": "2026-12-12T20:18:37.000Z",
+        "sentiment": {
+          "posP": 11.4,
+          "negP": 13.1,
+          "neuP": 75.5,
+          "label": "negative",
+          "confidence": 0.2
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Government shutdown averted as Trump signs short-term funding bill",
+        "link": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Trump has signed a bill to keep the government funded for another three months, eliminating the threat of a shutdown.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-12T19:21:21.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 6.3,
-          "neuP": 93.7,
+          "negP": 15.3,
+          "neuP": 84.7,
           "label": "negative",
-          "confidence": 0.3
+          "confidence": 0.57
         },
         "category": "usa"
       },
       {
-        "title": "Commerce officials say Nvidia CEO's clout with Trump slowed probes",
-        "link": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/",
+        "title": "Russian car bomb attack kills civilians, military leaders in Ukraine",
+        "link": "https://www.cbsnews.com/video/russian-car-bomb-attack-kills-civilians-military-leaders-ukraine/",
         "source": "CBS News",
         "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "\"It was clear that a decision was made to not shine a bad light on a company that's 10% of the S&P 500,\" a former Commerce Department official said of Nvidia.",
+        "description": "Russia carried out a pair of deadly attacks in Ukraine Friday, including a car bombing that killed military leaders and civilians. President Trump continues to say there's hope for peace after speaking with Russia's Vladimir Putin.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-12T01:24:58.000Z",
+        "publishedAt": "2026-12-12T14:17:00.000Z",
         "sentiment": {
-          "posP": 13.5,
-          "negP": 0,
-          "neuP": 86.5,
-          "label": "positive",
-          "confidence": 0.67
+          "posP": 10.6,
+          "negP": 28.4,
+          "neuP": 61,
+          "label": "negative",
+          "confidence": 0.9
         },
         "category": "usa"
       },
       {
-        "title": "Trump invites Eisenkot to White House, tells Axios \"it was time\" for Netanyahu's departure",
-        "link": "https://www.cbsnews.com/video/trump-invites-eisenkot-to-white-house-tells-axios-it-was-time-for-netanyahus-departure/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
+        "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+        "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Trump has invited new Israeli Prime Minister Gadi Eisenkot to the White House. CBS News' Ed O'Keefe and Sam Vinograd have more.",
+        "description": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-12T01:21:14.000Z",
+        "publishedAt": "2026-12-12T20:28:14.000Z",
         "sentiment": {
           "posP": 0,
           "negP": 0,
@@ -5400,42 +5420,22 @@
         "category": "usa"
       },
       {
-        "title": "Supreme Court to hear Trump appeal over U.S. attorney appointments",
-        "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-hear-trump-appeal-us-attorney-appointments-rcna610290",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
+        "title": "Trump signs funding bill to avoid government shutdown",
+        "link": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "WASHINGTON — The Supreme Court on Friday agreed to consider the Trump administration’s attempt to circumvent the Senate in appointing U.S. attorneys.",
+        "description": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-11T20:59:43.000Z",
+        "publishedAt": "2026-12-12T22:01:53.000Z",
         "sentiment": {
-          "posP": 24.9,
-          "negP": 0,
-          "neuP": 75.1,
-          "label": "positive",
-          "confidence": 0.85
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump says Putin has agreed to holiday ceasefires in Ukraine",
-        "link": "https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Vladimir Putin has agreed to two brief ceasefires in Ukraine over the holiday period, President Donald Trump announced Friday after a call with his Russian counterpart.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-11T18:23:20.000Z",
-        "sentiment": {
-          "posP": 23.6,
-          "negP": 0,
-          "neuP": 76.4,
-          "label": "positive",
-          "confidence": 0.82
+          "posP": 0,
+          "negP": 9.9,
+          "neuP": 90.1,
+          "label": "negative",
+          "confidence": 0.3
         },
         "category": "usa"
       },
@@ -5460,66 +5460,66 @@
         "category": "usa"
       },
       {
-        "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
-        "link": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+        "title": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
+        "link": "https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html",
         "source": "CNBC",
         "sourceDomain": "cnbc.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Donald Trump said that in a conversation with Russian leader Vladimir Putin they finalized details of a 3,404-person prisoner exchange with Ukraine.",
+        "description": "President Donald Trump's One Big Beautiful Bill Act added new work requirements for Medicaid.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-11T18:05:32.000Z",
+        "publishedAt": "2026-12-12T14:30:01.000Z",
         "sentiment": {
-          "posP": 5.5,
-          "negP": 19.2,
-          "neuP": 75.3,
-          "label": "negative",
-          "confidence": 0.74
+          "posP": 15.6,
+          "negP": 4.7,
+          "neuP": 79.7,
+          "label": "positive",
+          "confidence": 0.57
         },
         "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 8.46,
-      "neu": 83.71,
-      "neg": 7.83,
-      "count": 41
+      "pos": 7.88,
+      "neu": 83.47,
+      "neg": 8.65,
+      "count": 38
     },
     "sourceLeaderboard": [
       {
         "source": "Washington Post",
-        "pos": 10.72,
-        "neu": 80.84,
-        "neg": 8.44,
-        "count": 10
-      },
-      {
-        "source": "NBC News",
-        "pos": 13.93,
-        "neu": 77.93,
-        "neg": 8.14,
-        "count": 7
-      },
-      {
-        "source": "Fox News",
-        "pos": 9.25,
-        "neu": 84.6,
-        "neg": 6.15,
-        "count": 6
+        "pos": 7.11,
+        "neu": 82.52,
+        "neg": 10.37,
+        "count": 9
       },
       {
         "source": "NYT",
-        "pos": 8.25,
-        "neu": 82.53,
-        "neg": 9.22,
+        "pos": 9.07,
+        "neu": 85.03,
+        "neg": 5.9,
+        "count": 6
+      },
+      {
+        "source": "NBC News",
+        "pos": 6.92,
+        "neu": 85.14,
+        "neg": 7.94,
+        "count": 5
+      },
+      {
+        "source": "Fox News",
+        "pos": 11.5,
+        "neu": 86.22,
+        "neg": 2.27,
         "count": 4
       },
       {
         "source": "CBS News",
-        "pos": 4.38,
-        "neu": 90.55,
-        "neg": 5.08,
+        "pos": 6.5,
+        "neu": 75.8,
+        "neg": 17.7,
         "count": 4
       },
       {
@@ -5546,38 +5546,38 @@
     ],
     "topicSentiment": [
       {
-        "topic": "Policy",
-        "pos": 7.44,
-        "neu": 85.24,
-        "neg": 7.32,
-        "count": 14
-      },
-      {
         "topic": "Campaign / Politics",
-        "pos": 7.95,
-        "neu": 84.22,
-        "neg": 7.83,
-        "count": 14
+        "pos": 8.5,
+        "neu": 84.52,
+        "neg": 6.98,
+        "count": 17
       },
       {
-        "topic": "Foreign Policy",
-        "pos": 9.49,
-        "neu": 82.51,
+        "topic": "Policy",
+        "pos": 3.58,
+        "neu": 88.43,
         "neg": 8,
         "count": 8
       },
       {
-        "topic": "Legal",
-        "pos": 12.2,
-        "neu": 76.83,
-        "neg": 10.97,
-        "count": 3
+        "topic": "Foreign Policy",
+        "pos": 9.84,
+        "neu": 76.2,
+        "neg": 13.96,
+        "count": 8
       },
       {
         "topic": "Economy",
-        "pos": 9.5,
-        "neu": 84.5,
-        "neg": 6,
+        "pos": 6.33,
+        "neu": 89.67,
+        "neg": 4,
+        "count": 3
+      },
+      {
+        "topic": "Legal",
+        "pos": 14.35,
+        "neu": 74.4,
+        "neg": 11.25,
         "count": 2
       }
     ]
@@ -5605,28 +5605,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-12T04:48:01.833Z",
+        "label": "2026-12-12T20:37:09.371Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-12T05:48:01.833Z",
+        "label": "2026-12-12T21:37:09.371Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-12T06:48:01.833Z",
+        "label": "2026-12-12T22:37:09.371Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-12T07:48:01.833Z",
+        "label": "2026-12-12T23:37:09.371Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5635,28 +5635,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-12T04:48:01.833Z",
+        "label": "2026-12-12T20:37:09.371Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-12T05:48:01.833Z",
+        "label": "2026-12-12T21:37:09.371Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-12T06:48:01.833Z",
+        "label": "2026-12-12T22:37:09.371Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-12T07:48:01.833Z",
+        "label": "2026-12-12T23:37:09.371Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5736,7 +5736,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-12T08:48:01.834Z",
+    "generatedAt": "2026-12-13T00:37:09.372Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5857,8 +5857,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 189,
-      "potusArticles": 41,
+      "usaArticles": 184,
+      "potusArticles": 38,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
