@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-13T13:49:52.717Z",
+  "generatedAt": "2026-12-14T04:39:36.471Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 183,
-    "potusArticles": 40
+    "usaArticles": 185,
+    "potusArticles": 43
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-13T09:49:52.717Z",
+          "label": "2026-12-14T00:39:36.471Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-13T10:49:52.717Z",
+          "label": "2026-12-14T01:39:36.471Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-13T11:49:52.717Z",
+          "label": "2026-12-14T02:39:36.471Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-13T12:49:52.717Z",
+          "label": "2026-12-14T03:39:36.471Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-13T09:49:52.717Z",
+          "label": "2026-12-14T00:39:36.471Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-13T10:49:52.717Z",
+          "label": "2026-12-14T01:39:36.471Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-13T11:49:52.717Z",
+          "label": "2026-12-14T02:39:36.471Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-13T12:49:52.717Z",
+          "label": "2026-12-14T03:39:36.471Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,32 +4555,39 @@
       }
     ],
     "sentiment": {
-      "pos": 7.88,
-      "neu": 81.31,
-      "neg": 10.8,
-      "count": 183
+      "pos": 7.55,
+      "neu": 82.53,
+      "neg": 9.93,
+      "count": 185
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 8.85,
-        "neu": 81.52,
-        "neg": 9.63,
-        "count": 42
+        "pos": 6.4,
+        "neu": 84.96,
+        "neg": 8.64,
+        "count": 38
       },
       {
         "source": "Fox News",
-        "pos": 8.8,
-        "neu": 76.36,
-        "neg": 14.84,
+        "pos": 9.13,
+        "neu": 80.45,
+        "neg": 10.41,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 5.96,
-        "neu": 82.58,
-        "neg": 11.46,
+        "pos": 8.23,
+        "neu": 81.07,
+        "neg": 10.7,
         "count": 26
+      },
+      {
+        "source": "NYT",
+        "pos": 6.72,
+        "neu": 82.58,
+        "neg": 10.7,
+        "count": 23
       },
       {
         "source": "WSJ",
@@ -4591,24 +4598,17 @@
       },
       {
         "source": "ABC News",
-        "pos": 12.44,
-        "neu": 80.13,
-        "neg": 7.42,
+        "pos": 10.52,
+        "neu": 80.98,
+        "neg": 8.5,
         "count": 20
       },
       {
         "source": "Washington Post",
-        "pos": 6.38,
-        "neu": 85.27,
-        "neg": 8.34,
+        "pos": 6.07,
+        "neu": 86.47,
+        "neg": 7.46,
         "count": 20
-      },
-      {
-        "source": "NYT",
-        "pos": 5.58,
-        "neu": 83.87,
-        "neg": 10.55,
-        "count": 17
       },
       {
         "source": "NPR",
@@ -4635,9 +4635,9 @@
     "industryLeaderboard": {
       "rows": [
         {
-          "name": "Manufacturing",
-          "bias": -15.46,
-          "count": 5
+          "name": "Materials",
+          "bias": -16.25,
+          "count": 2
         },
         {
           "name": "Communication",
@@ -4645,70 +4645,75 @@
           "count": 1
         },
         {
-          "name": "Materials",
-          "bias": -10,
-          "count": 2
+          "name": "Manufacturing",
+          "bias": -13.63,
+          "count": 4
         },
         {
           "name": "Utilities",
-          "bias": -6.4,
-          "count": 3
-        },
-        {
-          "name": "Healthcare",
-          "bias": -6.06,
-          "count": 10
-        },
-        {
-          "name": "Finance",
-          "bias": -5.08,
-          "count": 18
-        },
-        {
-          "name": "Technology",
-          "bias": -3.61,
-          "count": 132
-        },
-        {
-          "name": "Real Estate",
-          "bias": 2.95,
+          "bias": -10.8,
           "count": 2
         },
         {
+          "name": "Real Estate",
+          "bias": 5.9,
+          "count": 1
+        },
+        {
+          "name": "Healthcare",
+          "bias": -5.52,
+          "count": 9
+        },
+        {
           "name": "Energy",
-          "bias": 0.62,
-          "count": 10
+          "bias": 4.44,
+          "count": 9
+        },
+        {
+          "name": "Technology",
+          "bias": -3.17,
+          "count": 142
+        },
+        {
+          "name": "Finance",
+          "bias": -1.73,
+          "count": 20
         }
       ],
       "pos": [
         {
           "name": "Real Estate",
-          "bias": 2.95,
-          "count": 2
+          "bias": 5.9,
+          "count": 1
+        },
+        {
+          "name": "Energy",
+          "bias": 4.44,
+          "count": 9
         }
       ],
       "neu": [
         {
           "name": "Utilities",
-          "bias": -6.4,
-          "count": 3
+          "bias": -10.8,
+          "count": 2
         },
         {
           "name": "Healthcare",
-          "bias": -6.06,
-          "count": 10
+          "bias": -5.52,
+          "count": 9
         },
         {
-          "name": "Finance",
-          "bias": -5.08,
-          "count": 18
+          "name": "Technology",
+          "bias": -3.17,
+          "count": 142
         }
       ],
       "neg": [
         {
-          "name": "Manufacturing",
-          "bias": -15.46,
-          "count": 5
+          "name": "Materials",
+          "bias": -16.25,
+          "count": 2
         },
         {
           "name": "Communication",
@@ -4716,41 +4721,41 @@
           "count": 1
         },
         {
-          "name": "Materials",
-          "bias": -10,
-          "count": 2
+          "name": "Manufacturing",
+          "bias": -13.63,
+          "count": 4
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-13T09:49:52.719Z",
+          "label": "2026-12-14T00:39:36.473Z",
           "pos": 4,
-          "neu": 85,
-          "neg": 10,
-          "count": 7
+          "neu": 92,
+          "neg": 4,
+          "count": 8
         },
         {
-          "label": "2026-12-13T10:49:52.719Z",
-          "pos": 11,
-          "neu": 81,
-          "neg": 8,
-          "count": 6
+          "label": "2026-12-14T01:39:36.473Z",
+          "pos": 9,
+          "neu": 79,
+          "neg": 12,
+          "count": 14
         },
         {
-          "label": "2026-12-13T11:49:52.719Z",
-          "pos": 7,
-          "neu": 75,
-          "neg": 18,
+          "label": "2026-12-14T02:39:36.473Z",
+          "pos": 12,
+          "neu": 77,
+          "neg": 11,
           "count": 12
         },
         {
-          "label": "2026-12-13T12:49:52.719Z",
-          "pos": 7,
-          "neu": 85,
-          "neg": 7,
-          "count": 16
+          "label": "2026-12-14T03:39:36.473Z",
+          "pos": 5,
+          "neu": 70,
+          "neg": 24,
+          "count": 3
         }
       ]
     }
@@ -4958,42 +4963,42 @@
         "category": "world"
       },
       {
-        "title": "Trump and Xi Jingping to meet again after Nvidia scandal exposes tensions",
-        "link": "https://www.foxnews.com/politics/trump-xi-jinping-meet-nvidia-scandal-exposes-tensions",
+        "title": "Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes",
+        "link": "https://www.foxnews.com/politics/trump-meets-saudi-defense-chief-florida-amid-iran-blockade-houthi-strikes",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Trump and Xi Jinping's G20 dinner comes as the U.S.-China trade truce nears January expiration, with Trump expected to raise Chinese espionage accusations.",
+        "description": "President Donald Trump says he hopes Saudi Arabia will soon join the Abraham Accords, warned the Houthis over their attacks and called Iran a failing nation.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-13T12:29:36.000Z",
+        "publishedAt": "2026-12-14T03:09:24.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 23.3,
-          "neuP": 76.7,
+          "posP": 13.7,
+          "negP": 22.8,
+          "neuP": 63.5,
           "label": "negative",
-          "confidence": 0.81
+          "confidence": 0.65
         },
         "category": "usa"
       },
       {
-        "title": "Trump’s G20 guest list leaves last year’s host out in the cold ahead of trade deadline",
-        "link": "https://www.foxnews.com/politics/trumps-g20-guest-list-leaves-last-years-host-cold-ahead-trade-deadline",
+        "title": "Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom",
+        "link": "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "South Africa's exclusion from Donald Trump's Miami G20 summit lands just weeks before the Jan. 1 deadline to end its duty-free AGOA trade benefits.",
+        "description": "British Prime Minister Andy Burnham plans to stay in the room and call out Russia's invasion of Ukraine as Vladimir Putin is set to join the G20 summit remotely.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-13T11:00:39.000Z",
+        "publishedAt": "2026-12-14T02:56:14.000Z",
         "sentiment": {
-          "posP": 6.2,
-          "negP": 5.3,
-          "neuP": 88.5,
+          "posP": 4.8,
+          "negP": 3.7,
+          "neuP": 91.5,
           "label": "neutral",
-          "confidence": 0.1
+          "confidence": 0.13
         },
         "category": "usa"
       }
@@ -5200,327 +5205,327 @@
         "category": "world"
       },
       {
-        "title": "Trump and Xi Jingping to meet again after Nvidia scandal exposes tensions",
-        "link": "https://www.foxnews.com/politics/trump-xi-jinping-meet-nvidia-scandal-exposes-tensions",
+        "title": "Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes",
+        "link": "https://www.foxnews.com/politics/trump-meets-saudi-defense-chief-florida-amid-iran-blockade-houthi-strikes",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Trump and Xi Jinping's G20 dinner comes as the U.S.-China trade truce nears January expiration, with Trump expected to raise Chinese espionage accusations.",
+        "description": "President Donald Trump says he hopes Saudi Arabia will soon join the Abraham Accords, warned the Houthis over their attacks and called Iran a failing nation.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-13T12:29:36.000Z",
+        "publishedAt": "2026-12-14T03:09:24.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 23.3,
-          "neuP": 76.7,
+          "posP": 13.7,
+          "negP": 22.8,
+          "neuP": 63.5,
           "label": "negative",
-          "confidence": 0.81
+          "confidence": 0.65
         },
         "category": "usa"
       },
       {
-        "title": "Trump’s G20 guest list leaves last year’s host out in the cold ahead of trade deadline",
-        "link": "https://www.foxnews.com/politics/trumps-g20-guest-list-leaves-last-years-host-cold-ahead-trade-deadline",
+        "title": "Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom",
+        "link": "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "South Africa's exclusion from Donald Trump's Miami G20 summit lands just weeks before the Jan. 1 deadline to end its duty-free AGOA trade benefits.",
+        "description": "British Prime Minister Andy Burnham plans to stay in the room and call out Russia's invasion of Ukraine as Vladimir Putin is set to join the G20 summit remotely.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-13T11:00:39.000Z",
+        "publishedAt": "2026-12-14T02:56:14.000Z",
         "sentiment": {
-          "posP": 6.2,
-          "negP": 5.3,
-          "neuP": 88.5,
+          "posP": 4.8,
+          "negP": 3.7,
+          "neuP": 91.5,
           "label": "neutral",
-          "confidence": 0.1
+          "confidence": 0.13
         },
         "category": "usa"
       },
       {
-        "title": "Judge blocks Trump admin from closing historic DC public golf park amid legal fight over renovation projects",
-        "link": "https://www.foxnews.com/politics/judge-blocks-trump-admin-closing-historic-dc-public-golf-park-amid-legal-fight-renovation-projects",
+        "title": "Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight",
+        "link": "https://www.foxnews.com/politics/democrats-pick-philadelphia-2028-convention-putting-battleground-pennsylvania-spotlight",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "A judge has blocked the Trump administration from shutting down and overhauling D.C.’s historic East Potomac Park and its public golf courses while a lawsuit proceeds.",
+        "description": "Philadelphia will host the 2028 Democratic National Convention Aug. 7-10, putting battleground Pennsylvania at the center of the party's White House push.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-13T10:49:33.000Z",
-        "sentiment": {
-          "posP": 3.3,
-          "negP": 18.5,
-          "neuP": 78.2,
-          "label": "negative",
-          "confidence": 0.72
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
-        "link": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The decision was part of a larger confrontation over the future of East Potomac Park, where President Trump wants to build a championship-level course.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-13T06:02:02.000Z",
+        "publishedAt": "2026-12-13T22:51:25.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 12.3,
-          "neuP": 87.7,
+          "negP": 14.4,
+          "neuP": 85.6,
           "label": "negative",
-          "confidence": 0.49
+          "confidence": 0.66
         },
         "category": "usa"
       },
       {
-        "title": "‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations",
-        "link": "https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html",
+        "title": "Nancy Pelosi says 'of course' she kept torn pieces of Trump's 2020 State of the Union speech",
+        "link": "https://www.foxnews.com/media/nancy-pelosi-says-course-kept-torn-pieces-trumps-2020-state-of-the-union-speech",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Former House Speaker Nancy Pelosi said she kept the torn pieces of President Donald Trump's 2020 State of the Union speech and will display them in the future.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-13T22:09:48.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 8.5,
+          "neuP": 91.5,
+          "label": "negative",
+          "confidence": 0.46
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+        "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Washington is entering a two-year transition marked by uncertainty and generational change as both parties begin to redefine themselves for the post-Trump era.",
+        "description": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-12T17:59:34.000Z",
+        "publishedAt": "2026-12-14T03:06:06.000Z",
         "sentiment": {
-          "posP": 6.9,
+          "posP": 4.9,
+          "negP": 16.3,
+          "neuP": 78.8,
+          "label": "negative",
+          "confidence": 0.56
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump and China at Odds Over Nuclear Arms Control Ahead of G20",
+        "link": "https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "As President Trump meets again with Xi Jinping in an effort to curb the growth of China’s nuclear arsenal, new evidence suggests the nation is accelerating its atomic buildup.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-14T00:44:36.000Z",
+        "sentiment": {
+          "posP": 6.1,
+          "negP": 0,
+          "neuP": 93.9,
+          "label": "positive",
+          "confidence": 0.38
+        },
+        "category": "usa"
+      },
+      {
+        "title": "White House Settles Spat Among Aides, Dismissing Alina Habba Mildon’s Graft Claims",
+        "link": "https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Mrs. Mildon, a former lawyer to the president, had accused Richard Grenell, a longtime Trump ally, of siphoning off millions meant for the Kennedy Center.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-13T22:14:02.000Z",
+        "sentiment": {
+          "posP": 0,
           "negP": 6.1,
-          "neuP": 87,
-          "label": "neutral",
-          "confidence": 0.08
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Judge orders D.C. golf course and park to remain open indefinitely",
-        "link": "https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "A federal judge on Saturday ordered a historic golf course and public park in Washington, D.C., to remain open indefinitely, further scuttling President Trump's plan to overhaul the area and turn it into a championship-style course.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-13T05:25:57.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump says Ukraine war needs to end, confident Putin will stop escalations",
-        "link": "https://www.cbsnews.com/news/trump-ukraine-russia-war-putin-escalations/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The president's comments come after he said Friday that Putin had agreed to a ceasefire with Ukraine to mark the new year and Orthodox Christmas later this month.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-12T20:18:37.000Z",
-        "sentiment": {
-          "posP": 11.4,
-          "negP": 13.1,
-          "neuP": 75.5,
-          "label": "negative",
-          "confidence": 0.2
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Government shutdown averted as Trump signs short-term funding bill",
-        "link": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Trump has signed a bill to keep the government funded for another three months, eliminating the threat of a shutdown.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-12T19:21:21.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 15.3,
-          "neuP": 84.7,
-          "label": "negative",
-          "confidence": 0.57
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Russian car bomb attack kills civilians, military leaders in Ukraine",
-        "link": "https://www.cbsnews.com/video/russian-car-bomb-attack-kills-civilians-military-leaders-ukraine/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Russia carried out a pair of deadly attacks in Ukraine Friday, including a car bombing that killed military leaders and civilians. President Trump continues to say there's hope for peace after speaking with Russia's Vladimir Putin.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-12T14:17:00.000Z",
-        "sentiment": {
-          "posP": 10.6,
-          "negP": 28.4,
-          "neuP": 61,
-          "label": "negative",
-          "confidence": 0.9
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
-        "link": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-13T13:00:01.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
-        "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-12T20:28:14.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump signs funding bill to avoid government shutdown",
-        "link": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-12T22:01:53.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 9.9,
-          "neuP": 90.1,
+          "neuP": 93.9,
           "label": "negative",
           "confidence": 0.3
         },
         "category": "usa"
       },
       {
-        "title": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
-        "link": "https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
+        "title": "What to know as Trump prepares to host G20 summit at Doral resort",
+        "link": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Donald Trump's One Big Beautiful Bill Act added new work requirements for Medicaid.",
+        "description": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\"",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-12T14:30:01.000Z",
+        "publishedAt": "2026-12-14T02:27:08.000Z",
         "sentiment": {
-          "posP": 15.6,
-          "negP": 4.7,
-          "neuP": 79.7,
-          "label": "positive",
-          "confidence": 0.57
+          "posP": 0,
+          "negP": 0,
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
         },
         "category": "usa"
       },
       {
-        "title": "Judge indefinitely blocks Trump’s D.C. golf course renovation",
-        "link": "https://www.nbcnews.com/politics/trump-administration/judge-issues-order-keeping-east-potomac-golf-course-open-indefinitely-rcna614094",
+        "title": "Trump preparing to host G20 summit at his Florida golf resort",
+        "link": "https://www.cbsnews.com/video/trump-preparing-host-g20-summit-florida-golf-resort/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Trump will host leaders of several of the world's largest economies at his private club in Doral, Florida, for the G20 summit. Olivia Gazis has more details from West Palm Beach.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-14T01:59:00.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 0,
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
+        },
+        "category": "usa"
+      },
+      {
+        "title": "9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview",
+        "link": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Anthropic CEO Dario Amodei spoke with 60 Minutes about the risks and benefits of AI, his meeting at the White House and why the industry needs to develop an \"ethos of deep concern about safety.\"",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-14T00:27:16.000Z",
+        "sentiment": {
+          "posP": 5.6,
+          "negP": 4.5,
+          "neuP": 89.9,
+          "label": "neutral",
+          "confidence": 0.13
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Control of port city could cut cocaine supply in half, Noboa says",
+        "link": "https://www.cbsnews.com/news/ecuador-drug-trade-us-pipeline-noboa-trump-administration-60-minutes/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The \"new frontier\" of the Trump administration's war on cocaine is a country that produces almost none of it: Ecuador. The country has transformed into a global cocaine hub in recent years.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-14T00:00:19.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 13,
+          "neuP": 87,
+          "label": "negative",
+          "confidence": 0.72
+        },
+        "category": "usa"
+      },
+      {
+        "title": "President Trump to host world leaders for G20 summit",
+        "link": "https://www.nbcnews.com/nightly-news/video/president-trump-to-host-world-leaders-for-g20-summit-275204677600",
         "source": "NBC News",
         "sourceDomain": "nbcnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "A federal judge in Washington issued a ruling Saturday night keeping East Potomac Park and its golf courses open indefinitely — putting a damper on President Donald Trump’s plans to swiftly transform it into a championship-style golf course.",
+        "description": "President Trump is preparing to welcome world leaders, including Chinese President Xi Jinping, at his golf resort in Florida for the high-stakes G20 summit. NBC News’ Yamiche Alcindor reports.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-13T05:09:58.000Z",
+        "publishedAt": "2026-12-13T23:44:54.000Z",
         "sentiment": {
-          "posP": 5.1,
-          "negP": 4.4,
-          "neuP": 90.5,
+          "posP": 7.5,
+          "negP": 0,
+          "neuP": 92.5,
+          "label": "positive",
+          "confidence": 0.46
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump set to meet with new Israeli PM Gadi Eisenkot",
+        "link": "https://www.nbcnews.com/politics/trump-administration/trump-set-meet-new-israeli-pm-gadi-eisenkot-rcna614366",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "New Israeli Prime Minister Gadi Eisenkot is expected to meet with President Donald Trump at Mar-a-Lago next week, a senior White House official told NBC News.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-13T21:37:56.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 0,
+          "neuP": 100,
           "label": "neutral",
-          "confidence": 0.08
+          "confidence": 0
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Sen. John Kennedy says more Trump officials may be asked to testify about Nvidia",
+        "link": "https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Sen. John Kennedy, R-La., said the Senate may plan to ask Secretary of State Marco Rubio and Treasury Secretary Scott Bessent to testify about the ongoing fallout from the scandal surrounding Nvidia CEO Jensen Huang.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-13T14:30:09.000Z",
+        "sentiment": {
+          "posP": 3.5,
+          "negP": 5.6,
+          "neuP": 90.9,
+          "label": "negative",
+          "confidence": 0.27
         },
         "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 6.03,
-      "neu": 85.1,
-      "neg": 8.87,
-      "count": 40
+      "pos": 3.88,
+      "neu": 89.72,
+      "neg": 6.4,
+      "count": 43
     },
     "sourceLeaderboard": [
       {
-        "source": "Washington Post",
-        "pos": 6.4,
-        "neu": 85.18,
-        "neg": 8.42,
-        "count": 10
-      },
-      {
         "source": "NBC News",
-        "pos": 5.49,
-        "neu": 88.53,
-        "neg": 5.99,
-        "count": 7
+        "pos": 4.99,
+        "neu": 91.49,
+        "neg": 3.52,
+        "count": 9
       },
       {
-        "source": "CBS News",
-        "pos": 5.2,
-        "neu": 80.64,
-        "neg": 14.16,
-        "count": 5
+        "source": "Washington Post",
+        "pos": 3.08,
+        "neu": 91.79,
+        "neg": 5.14,
+        "count": 8
       },
       {
         "source": "NYT",
-        "pos": 4.97,
-        "neu": 87.42,
-        "neg": 7.6,
-        "count": 4
+        "pos": 4.8,
+        "neu": 88.32,
+        "neg": 6.88,
+        "count": 5
       },
       {
         "source": "Fox News",
-        "pos": 4.63,
-        "neu": 83.6,
-        "neg": 11.78,
-        "count": 4
+        "pos": 5.5,
+        "neu": 84.62,
+        "neg": 9.88,
+        "count": 5
+      },
+      {
+        "source": "CBS News",
+        "pos": 1.92,
+        "neu": 91.78,
+        "neg": 6.3,
+        "count": 5
       },
       {
         "source": "WSJ",
@@ -5542,43 +5547,50 @@
         "neu": 88,
         "neg": 9,
         "count": 2
+      },
+      {
+        "source": "ABC News",
+        "pos": 0,
+        "neu": 96.7,
+        "neg": 3.3,
+        "count": 2
       }
     ],
     "topicSentiment": [
       {
-        "topic": "Policy",
-        "pos": 3.19,
-        "neu": 88.24,
-        "neg": 8.57,
-        "count": 10
-      },
-      {
         "topic": "Campaign / Politics",
-        "pos": 6.7,
-        "neu": 85.79,
-        "neg": 7.51,
-        "count": 10
+        "pos": 4.75,
+        "neu": 89.53,
+        "neg": 5.72,
+        "count": 17
       },
       {
         "topic": "Foreign Policy",
-        "pos": 8.34,
-        "neu": 79,
-        "neg": 12.66,
-        "count": 10
+        "pos": 3.74,
+        "neu": 88.06,
+        "neg": 8.2,
+        "count": 11
+      },
+      {
+        "topic": "Policy",
+        "pos": 2.05,
+        "neu": 90.53,
+        "neg": 7.42,
+        "count": 8
       },
       {
         "topic": "Economy",
-        "pos": 4.2,
-        "neu": 89.03,
-        "neg": 6.77,
-        "count": 6
+        "pos": 4.75,
+        "neu": 92.25,
+        "neg": 3,
+        "count": 4
       },
       {
-        "topic": "Legal",
-        "pos": 8.45,
-        "neu": 84.83,
-        "neg": 6.72,
-        "count": 4
+        "topic": "Public Statements",
+        "pos": 3.23,
+        "neu": 91.33,
+        "neg": 5.43,
+        "count": 3
       }
     ]
   },
@@ -5605,28 +5617,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-13T09:49:52.722Z",
+        "label": "2026-12-14T00:39:36.479Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-13T10:49:52.722Z",
+        "label": "2026-12-14T01:39:36.479Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-13T11:49:52.722Z",
+        "label": "2026-12-14T02:39:36.479Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-13T12:49:52.722Z",
+        "label": "2026-12-14T03:39:36.479Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5635,28 +5647,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-13T09:49:52.722Z",
+        "label": "2026-12-14T00:39:36.479Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-13T10:49:52.722Z",
+        "label": "2026-12-14T01:39:36.479Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-13T11:49:52.722Z",
+        "label": "2026-12-14T02:39:36.479Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-13T12:49:52.722Z",
+        "label": "2026-12-14T03:39:36.479Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5736,7 +5748,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-13T13:49:52.724Z",
+    "generatedAt": "2026-12-14T04:39:36.482Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5857,8 +5869,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 183,
-      "potusArticles": 40,
+      "usaArticles": 185,
+      "potusArticles": 43,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
