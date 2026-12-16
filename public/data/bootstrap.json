@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15T15:46:21.634Z",
+  "generatedAt": "2026-12-16T07:29:54.823Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 182,
-    "potusArticles": 37
+    "usaArticles": 189,
+    "potusArticles": 44
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-15T11:46:21.634Z",
+          "label": "2026-12-16T03:29:54.823Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-15T12:46:21.634Z",
+          "label": "2026-12-16T04:29:54.823Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-15T13:46:21.634Z",
+          "label": "2026-12-16T05:29:54.823Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-15T14:46:21.634Z",
+          "label": "2026-12-16T06:29:54.823Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-15T11:46:21.634Z",
+          "label": "2026-12-16T03:29:54.823Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-15T12:46:21.634Z",
+          "label": "2026-12-16T04:29:54.823Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-15T13:46:21.634Z",
+          "label": "2026-12-16T05:29:54.823Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-15T14:46:21.634Z",
+          "label": "2026-12-16T06:29:54.823Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,32 +4555,39 @@
       }
     ],
     "sentiment": {
-      "pos": 8.97,
-      "neu": 80.73,
-      "neg": 10.29,
-      "count": 182
+      "pos": 7.62,
+      "neu": 81.1,
+      "neg": 11.28,
+      "count": 189
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 11.49,
-        "neu": 82.12,
-        "neg": 6.39,
-        "count": 40
+        "pos": 8.81,
+        "neu": 79.95,
+        "neg": 11.24,
+        "count": 43
       },
       {
         "source": "Fox News",
-        "pos": 11.88,
-        "neu": 75.94,
-        "neg": 12.18,
+        "pos": 7.97,
+        "neu": 81.37,
+        "neg": 10.66,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 6.19,
-        "neu": 80.03,
-        "neg": 13.78,
+        "pos": 6.87,
+        "neu": 79.25,
+        "neg": 13.88,
         "count": 26
+      },
+      {
+        "source": "NYT",
+        "pos": 5.22,
+        "neu": 79.28,
+        "neg": 15.5,
+        "count": 22
       },
       {
         "source": "WSJ",
@@ -4591,24 +4598,17 @@
       },
       {
         "source": "ABC News",
-        "pos": 9.83,
-        "neu": 82.76,
-        "neg": 7.41,
+        "pos": 9.82,
+        "neu": 81.77,
+        "neg": 8.42,
         "count": 20
       },
       {
         "source": "Washington Post",
-        "pos": 8.45,
-        "neu": 79.94,
-        "neg": 11.62,
+        "pos": 7.45,
+        "neu": 87.23,
+        "neg": 5.32,
         "count": 20
-      },
-      {
-        "source": "NYT",
-        "pos": 6.82,
-        "neu": 83.86,
-        "neg": 9.33,
-        "count": 18
       },
       {
         "source": "NPR",
@@ -4640,73 +4640,68 @@
           "count": 1
         },
         {
-          "name": "Manufacturing",
-          "bias": -16.1,
-          "count": 4
-        },
-        {
-          "name": "Communication",
-          "bias": -14.25,
-          "count": 2
-        },
-        {
-          "name": "Energy",
-          "bias": 9.79,
-          "count": 8
-        },
-        {
-          "name": "Materials",
-          "bias": 4,
-          "count": 2
-        },
-        {
-          "name": "Technology",
-          "bias": -2.21,
-          "count": 146
+          "name": "Real Estate",
+          "bias": 5.9,
+          "count": 1
         },
         {
           "name": "Healthcare",
-          "bias": -2.16,
-          "count": 8
+          "bias": -4.73,
+          "count": 6
         },
         {
-          "name": "Real Estate",
-          "bias": 0.93,
-          "count": 3
+          "name": "Technology",
+          "bias": -4.63,
+          "count": 146
+        },
+        {
+          "name": "Communication",
+          "bias": -2.1,
+          "count": 2
+        },
+        {
+          "name": "Manufacturing",
+          "bias": 1.7,
+          "count": 1
+        },
+        {
+          "name": "Energy",
+          "bias": -1.31,
+          "count": 9
+        },
+        {
+          "name": "Materials",
+          "bias": -1.18,
+          "count": 5
         },
         {
           "name": "Finance",
-          "bias": 0.47,
+          "bias": 0.11,
           "count": 16
         }
       ],
       "pos": [
         {
-          "name": "Energy",
-          "bias": 9.79,
-          "count": 8
-        },
-        {
-          "name": "Materials",
-          "bias": 4,
-          "count": 2
+          "name": "Real Estate",
+          "bias": 5.9,
+          "count": 1
         }
       ],
       "neu": [
         {
-          "name": "Technology",
-          "bias": -2.21,
-          "count": 146
+          "name": "Communication",
+          "bias": -2.1,
+          "count": 2
         },
         {
-          "name": "Healthcare",
-          "bias": -2.16,
-          "count": 8
+          "name": "Manufacturing",
+          "bias": 1.7,
+          "count": 1
         },
         {
-          "name": "Real Estate",
-          "bias": 0.93,
-          "count": 3
+          "name": "Energy",
+          "bias": -1.31,
+          "count": 9
         }
       ],
       "neg": [
@@ -4716,46 +4711,46 @@
           "count": 1
         },
         {
-          "name": "Manufacturing",
-          "bias": -16.1,
-          "count": 4
+          "name": "Healthcare",
+          "bias": -4.73,
+          "count": 6
         },
         {
-          "name": "Communication",
-          "bias": -14.25,
-          "count": 2
+          "name": "Technology",
+          "bias": -4.63,
+          "count": 146
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-15T11:46:21.635Z",
+          "label": "2026-12-16T03:29:54.825Z",
           "pos": 4,
-          "neu": 89,
-          "neg": 6,
+          "neu": 76,
+          "neg": 19,
+          "count": 7
+        },
+        {
+          "label": "2026-12-16T04:29:54.825Z",
+          "pos": 4,
+          "neu": 68,
+          "neg": 28,
+          "count": 3
+        },
+        {
+          "label": "2026-12-16T05:29:54.825Z",
+          "pos": 5,
+          "neu": 76,
+          "neg": 19,
+          "count": 1
+        },
+        {
+          "label": "2026-12-16T06:29:54.825Z",
+          "pos": 7,
+          "neu": 86,
+          "neg": 7,
           "count": 4
-        },
-        {
-          "label": "2026-12-15T12:46:21.635Z",
-          "pos": 8,
-          "neu": 80,
-          "neg": 12,
-          "count": 20
-        },
-        {
-          "label": "2026-12-15T13:46:21.635Z",
-          "pos": 10,
-          "neu": 79,
-          "neg": 11,
-          "count": 28
-        },
-        {
-          "label": "2026-12-15T14:46:21.635Z",
-          "pos": 11,
-          "neu": 81,
-          "neg": 8,
-          "count": 24
         }
       ]
     }
@@ -4963,42 +4958,42 @@
         "category": "world"
       },
       {
-        "title": "Trump admin cuts off federal aid to Minnesota amid 'rampant' fraud",
-        "link": "https://www.foxnews.com/politics/trump-admin-cuts-federal-aid-minnesota-amid-rampant-fraud",
+        "title": "Whoopi Goldberg admits to hiring an immigrant worker, claims he was 'disappeared' by Trump admin",
+        "link": "https://www.foxnews.com/media/whoopi-goldberg-admits-hiring-immigrant-worker-claims-he-disappeared-trump-admin",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Gov. Tim Walz demanded answers after FEMA froze all disaster aid to Minnesota, leaving roughly $40 million in annual reimbursements in limbo.",
+        "description": "\"The View\" co-host Whoopi Goldberg said Tuesday that she knew a worker with a legal work permit who was \"disappeared\" three weeks ago to his home country.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-15T13:07:24.000Z",
+        "publishedAt": "2026-12-16T01:01:08.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 29.3,
-          "neuP": 70.7,
-          "label": "negative",
-          "confidence": 0.9
+          "posP": 8.9,
+          "negP": 0,
+          "neuP": 91.1,
+          "label": "positive",
+          "confidence": 0.4
         },
         "category": "usa"
       },
       {
-        "title": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
-        "link": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "President Trump declares America 'undisputed leader of the world' as G20 summit concludes",
+        "link": "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.",
+        "description": "Donald Trump touted $625 billion in investments as the G20 summit closed with the Doral Declaration, deals with India and Vietnam, and a ceasefire.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-14T23:06:59.000Z",
+        "publishedAt": "2026-12-16T00:35:55.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 7.5,
-          "neuP": 92.5,
-          "label": "negative",
-          "confidence": 0.48
+          "negP": 3.3,
+          "neuP": 96.7,
+          "label": "neutral",
+          "confidence": 0.05
         },
         "category": "usa"
       }
@@ -5205,313 +5200,320 @@
         "category": "world"
       },
       {
-        "title": "Trump admin cuts off federal aid to Minnesota amid 'rampant' fraud",
-        "link": "https://www.foxnews.com/politics/trump-admin-cuts-federal-aid-minnesota-amid-rampant-fraud",
+        "title": "Whoopi Goldberg admits to hiring an immigrant worker, claims he was 'disappeared' by Trump admin",
+        "link": "https://www.foxnews.com/media/whoopi-goldberg-admits-hiring-immigrant-worker-claims-he-disappeared-trump-admin",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Gov. Tim Walz demanded answers after FEMA froze all disaster aid to Minnesota, leaving roughly $40 million in annual reimbursements in limbo.",
+        "description": "\"The View\" co-host Whoopi Goldberg said Tuesday that she knew a worker with a legal work permit who was \"disappeared\" three weeks ago to his home country.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-15T13:07:24.000Z",
+        "publishedAt": "2026-12-16T01:01:08.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 29.3,
-          "neuP": 70.7,
-          "label": "negative",
-          "confidence": 0.9
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
-        "link": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-14T23:06:59.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 7.5,
-          "neuP": 92.5,
-          "label": "negative",
-          "confidence": 0.48
-        },
-        "category": "usa"
-      },
-      {
-        "title": "The Universities Coming Out Ahead Under Trump",
-        "link": "https://www.nytimes.com/2026/12/14/us/the-universities-coming-out-ahead-under-trump.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The Trump administration has slashed research funding at a wide set of universities. But some others are raking in research dollars related to the president’s priorities.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-15T01:00:12.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 5.8,
-          "neuP": 94.2,
-          "label": "negative",
-          "confidence": 0.23
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Seth Meyers Slams Trump for Hosting the G20 Summit So Close to Home",
-        "link": "https://www.nytimes.com/2026/12/15/arts/television/late-night-seth-meyers-trump-g20.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The meeting kicked off in Miami, “where all great diplomacy occurs,” Meyers said. “At a golf course.”",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-15T07:04:55.000Z",
-        "sentiment": {
-          "posP": 12.8,
+          "posP": 8.9,
           "negP": 0,
-          "neuP": 87.2,
+          "neuP": 91.1,
+          "label": "positive",
+          "confidence": 0.4
+        },
+        "category": "usa"
+      },
+      {
+        "title": "President Trump declares America 'undisputed leader of the world' as G20 summit concludes",
+        "link": "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Donald Trump touted $625 billion in investments as the G20 summit closed with the Doral Declaration, deals with India and Vietnam, and a ceasefire.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-16T00:35:55.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 3.3,
+          "neuP": 96.7,
+          "label": "neutral",
+          "confidence": 0.05
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Josh Shapiro breaks from Democratic Party, joins Trump's education tax credit program",
+        "link": "https://www.foxnews.com/media/josh-shapiro-breaks-from-democratic-party-joins-trumps-education-tax-credit-program",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Gov. Josh Shapiro broke with Democrats, opting Pennsylvania into President Donald Trump's federal scholarship tax credit that advocates say could bring $700 million for students.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-16T00:21:52.000Z",
+        "sentiment": {
+          "posP": 18.1,
+          "negP": 6.4,
+          "neuP": 75.5,
           "label": "positive",
           "confidence": 0.62
         },
         "category": "usa"
       },
       {
-        "title": "Trump Says Colombia Will Accept Deportees, Ending Tariff Standoff",
-        "link": "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
+        "title": "Trump Brings the G20 Into His World, on His Terms, and With His Brand",
+        "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The president has made immigration an early priority to start second term, with ICE making more than 900 arrests Sunday.",
+        "description": "President Trump brushed off questions about whether he was profiting from the summit, saying his properties were earning “peanuts a day.”",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2025-01-27T03:59:00.000Z",
+        "publishedAt": "2026-12-16T02:47:48.000Z",
         "sentiment": {
-          "posP": 7.9,
-          "negP": 9.7,
-          "neuP": 82.4,
-          "label": "neutral",
-          "confidence": 0.14
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump Says He Wants to 'Clean Out' Gaza, Send Refugees to Egypt and Jordan",
-        "link": "https://www.wsj.com/articles/trump-says-he-wants-to-clean-out-gaza-send-refugees-to-egypt-and-jordan-d90beccc",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The president, calling the heavily bombed enclave “a demolition site,” proposed relocating Palestinians temporarily or long-term, a move rejected by Arab countries since the war began.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2025-01-26T23:30:00.000Z",
-        "sentiment": {
-          "posP": 5.9,
-          "negP": 15.7,
-          "neuP": 78.4,
-          "label": "negative",
-          "confidence": 0.67
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Beijing Signals Readiness to Talk to Trump's Team, Even Old Foes",
-        "link": "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The Chinese foreign minister spoke by phone with Marco Rubio, the new secretary of state who has been a critic of Beijing.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2025-01-25T00:58:00.000Z",
-        "sentiment": {
-          "posP": 5.5,
-          "negP": 14.1,
-          "neuP": 80.4,
-          "label": "negative",
-          "confidence": 0.48
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Canada Is Becoming a Fentanyl Exporter, and a Target for Trump",
-        "link": "https://www.wsj.com/articles/canada-fentanyl-increase-organized-crime-00886863",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The drug is increasingly manufactured in and trafficked from the U.S.’s northern neighbor, though the numbers remain small compared with Mexico.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2025-01-24T22:56:00.000Z",
-        "sentiment": {
-          "posP": 0,
+          "posP": 7.3,
           "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
+          "neuP": 92.7,
+          "label": "positive",
+          "confidence": 0.38
         },
         "category": "usa"
       },
       {
-        "title": "Trump-Xi bilateral dinner planned as 2nd day of G20 kicks off",
-        "link": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363",
-        "source": "ABC News",
-        "sourceDomain": "abcnews.com",
+        "title": "Another U.S. Agent Charged in Minneapolis Fought Extradition From Texas",
+        "link": "https://www.nytimes.com/2026/12/15/us/christian-castro-agent-minneapolis-extradition-texas.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The dinner will be the leaders' fourth face-to-face meeting this year.",
+        "description": "In a case filed in May, the Trump administration questioned the authority of state prosecutors, and the agent made no effort to turn himself in.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-15T15:39:39.000Z",
+        "publishedAt": "2026-12-15T21:04:38.000Z",
         "sentiment": {
-          "posP": 0,
+          "posP": 3.4,
+          "negP": 20.3,
+          "neuP": 76.3,
+          "label": "negative",
+          "confidence": 0.66
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey",
+        "link": "https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "It was part of a broader pattern of failure by the department, which under President Trump has struggled in its efforts to obtain indictments involving his priorities.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-15T22:39:43.000Z",
+        "sentiment": {
+          "posP": 6.4,
+          "negP": 23.6,
+          "neuP": 70,
+          "label": "negative",
+          "confidence": 0.8
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump Ally Tries to Advance Lincoln Memorial Promenade Before Democrats Take Power",
+        "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-ally-lincoln-memorial-promenade-vote.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Trump is racing to get some of his favored projects through bureaucratic hoops before the new year, when Democrats will take over the House and Senate.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-15T22:49:07.000Z",
+        "sentiment": {
+          "posP": 6.9,
           "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
+          "neuP": 93.1,
+          "label": "positive",
+          "confidence": 0.42
         },
         "category": "usa"
       },
       {
-        "title": "White House holds hearing on Fed Governor Lisa Cook as Trump seeks to fire her",
-        "link": "https://abcnews.com/Politics/white-house-holds-hearing-fed-governor-lisa-cook/story?id=138906359",
-        "source": "ABC News",
-        "sourceDomain": "abcnews.com",
+        "title": "Rubio and Witkoff Appear Split on Russia’s Intentions for Ukraine",
+        "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The hearing weighing Cook's employment comes as President Trump continues an unprecedented pressure campaign on the Federal Reserve.",
+        "description": "The president’s son-in-law, Jared Kushner, and a top diplomat, Steve Witkoff, insist Russia wants peace, setting them apart from some in the Trump administration.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-14T18:54:44.000Z",
+        "publishedAt": "2026-12-15T23:52:48.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 12.9,
-          "neuP": 87.1,
-          "label": "negative",
-          "confidence": 0.56
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-        "link": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-15T14:07:49.000Z",
-        "sentiment": {
-          "posP": 5.8,
-          "negP": 6.9,
-          "neuP": 87.3,
-          "label": "neutral",
-          "confidence": 0.1
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
-        "link": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Ukrainian President Volodymyr Zelenskyy thanked European leaders for challenging Putin and urged the Trump administration to increase pressure on Moscow.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-15T14:25:53.000Z",
-        "sentiment": {
-          "posP": 17.2,
-          "negP": 19.7,
-          "neuP": 63.1,
-          "label": "negative",
-          "confidence": 0.25
-        },
-        "category": "usa"
-      },
-      {
-        "title": "DOJ lawyers claim people may die unless Trump can build his arch",
-        "link": "https://www.washingtonpost.com/politics/2026/12/15/justice-dept-asks-appeals-court-allow-trumps-arch-citing-risks-harm-death/",
-        "source": "Washington Post",
-        "sourceDomain": "washingtonpost.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "In a remarkable legal filing, administration lawyers claimed that Washington is 'totally vulnerable to attack' without the 250-foot-tall arch.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-15T15:33:31.000Z",
-        "sentiment": {
-          "posP": 12.9,
-          "negP": 23.9,
-          "neuP": 63.2,
-          "label": "negative",
+          "posP": 14.6,
+          "negP": 0,
+          "neuP": 85.4,
+          "label": "positive",
           "confidence": 0.65
         },
         "category": "usa"
       },
       {
-        "title": "Trump tells world leaders he doesn’t like or respect some of them",
-        "link": "https://www.washingtonpost.com/politics/2026/12/15/trump-tells-world-leaders-he-doesnt-like-or-respect-some-them/",
-        "source": "Washington Post",
-        "sourceDomain": "washingtonpost.com",
+        "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+        "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Speaking at the G-20 dinner, Trump said the leaders are “generally speaking, great people,” before adding that there were a few he does not like or respect.",
+        "description": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-15T14:30:00.000Z",
+        "publishedAt": "2026-12-16T07:10:07.000Z",
         "sentiment": {
-          "posP": 20.5,
-          "negP": 9.8,
-          "neuP": 69.7,
+          "posP": 5.7,
+          "negP": 0,
+          "neuP": 94.3,
           "label": "positive",
-          "confidence": 0.72
+          "confidence": 0.27
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+        "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-16T02:54:29.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 14.6,
+          "neuP": 85.4,
+          "label": "negative",
+          "confidence": 0.7
+        },
+        "category": "usa"
+      },
+      {
+        "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
+        "link": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-16T07:26:47.000Z",
+        "sentiment": {
+          "posP": 4.4,
+          "negP": 10.4,
+          "neuP": 85.2,
+          "label": "negative",
+          "confidence": 0.53
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+        "link": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-16T01:16:48.000Z",
+        "sentiment": {
+          "posP": 6.9,
+          "negP": 23.9,
+          "neuP": 69.2,
+          "label": "negative",
+          "confidence": 0.8
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+        "link": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Despite the enthusiastic announcements from both sides, details around the deal are scant.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-15T08:33:48.000Z",
+        "sentiment": {
+          "posP": 9.9,
+          "negP": 3.4,
+          "neuP": 86.7,
+          "label": "positive",
+          "confidence": 0.48
+        },
+        "category": "usa"
+      },
+      {
+        "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+        "link": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-15T04:43:03.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 22.7,
+          "neuP": 77.3,
+          "label": "negative",
+          "confidence": 0.71
         },
         "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 6.37,
-      "neu": 83.64,
-      "neg": 9.99,
-      "count": 37
+      "pos": 5.94,
+      "neu": 85.23,
+      "neg": 8.83,
+      "count": 44
     },
     "sourceLeaderboard": [
       {
-        "source": "Washington Post",
-        "pos": 7.07,
-        "neu": 80.19,
-        "neg": 12.74,
-        "count": 11
+        "source": "NBC News",
+        "pos": 6.45,
+        "neu": 80.88,
+        "neg": 12.67,
+        "count": 13
       },
       {
-        "source": "NBC News",
-        "pos": 11.84,
-        "neu": 78.53,
-        "neg": 9.63,
-        "count": 7
+        "source": "Washington Post",
+        "pos": 5.52,
+        "neu": 89.42,
+        "neg": 5.06,
+        "count": 9
       },
       {
         "source": "NYT",
-        "pos": 5.16,
-        "neu": 89.78,
-        "neg": 5.06,
-        "count": 5
+        "pos": 7.37,
+        "neu": 84.64,
+        "neg": 7.99,
+        "count": 7
+      },
+      {
+        "source": "Fox News",
+        "pos": 9,
+        "neu": 88.58,
+        "neg": 2.42,
+        "count": 4
       },
       {
         "source": "WSJ",
@@ -5528,69 +5530,48 @@
         "count": 3
       },
       {
-        "source": "Fox News",
-        "pos": 4.5,
-        "neu": 80.85,
-        "neg": 14.65,
-        "count": 2
-      },
-      {
         "source": "Bloomberg",
         "pos": 3,
         "neu": 88,
         "neg": 9,
-        "count": 2
-      },
-      {
-        "source": "ABC News",
-        "pos": 0,
-        "neu": 93.55,
-        "neg": 6.45,
         "count": 2
       }
     ],
     "topicSentiment": [
       {
         "topic": "Campaign / Politics",
-        "pos": 5.46,
-        "neu": 86.62,
-        "neg": 7.92,
+        "pos": 4.84,
+        "neu": 90.42,
+        "neg": 4.74,
         "count": 16
       },
       {
         "topic": "Policy",
-        "pos": 7.96,
-        "neu": 82.39,
-        "neg": 9.66,
-        "count": 9
+        "pos": 5.47,
+        "neu": 83.27,
+        "neg": 11.25,
+        "count": 11
       },
       {
         "topic": "Foreign Policy",
-        "pos": 5.22,
-        "neu": 83.97,
-        "neg": 10.82,
-        "count": 6
+        "pos": 7.68,
+        "neu": 80.5,
+        "neg": 11.82,
+        "count": 9
       },
       {
         "topic": "Economy",
-        "pos": 8.7,
-        "neu": 83.47,
-        "neg": 7.83,
-        "count": 3
+        "pos": 7.42,
+        "neu": 81.44,
+        "neg": 11.14,
+        "count": 5
       },
       {
         "topic": "Legal",
-        "pos": 4.35,
-        "neu": 66.9,
-        "neg": 28.75,
-        "count": 2
-      },
-      {
-        "topic": "Public Statements",
-        "pos": 10.7,
-        "neu": 79.3,
-        "neg": 10,
-        "count": 1
+        "pos": 5.83,
+        "neu": 85.23,
+        "neg": 8.93,
+        "count": 3
       }
     ]
   },
@@ -5617,28 +5598,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-15T11:46:21.637Z",
+        "label": "2026-12-16T03:29:54.828Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-15T12:46:21.637Z",
+        "label": "2026-12-16T04:29:54.828Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-15T13:46:21.637Z",
+        "label": "2026-12-16T05:29:54.828Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-15T14:46:21.637Z",
+        "label": "2026-12-16T06:29:54.828Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5647,28 +5628,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-15T11:46:21.637Z",
+        "label": "2026-12-16T03:29:54.828Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-15T12:46:21.637Z",
+        "label": "2026-12-16T04:29:54.828Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-15T13:46:21.637Z",
+        "label": "2026-12-16T05:29:54.828Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-15T14:46:21.637Z",
+        "label": "2026-12-16T06:29:54.828Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5748,7 +5729,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-15T15:46:21.637Z",
+    "generatedAt": "2026-12-16T07:29:54.829Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5869,8 +5850,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 182,
-      "potusArticles": 37,
+      "usaArticles": 189,
+      "potusArticles": 44,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
