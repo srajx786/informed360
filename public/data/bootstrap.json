@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T06:02:17.497Z",
+  "generatedAt": "2026-12-17T12:49:47.380Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 189,
-    "potusArticles": 45
+    "usaArticles": 191,
+    "potusArticles": 44
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-17T02:02:17.498Z",
+          "label": "2026-12-17T08:49:47.380Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-17T03:02:17.498Z",
+          "label": "2026-12-17T09:49:47.380Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-17T04:02:17.498Z",
+          "label": "2026-12-17T10:49:47.380Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-17T05:02:17.498Z",
+          "label": "2026-12-17T11:49:47.380Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-17T02:02:17.498Z",
+          "label": "2026-12-17T08:49:47.381Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-17T03:02:17.498Z",
+          "label": "2026-12-17T09:49:47.381Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-17T04:02:17.498Z",
+          "label": "2026-12-17T10:49:47.381Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-17T05:02:17.498Z",
+          "label": "2026-12-17T11:49:47.381Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,38 +4555,38 @@
       }
     ],
     "sentiment": {
-      "pos": 7.19,
-      "neu": 82.29,
-      "neg": 10.52,
-      "count": 189
+      "pos": 7.4,
+      "neu": 80.84,
+      "neg": 11.76,
+      "count": 191
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 7.39,
-        "neu": 82.1,
-        "neg": 10.51,
-        "count": 41
+        "pos": 9.14,
+        "neu": 79.51,
+        "neg": 11.35,
+        "count": 43
       },
       {
         "source": "Fox News",
-        "pos": 8.19,
-        "neu": 81.62,
-        "neg": 10.18,
+        "pos": 9.29,
+        "neu": 76.54,
+        "neg": 14.17,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 3.62,
-        "neu": 84.67,
-        "neg": 11.72,
+        "pos": 3.67,
+        "neu": 82.55,
+        "neg": 13.78,
         "count": 26
       },
       {
         "source": "NYT",
-        "pos": 8.42,
-        "neu": 79.01,
-        "neg": 12.57,
+        "pos": 6.67,
+        "neu": 79.36,
+        "neg": 13.97,
         "count": 24
       },
       {
@@ -4598,16 +4598,16 @@
       },
       {
         "source": "ABC News",
-        "pos": 9.17,
-        "neu": 84.85,
-        "neg": 5.99,
+        "pos": 9.39,
+        "neu": 84.31,
+        "neg": 6.29,
         "count": 20
       },
       {
         "source": "Washington Post",
-        "pos": 7.42,
-        "neu": 83.95,
-        "neg": 8.63,
+        "pos": 5.97,
+        "neu": 85.17,
+        "neg": 8.86,
         "count": 20
       },
       {
@@ -4635,16 +4635,6 @@
     "industryLeaderboard": {
       "rows": [
         {
-          "name": "Manufacturing",
-          "bias": -20.57,
-          "count": 3
-        },
-        {
-          "name": "Materials",
-          "bias": -18.8,
-          "count": 3
-        },
-        {
           "name": "Utilities",
           "bias": -17,
           "count": 1
@@ -4655,96 +4645,117 @@
           "count": 1
         },
         {
-          "name": "Real Estate",
-          "bias": -5.65,
-          "count": 2
+          "name": "Materials",
+          "bias": -12.76,
+          "count": 5
         },
         {
-          "name": "Finance",
-          "bias": -5.52,
-          "count": 19
-        },
-        {
-          "name": "Technology",
-          "bias": -3.82,
-          "count": 150
+          "name": "Manufacturing",
+          "bias": -12.02,
+          "count": 5
         },
         {
           "name": "Healthcare",
-          "bias": -2.29,
-          "count": 10
-        },
-        {
-          "name": "Energy",
-          "bias": 0.18,
-          "count": 10
-        }
-      ],
-      "pos": [],
-      "neu": [
-        {
-          "name": "Communication",
-          "bias": -14,
-          "count": 1
+          "bias": -8.6,
+          "count": 14
         },
         {
           "name": "Real Estate",
-          "bias": -5.65,
-          "count": 2
+          "bias": 5.9,
+          "count": 1
+        },
+        {
+          "name": "Technology",
+          "bias": -4.74,
+          "count": 157
+        },
+        {
+          "name": "Energy",
+          "bias": 3.19,
+          "count": 8
         },
         {
           "name": "Finance",
-          "bias": -5.52,
-          "count": 19
+          "bias": -0.5,
+          "count": 22
+        }
+      ],
+      "pos": [
+        {
+          "name": "Real Estate",
+          "bias": 5.9,
+          "count": 1
+        },
+        {
+          "name": "Energy",
+          "bias": 3.19,
+          "count": 8
+        }
+      ],
+      "neu": [
+        {
+          "name": "Manufacturing",
+          "bias": -12.02,
+          "count": 5
+        },
+        {
+          "name": "Healthcare",
+          "bias": -8.6,
+          "count": 14
+        },
+        {
+          "name": "Technology",
+          "bias": -4.74,
+          "count": 157
         }
       ],
       "neg": [
         {
-          "name": "Manufacturing",
-          "bias": -20.57,
-          "count": 3
-        },
-        {
-          "name": "Materials",
-          "bias": -18.8,
-          "count": 3
-        },
-        {
           "name": "Utilities",
           "bias": -17,
           "count": 1
+        },
+        {
+          "name": "Communication",
+          "bias": -14,
+          "count": 1
+        },
+        {
+          "name": "Materials",
+          "bias": -12.76,
+          "count": 5
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-17T02:02:17.500Z",
-          "pos": 6,
+          "label": "2026-12-17T08:49:47.383Z",
+          "pos": 4,
           "neu": 85,
-          "neg": 8,
-          "count": 7
+          "neg": 11,
+          "count": 2
         },
         {
-          "label": "2026-12-17T03:02:17.500Z",
-          "pos": 6,
-          "neu": 88,
-          "neg": 6,
-          "count": 7
+          "label": "2026-12-17T09:49:47.383Z",
+          "pos": 7,
+          "neu": 82,
+          "neg": 11,
+          "count": 16
         },
         {
-          "label": "2026-12-17T04:02:17.500Z",
-          "pos": 9,
-          "neu": 77,
-          "neg": 14,
-          "count": 7
+          "label": "2026-12-17T10:49:47.383Z",
+          "pos": 7,
+          "neu": 81,
+          "neg": 12,
+          "count": 15
         },
         {
-          "label": "2026-12-17T05:02:17.500Z",
-          "pos": 6,
-          "neu": 84,
-          "neg": 10,
-          "count": 7
+          "label": "2026-12-17T11:49:47.383Z",
+          "pos": 8,
+          "neu": 81,
+          "neg": 11,
+          "count": 26
         }
       ]
     }
@@ -4952,42 +4963,42 @@
         "category": "world"
       },
       {
-        "title": "Trump vetoes Epstein files bill, calls legislation 'unconstitutional'",
-        "link": "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional",
+        "title": "Trump’s Labor Department is sending a clear message — hire American workers first",
+        "link": "https://www.foxnews.com/opinion/trumps-labor-department-sending-clear-message-hire-american-workers-first",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Donald Trump vetoed legislation seeking the release of additional unredacted Jeffrey Epstein records, calling the bill unconstitutional in a message to Congress.",
+        "description": "Kroger will cut 3,000 corporate jobs over three years as the Labor Department suspends its green card filings over whether U.S. workers got a fair shot.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-17T05:25:34.000Z",
+        "publishedAt": "2026-12-17T12:00:55.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
+          "posP": 12.3,
+          "negP": 5.3,
+          "neuP": 82.4,
+          "label": "positive",
+          "confidence": 0.42
         },
         "category": "usa"
       },
       {
-        "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
-        "link": "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first",
+        "title": "Democrats want to kill the Cruz school choice credit. Trump must stop them",
+        "link": "https://www.foxnews.com/opinion/democrats-want-kill-cruz-school-choice-credit-trump-must-stop-them",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Kira Rudik says Ukraine is ready to hold elections after a three-month ceasefire after Donald Trump pressed Volodymyr Zelenskyy to vote during wartime.",
+        "description": "As the Republican Congress hands control to Democrats, Ted Cruz's $1,700 school choice tax credit faces a repeal fight that may hinge on Trump's veto.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-17T02:39:07.000Z",
+        "publishedAt": "2026-12-17T09:50:54.000Z",
         "sentiment": {
-          "posP": 6.8,
-          "negP": 0,
-          "neuP": 93.2,
-          "label": "positive",
-          "confidence": 0.36
+          "posP": 13.8,
+          "negP": 20.2,
+          "neuP": 66,
+          "label": "negative",
+          "confidence": 0.61
         },
         "category": "usa"
       }
@@ -5194,62 +5205,62 @@
         "category": "world"
       },
       {
-        "title": "Trump vetoes Epstein files bill, calls legislation 'unconstitutional'",
-        "link": "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional",
+        "title": "Trump’s Labor Department is sending a clear message — hire American workers first",
+        "link": "https://www.foxnews.com/opinion/trumps-labor-department-sending-clear-message-hire-american-workers-first",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Donald Trump vetoed legislation seeking the release of additional unredacted Jeffrey Epstein records, calling the bill unconstitutional in a message to Congress.",
+        "description": "Kroger will cut 3,000 corporate jobs over three years as the Labor Department suspends its green card filings over whether U.S. workers got a fair shot.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-17T05:25:34.000Z",
+        "publishedAt": "2026-12-17T12:00:55.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
-        "link": "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Kira Rudik says Ukraine is ready to hold elections after a three-month ceasefire after Donald Trump pressed Volodymyr Zelenskyy to vote during wartime.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-17T02:39:07.000Z",
-        "sentiment": {
-          "posP": 6.8,
-          "negP": 0,
-          "neuP": 93.2,
+          "posP": 12.3,
+          "negP": 5.3,
+          "neuP": 82.4,
           "label": "positive",
-          "confidence": 0.36
+          "confidence": 0.42
         },
         "category": "usa"
       },
       {
-        "title": "Trump’s Turkey F-35 deal faces years of delays; expert warns of Israel’s military edge",
-        "link": "https://www.foxnews.com/world/trump-turkey-f-35-deal-faces-years-delays-expert-warns-israel-military-edge",
+        "title": "Democrats want to kill the Cruz school choice credit. Trump must stop them",
+        "link": "https://www.foxnews.com/opinion/democrats-want-kill-cruz-school-choice-credit-trump-must-stop-them",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Donald Trump's push to sell F-35 jets to Turkey faces years of delays, an Israeli defense expert said, warning it could erode Israel's military edge.",
+        "description": "As the Republican Congress hands control to Democrats, Ted Cruz's $1,700 school choice tax credit faces a repeal fight that may hinge on Trump's veto.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-17T01:07:48.000Z",
+        "publishedAt": "2026-12-17T09:50:54.000Z",
         "sentiment": {
-          "posP": 3.6,
-          "negP": 9.2,
-          "neuP": 87.2,
+          "posP": 13.8,
+          "negP": 20.2,
+          "neuP": 66,
           "label": "negative",
-          "confidence": 0.32
+          "confidence": 0.61
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Zelenskyy calls Trump claim Ukraine doesn't want peace \"nonsense\"",
+        "link": "https://www.cbsnews.com/news/zelenskyy-trump-russia-ukraine-war-putin-peace/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Ukraine's leader Volodymyr Zelenskyy says President Trump's claim that he doesn't want a peace deal is \"nonsense,\" and he is ready to make a \"fair compromise.\"",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-17T11:30:09.000Z",
+        "sentiment": {
+          "posP": 12,
+          "negP": 20.4,
+          "neuP": 67.6,
+          "label": "negative",
+          "confidence": 0.33
         },
         "category": "usa"
       },
@@ -5294,42 +5305,42 @@
         "category": "usa"
       },
       {
-        "title": "Details on the Pentagon's plans to send troops to Guantanamo Bay",
-        "link": "https://www.cbsnews.com/video/details-pentagons-plans-send-troops-guantanamo-bay/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
+        "title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+        "link": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Trump has repeatedly suggested possible U.S. military action against Cuba, saying something could happen there soon. Now, sources say the Pentagon is planning to move hundreds of American troops to Guantanamo Bay. Charlie D'Agata has more.",
+        "description": "Jensen Huang’s affair with a woman linked to Chinese intelligence is only part of the story. An intense lobbying campaign by Nvidia led to major shifts in Trump administration export control policies.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-17T00:27:23.000Z",
+        "publishedAt": "2026-12-17T10:03:14.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
+          "posP": 10.3,
+          "negP": 3,
+          "neuP": 86.7,
+          "label": "positive",
+          "confidence": 0.48
         },
         "category": "usa"
       },
       {
-        "title": "Trump Vetoes Epstein Files Bill",
+        "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
         "link": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The legislation was passed with overwhelming support in Congress.",
+        "description": "The measure would compel the release of new files from the Jeffrey Epstein investigation. Lawmakers vowed to swiftly override the veto.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-17T05:19:33.000Z",
+        "publishedAt": "2026-12-17T10:13:09.000Z",
         "sentiment": {
-          "posP": 17.2,
+          "posP": 6.1,
           "negP": 0,
-          "neuP": 82.8,
+          "neuP": 93.9,
           "label": "positive",
-          "confidence": 0.4
+          "confidence": 0.3
         },
         "category": "usa"
       },
@@ -5354,173 +5365,159 @@
         "category": "usa"
       },
       {
-        "title": "World Leaders Push Back on Trump Policies at G20 Summit",
-        "link": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
+        "title": "Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation",
+        "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "There was a subtle but notable shift in the interactions among President Trump and his guests at the G20 summit, many of whom made it clear they believed the United States was on the wrong course.",
+        "description": "The president’s decision was criticized by prominent Democratic and Republican lawmakers, many of whom vowed to overturn the veto.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-16T22:41:31.000Z",
+        "publishedAt": "2026-12-17T08:37:04.000Z",
         "sentiment": {
-          "posP": 13.3,
-          "negP": 7.8,
-          "neuP": 78.9,
-          "label": "positive",
-          "confidence": 0.45
-        },
-        "category": "usa"
-      },
-      {
-        "title": "No Trump Official Has Faced the Grilling Lutnick Is About to Get",
-        "link": "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The commerce secretary is likely to face hostile questions from Republicans who have mostly shown deference to President Trump’s top advisers but have long regarded Howard Lutnick with scorn.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-16T21:10:11.000Z",
-        "sentiment": {
-          "posP": 3.1,
-          "negP": 15.3,
-          "neuP": 81.6,
+          "posP": 6.6,
+          "negP": 18.2,
+          "neuP": 75.2,
           "label": "negative",
-          "confidence": 0.68
+          "confidence": 0.61
         },
         "category": "usa"
       },
       {
-        "title": "House Committee Finds Henry Cuellar Accepted $600,000 From Foreign Interests",
-        "link": "https://www.nytimes.com/2026/12/16/us/politics/henry-cuellar-house-ethics-committee-report.html",
+        "title": "Trump’s Justice Department Is Still Seeking Sensitive Voter Data From States",
+        "link": "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "An ethics subcommittee charged Representative Henry Cuellar, Democrat of Texas, with House rules violations. President Trump had pardoned him of bribery charges in the matter.",
+        "description": "The push reflects President Trump’s fixation on voter fraud, which stems from his false claims that noncitizen voting is widespread and that the 2020 election had been “rigged” against him.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-16T23:14:06.000Z",
+        "publishedAt": "2026-12-17T10:04:24.000Z",
         "sentiment": {
-          "posP": 16.7,
-          "negP": 17.2,
-          "neuP": 66.1,
+          "posP": 7.4,
+          "negP": 8.2,
+          "neuP": 84.4,
+          "label": "neutral",
+          "confidence": 0.1
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump vetoes Epstein files bill, setting up override showdown with Congress",
+        "link": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "With less than 20 minutes before it became law, President Donald Trump late Wednesday night vetoed a newly passed bill designed to compel his administration to release more files on Jeffrey Epstein, the late sex offender he was friends with decades ago.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-16T20:57:44.000Z",
+        "sentiment": {
+          "posP": 5.6,
+          "negP": 4.5,
+          "neuP": 89.9,
+          "label": "neutral",
+          "confidence": 0.15
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Lutnick to face tough questions as Nvidia scandal threatens Trump’s second-term",
+        "link": "https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Howard Lutnick will answer questions about what role the White House played in the Nvidia AI chip scandal that threatens to engulf Trump’s second term.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-17T00:37:34.000Z",
+        "sentiment": {
+          "posP": 5.3,
+          "negP": 27.8,
+          "neuP": 66.9,
           "label": "negative",
-          "confidence": 0.3
+          "confidence": 0.84
         },
         "category": "usa"
       },
       {
-        "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
-        "link": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
+        "title": "Trump vetoes Epstein files bill and Lutnick to testify before Senate over Nvidia: Morning Rundown",
+        "link": "https://www.nbcnews.com/news/us-news/trump-veto-epstein-files-lutnick-testify-morning-rundown-rcna615110",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.",
+        "description": "Trump vetoes a new bill designed to force the Justice Department to release more Epstein files, minutes before it became law.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-17T01:14:18.000Z",
+        "publishedAt": "2026-12-17T12:01:10.000Z",
         "sentiment": {
-          "posP": 22.3,
-          "negP": 4.7,
-          "neuP": 73,
-          "label": "positive",
-          "confidence": 0.79
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-        "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-17T01:22:57.000Z",
-        "sentiment": {
-          "posP": 28.6,
+          "posP": 9.1,
           "negP": 0,
-          "neuP": 71.4,
+          "neuP": 90.9,
           "label": "positive",
-          "confidence": 0.85
+          "confidence": 0.53
         },
         "category": "usa"
       },
       {
-        "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-        "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
+        "title": "Alaska authorities end probe into Senate race finding no criminal wrongdoing",
+        "link": "https://www.nbcnews.com/politics/2026-election/alaska-authorities-end-probe-senate-race-no-crime-evidence-peltola-rcna615013",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+        "description": "Weeks after President Donald Trump and members of his administration accused Democratic candidate Mary Peltola and her allies of unfairly meddling in Alaska’s Senate race, a state investigation into the saga concluded on Wednesday with no evidence of wrongdoing.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-17T01:39:29.000Z",
+        "publishedAt": "2026-12-16T21:35:18.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 31,
-          "neuP": 69,
+          "negP": 18.2,
+          "neuP": 81.8,
           "label": "negative",
-          "confidence": 0.92
+          "confidence": 0.84
         },
         "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 6.1,
-      "neu": 85.82,
-      "neg": 8.08,
-      "count": 45
+      "pos": 5.77,
+      "neu": 84.88,
+      "neg": 9.35,
+      "count": 44
     },
     "sourceLeaderboard": [
       {
-        "source": "NBC News",
-        "pos": 9.41,
-        "neu": 79.37,
-        "neg": 11.21,
-        "count": 8
+        "source": "Washington Post",
+        "pos": 5.97,
+        "neu": 86.89,
+        "neg": 7.14,
+        "count": 10
       },
       {
-        "source": "Washington Post",
-        "pos": 6.49,
-        "neu": 86.34,
-        "neg": 7.17,
-        "count": 8
+        "source": "NBC News",
+        "pos": 4.37,
+        "neu": 83.16,
+        "neg": 12.48,
+        "count": 9
       },
       {
         "source": "NYT",
-        "pos": 9.04,
-        "neu": 82.59,
-        "neg": 8.37,
+        "pos": 6.2,
+        "neu": 86.99,
+        "neg": 6.81,
         "count": 7
       },
       {
-        "source": "ABC News",
-        "pos": 3.12,
-        "neu": 92.48,
-        "neg": 4.4,
-        "count": 5
-      },
-      {
-        "source": "Fox News",
-        "pos": 4.85,
-        "neu": 92.85,
-        "neg": 2.3,
-        "count": 4
-      },
-      {
         "source": "CBS News",
-        "pos": 3.13,
-        "neu": 85.28,
-        "neg": 11.6,
+        "pos": 6.13,
+        "neu": 77.18,
+        "neg": 16.7,
         "count": 4
       },
       {
@@ -5538,54 +5535,68 @@
         "count": 3
       },
       {
+        "source": "Fox News",
+        "pos": 11.7,
+        "neu": 79.8,
+        "neg": 8.5,
+        "count": 3
+      },
+      {
         "source": "Bloomberg",
         "pos": 3,
         "neu": 88,
         "neg": 9,
         "count": 2
+      },
+      {
+        "source": "ABC News",
+        "pos": 7.8,
+        "neu": 88.55,
+        "neg": 3.65,
+        "count": 2
       }
     ],
     "topicSentiment": [
       {
-        "topic": "Campaign / Politics",
-        "pos": 5.76,
-        "neu": 86.11,
-        "neg": 8.13,
-        "count": 16
-      },
-      {
         "topic": "Policy",
-        "pos": 4.38,
-        "neu": 88.24,
-        "neg": 7.39,
-        "count": 14
+        "pos": 4.54,
+        "neu": 87.56,
+        "neg": 7.9,
+        "count": 18
       },
       {
-        "topic": "Foreign Policy",
-        "pos": 7.08,
-        "neu": 82.65,
-        "neg": 10.27,
+        "topic": "Campaign / Politics",
+        "pos": 4.38,
+        "neu": 84.12,
+        "neg": 11.5,
         "count": 10
       },
       {
+        "topic": "Foreign Policy",
+        "pos": 6.59,
+        "neu": 81.64,
+        "neg": 11.77,
+        "count": 9
+      },
+      {
         "topic": "Economy",
-        "pos": 13.77,
-        "neu": 80.67,
-        "neg": 5.57,
-        "count": 3
+        "pos": 11.28,
+        "neu": 79.35,
+        "neg": 9.38,
+        "count": 4
+      },
+      {
+        "topic": "Legal",
+        "pos": 11.95,
+        "neu": 85.75,
+        "neg": 2.3,
+        "count": 2
       },
       {
         "topic": "Public Statements",
         "pos": 0,
         "neu": 93.7,
         "neg": 6.3,
-        "count": 1
-      },
-      {
-        "topic": "Legal",
-        "pos": 8.7,
-        "neu": 86.7,
-        "neg": 4.6,
         "count": 1
       }
     ]
@@ -5613,28 +5624,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-17T02:02:17.502Z",
+        "label": "2026-12-17T08:49:47.386Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-17T03:02:17.502Z",
+        "label": "2026-12-17T09:49:47.386Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-17T04:02:17.502Z",
+        "label": "2026-12-17T10:49:47.386Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-17T05:02:17.502Z",
+        "label": "2026-12-17T11:49:47.386Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5643,28 +5654,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-17T02:02:17.503Z",
+        "label": "2026-12-17T08:49:47.386Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-17T03:02:17.503Z",
+        "label": "2026-12-17T09:49:47.386Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-17T04:02:17.503Z",
+        "label": "2026-12-17T10:49:47.386Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-17T05:02:17.503Z",
+        "label": "2026-12-17T11:49:47.386Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5744,7 +5755,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-17T06:02:17.503Z",
+    "generatedAt": "2026-12-17T12:49:47.387Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5865,8 +5876,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 189,
-      "potusArticles": 45,
+      "usaArticles": 191,
+      "potusArticles": 44,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
