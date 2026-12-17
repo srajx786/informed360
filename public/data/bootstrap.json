@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T18:17:22.278Z",
+  "generatedAt": "2026-12-17T00:16:08.540Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 189,
-    "potusArticles": 39
+    "usaArticles": 190,
+    "potusArticles": 42
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-16T14:17:22.278Z",
+          "label": "2026-12-16T20:16:08.540Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-16T15:17:22.278Z",
+          "label": "2026-12-16T21:16:08.540Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-16T16:17:22.278Z",
+          "label": "2026-12-16T22:16:08.540Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-16T17:17:22.278Z",
+          "label": "2026-12-16T23:16:08.540Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-16T14:17:22.279Z",
+          "label": "2026-12-16T20:16:08.540Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-16T15:17:22.279Z",
+          "label": "2026-12-16T21:16:08.540Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-16T16:17:22.279Z",
+          "label": "2026-12-16T22:16:08.540Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-16T17:17:22.279Z",
+          "label": "2026-12-16T23:16:08.540Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,38 +4555,38 @@
       }
     ],
     "sentiment": {
-      "pos": 8.69,
-      "neu": 81.64,
-      "neg": 9.66,
-      "count": 189
+      "pos": 7.38,
+      "neu": 83.33,
+      "neg": 9.28,
+      "count": 190
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 10.13,
-        "neu": 82.52,
-        "neg": 7.35,
-        "count": 41
+        "pos": 6.56,
+        "neu": 83.75,
+        "neg": 9.69,
+        "count": 42
       },
       {
         "source": "Fox News",
-        "pos": 9.04,
-        "neu": 78.81,
-        "neg": 12.15,
+        "pos": 9.98,
+        "neu": 82.49,
+        "neg": 7.53,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 9.78,
-        "neu": 80.98,
-        "neg": 9.23,
+        "pos": 6.93,
+        "neu": 86.12,
+        "neg": 6.95,
         "count": 26
       },
       {
         "source": "NYT",
-        "pos": 8.13,
-        "neu": 81.41,
-        "neg": 10.46,
+        "pos": 5.82,
+        "neu": 82.13,
+        "neg": 12.05,
         "count": 24
       },
       {
@@ -4598,16 +4598,16 @@
       },
       {
         "source": "ABC News",
-        "pos": 7.6,
-        "neu": 83.48,
-        "neg": 8.92,
+        "pos": 8.37,
+        "neu": 85.28,
+        "neg": 6.36,
         "count": 20
       },
       {
         "source": "Washington Post",
-        "pos": 8.77,
-        "neu": 83.94,
-        "neg": 7.29,
+        "pos": 8.25,
+        "neu": 83.24,
+        "neg": 8.5,
         "count": 20
       },
       {
@@ -4635,9 +4635,19 @@
     "industryLeaderboard": {
       "rows": [
         {
-          "name": "Utilities",
-          "bias": -17,
+          "name": "Communication",
+          "bias": -14,
           "count": 1
+        },
+        {
+          "name": "Materials",
+          "bias": -11.57,
+          "count": 4
+        },
+        {
+          "name": "Manufacturing",
+          "bias": -10.3,
+          "count": 2
         },
         {
           "name": "Real Estate",
@@ -4645,73 +4655,63 @@
           "count": 2
         },
         {
-          "name": "Communication",
-          "bias": -5.5,
-          "count": 2
-        },
-        {
-          "name": "Manufacturing",
-          "bias": -5.3,
-          "count": 1
-        },
-        {
-          "name": "Technology",
-          "bias": -1.03,
-          "count": 151
-        },
-        {
           "name": "Finance",
-          "bias": -0.85,
+          "bias": -5.27,
           "count": 19
         },
         {
-          "name": "Healthcare",
-          "bias": 0.7,
-          "count": 8
+          "name": "Utilities",
+          "bias": -3.33,
+          "count": 3
         },
         {
           "name": "Energy",
-          "bias": -0.24,
-          "count": 5
+          "bias": -3.19,
+          "count": 8
         },
         {
-          "name": "Materials",
-          "bias": 0,
-          "count": 1
+          "name": "Technology",
+          "bias": -2.45,
+          "count": 154
+        },
+        {
+          "name": "Healthcare",
+          "bias": -1.6,
+          "count": 9
         }
       ],
       "pos": [],
       "neu": [
         {
-          "name": "Manufacturing",
-          "bias": -5.3,
-          "count": 1
-        },
-        {
-          "name": "Technology",
-          "bias": -1.03,
-          "count": 151
-        },
-        {
-          "name": "Finance",
-          "bias": -0.85,
-          "count": 19
-        }
-      ],
-      "neg": [
-        {
-          "name": "Utilities",
-          "bias": -17,
-          "count": 1
-        },
-        {
           "name": "Real Estate",
           "bias": -5.65,
           "count": 2
         },
         {
+          "name": "Finance",
+          "bias": -5.27,
+          "count": 19
+        },
+        {
+          "name": "Utilities",
+          "bias": -3.33,
+          "count": 3
+        }
+      ],
+      "neg": [
+        {
           "name": "Communication",
-          "bias": -5.5,
+          "bias": -14,
+          "count": 1
+        },
+        {
+          "name": "Materials",
+          "bias": -11.57,
+          "count": 4
+        },
+        {
+          "name": "Manufacturing",
+          "bias": -10.3,
           "count": 2
         }
       ]
@@ -4719,31 +4719,31 @@
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-16T14:17:22.281Z",
-          "pos": 18,
-          "neu": 76,
-          "neg": 5,
-          "count": 9
+          "label": "2026-12-16T20:16:08.542Z",
+          "pos": 6,
+          "neu": 86,
+          "neg": 8,
+          "count": 19
         },
         {
-          "label": "2026-12-16T15:17:22.281Z",
+          "label": "2026-12-16T21:16:08.542Z",
           "pos": 9,
           "neu": 85,
-          "neg": 6,
-          "count": 20
+          "neg": 7,
+          "count": 10
         },
         {
-          "label": "2026-12-16T16:17:22.281Z",
+          "label": "2026-12-16T22:16:08.542Z",
           "pos": 8,
-          "neu": 80,
-          "neg": 12,
-          "count": 31
+          "neu": 81,
+          "neg": 10,
+          "count": 32
         },
         {
-          "label": "2026-12-16T17:17:22.281Z",
-          "pos": 10,
-          "neu": 83,
-          "neg": 8,
+          "label": "2026-12-16T23:16:08.542Z",
+          "pos": 6,
+          "neu": 87,
+          "neg": 7,
           "count": 27
         }
       ]
@@ -4952,42 +4952,42 @@
         "category": "world"
       },
       {
-        "title": "GOP holdouts could block $1.15T defense bill as House prepares to skip town for Christmas",
-        "link": "https://www.foxnews.com/politics/republicans-buck-iran-funding-troop-pay-raise-christmas-recess-risks-65-year-defense-bill-streak",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Mike Johnson has until Jan. 3 to revive the stalled NDAA after President Donald Trump's Iran war and China chip disputes left military pay raises in limbo.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-16T16:51:51.000Z",
-        "sentiment": {
-          "posP": 7.8,
-          "negP": 24.2,
-          "neuP": 68,
-          "label": "negative",
-          "confidence": 0.8
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
-        "link": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
+        "title": "No Trump Official Has Faced the Grilling Lutnick Is About to Get",
+        "link": "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The case could serve as a major test of whether the president can be shielded from liability for actions taken in office.",
+        "description": "The commerce secretary is likely to face hostile questions from Republicans who have mostly shown deference to President Trump’s top advisers but have long regarded Howard Lutnick with scorn.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-16T17:32:11.000Z",
+        "publishedAt": "2026-12-16T21:10:11.000Z",
         "sentiment": {
-          "posP": 4.5,
-          "negP": 5.1,
-          "neuP": 90.4,
-          "label": "neutral",
-          "confidence": 0.05
+          "posP": 3.1,
+          "negP": 15.3,
+          "neuP": 81.6,
+          "label": "negative",
+          "confidence": 0.68
+        },
+        "category": "usa"
+      },
+      {
+        "title": "World Leaders Push Back on Trump Policies at G20 Summit",
+        "link": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "There was a subtle but notable shift in the interactions among President Trump and his guests at the G20 summit, many of whom made it clear they believed the United States was on the wrong course.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-16T22:41:31.000Z",
+        "sentiment": {
+          "posP": 13.3,
+          "negP": 7.8,
+          "neuP": 78.9,
+          "label": "positive",
+          "confidence": 0.45
         },
         "category": "usa"
       }
@@ -5194,22 +5194,62 @@
         "category": "world"
       },
       {
-        "title": "GOP holdouts could block $1.15T defense bill as House prepares to skip town for Christmas",
-        "link": "https://www.foxnews.com/politics/republicans-buck-iran-funding-troop-pay-raise-christmas-recess-risks-65-year-defense-bill-streak",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
+        "title": "No Trump Official Has Faced the Grilling Lutnick Is About to Get",
+        "link": "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Mike Johnson has until Jan. 3 to revive the stalled NDAA after President Donald Trump's Iran war and China chip disputes left military pay raises in limbo.",
+        "description": "The commerce secretary is likely to face hostile questions from Republicans who have mostly shown deference to President Trump’s top advisers but have long regarded Howard Lutnick with scorn.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-16T16:51:51.000Z",
+        "publishedAt": "2026-12-16T21:10:11.000Z",
         "sentiment": {
-          "posP": 7.8,
-          "negP": 24.2,
-          "neuP": 68,
+          "posP": 3.1,
+          "negP": 15.3,
+          "neuP": 81.6,
           "label": "negative",
-          "confidence": 0.8
+          "confidence": 0.68
+        },
+        "category": "usa"
+      },
+      {
+        "title": "World Leaders Push Back on Trump Policies at G20 Summit",
+        "link": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "There was a subtle but notable shift in the interactions among President Trump and his guests at the G20 summit, many of whom made it clear they believed the United States was on the wrong course.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-16T22:41:31.000Z",
+        "sentiment": {
+          "posP": 13.3,
+          "negP": 7.8,
+          "neuP": 78.9,
+          "label": "positive",
+          "confidence": 0.45
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+        "link": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-16T17:32:12.000Z",
+        "sentiment": {
+          "posP": 18.3,
+          "negP": 12.1,
+          "neuP": 69.6,
+          "label": "positive",
+          "confidence": 0.4
         },
         "category": "usa"
       },
@@ -5234,62 +5274,162 @@
         "category": "usa"
       },
       {
-        "title": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China",
-        "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
+        "title": "House Committee Finds Henry Cuellar Accepted $600,000 From Foreign Interests",
+        "link": "https://www.nytimes.com/2026/12/16/us/politics/henry-cuellar-house-ethics-committee-report.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "For President Trump, the goal of his four meetings with Xi Jinping was to make China a partner. But export controls on chips and differences on A.I. are fueling anxieties.",
+        "description": "An ethics subcommittee charged Representative Henry Cuellar, Democrat of Texas, with House rules violations. President Trump had pardoned him of bribery charges in the matter.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-16T14:45:28.000Z",
+        "publishedAt": "2026-12-16T23:14:06.000Z",
+        "sentiment": {
+          "posP": 16.7,
+          "negP": 17.2,
+          "neuP": 66.1,
+          "label": "negative",
+          "confidence": 0.3
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Murder Charges in Alex Pretti Shooting Signal Democrats’ New Fight on Immigration",
+        "link": "https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Newly empowered Democrats in states and Washington are vowing to hold the Trump administration accountable for what they say are abuses by federal agents.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-16T20:39:23.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 10.6,
-          "neuP": 89.4,
+          "negP": 28.9,
+          "neuP": 71.1,
           "label": "negative",
-          "confidence": 0.54
+          "confidence": 0.92
         },
         "category": "usa"
       },
       {
-        "title": "Top prosecutor accuses big banks of \"debanking\" Trump supporters",
-        "link": "https://www.cbsnews.com/news/debanking-report-jeanine-pirro-big-banks-trump/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
+        "title": "Huckabee meets new Israeli PM Eisenkot ahead of high-stakes Mar-a-Lago talks with Trump",
+        "link": "https://www.foxnews.com/world/huckabee-meets-new-israeli-pm-eisenkot-high-stakes-mar-a-lago-talks-trump",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The top federal prosecutor in Washington, D.C., accused some of the nation's largest banks of discriminating against right-leaning businesses, nonprofits and individuals.",
+        "description": "Mike Huckabee met Gadi Eisenkot in Jerusalem ahead of the new Israeli prime minister's first Mar-a-Lago meeting with Donald Trump later this month.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-16T17:24:03.000Z",
+        "publishedAt": "2026-12-16T23:14:34.000Z",
         "sentiment": {
-          "posP": 17.5,
-          "negP": 12.4,
-          "neuP": 70.1,
-          "label": "positive",
-          "confidence": 0.23
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Supreme Court agrees to review appeal of E. Jean Carroll defamation case against Trump",
-        "link": "https://www.cbsnews.com/video/supreme-court-agrees-to-hear-revire-of-e-jean-carroll-defamation-case-against-trump/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The Supreme Court has agreed to review the Department of Justice's appeal of the verdict in the defamation case E. Jean Carroll won against President Trump. CBS News' Katrina Kaufman explains.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-16T16:14:40.000Z",
-        "sentiment": {
-          "posP": 29.6,
+          "posP": 0,
           "negP": 0,
-          "neuP": 70.4,
-          "label": "positive",
-          "confidence": 0.94
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump Says Colombia Will Accept Deportees, Ending Tariff Standoff",
+        "link": "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497",
+        "source": "WSJ",
+        "sourceDomain": "wsj.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The president has made immigration an early priority to start second term, with ICE making more than 900 arrests Sunday.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2025-01-27T03:59:00.000Z",
+        "sentiment": {
+          "posP": 7.9,
+          "negP": 9.7,
+          "neuP": 82.4,
+          "label": "neutral",
+          "confidence": 0.14
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump Says He Wants to 'Clean Out' Gaza, Send Refugees to Egypt and Jordan",
+        "link": "https://www.wsj.com/articles/trump-says-he-wants-to-clean-out-gaza-send-refugees-to-egypt-and-jordan-d90beccc",
+        "source": "WSJ",
+        "sourceDomain": "wsj.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The president, calling the heavily bombed enclave “a demolition site,” proposed relocating Palestinians temporarily or long-term, a move rejected by Arab countries since the war began.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2025-01-26T23:30:00.000Z",
+        "sentiment": {
+          "posP": 5.9,
+          "negP": 15.7,
+          "neuP": 78.4,
+          "label": "negative",
+          "confidence": 0.67
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Beijing Signals Readiness to Talk to Trump's Team, Even Old Foes",
+        "link": "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec",
+        "source": "WSJ",
+        "sourceDomain": "wsj.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The Chinese foreign minister spoke by phone with Marco Rubio, the new secretary of state who has been a critic of Beijing.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2025-01-25T00:58:00.000Z",
+        "sentiment": {
+          "posP": 5.5,
+          "negP": 14.1,
+          "neuP": 80.4,
+          "label": "negative",
+          "confidence": 0.48
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Canada Is Becoming a Fentanyl Exporter, and a Target for Trump",
+        "link": "https://www.wsj.com/articles/canada-fentanyl-increase-organized-crime-00886863",
+        "source": "WSJ",
+        "sourceDomain": "wsj.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The drug is increasingly manufactured in and trafficked from the U.S.’s northern neighbor, though the numbers remain small compared with Mexico.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2025-01-24T22:56:00.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 0,
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Final day for Trump to sign or veto Epstein files bill",
+        "link": "https://www.cbsnews.com/video/final-day-for-trump-to-sign-or-veto-epstein-files-bill/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "It's the last day for President Trump to either sign or veto the new Epstein files bill passed by Congress. CBS News' Ed O'Keefe has more.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-16T23:33:34.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 0,
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
         },
         "category": "usa"
       },
@@ -5303,7 +5443,7 @@
         "description": "The Supreme Court will consider the Justice Department's appeal of an $83.3 million defamation judgment against President Trump won by the writer E. Jean Carroll.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-16T16:10:31.000Z",
+        "publishedAt": "2026-12-16T23:27:39.000Z",
         "sentiment": {
           "posP": 30.2,
           "negP": 0,
@@ -5314,199 +5454,59 @@
         "category": "usa"
       },
       {
-        "title": "U.K. probes leak of envoy's criticism of Trump-Putin relationship",
-        "link": "https://www.cbsnews.com/news/uk-authorities-investigate-leak-ambassador-christian-turner-trump-putin-friendship/",
+        "title": "Trump administration extends Obamacare enrollment after complaints",
+        "link": "https://www.cbsnews.com/news/aca-open-enrollment-deadlines-extended-id-verification/",
         "source": "CBS News",
         "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "U.K. Prime Minister Andy Burnham was attending the G20 summit of world leaders in Miami when the leaked note emerged.",
+        "description": "The Affordable Care Act enrollment extension came after lawmakers as well as industry and consumer groups warned that customers were having trouble navigating new identity verification requirements.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-16T15:53:17.000Z",
+        "publishedAt": "2026-12-16T22:02:00.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 22.6,
-          "neuP": 77.4,
-          "label": "negative",
-          "confidence": 0.77
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-        "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-16T18:01:41.000Z",
-        "sentiment": {
-          "posP": 26.5,
-          "negP": 10,
-          "neuP": 63.5,
-          "label": "positive",
-          "confidence": 0.81
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
-        "link": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Trump was found liable for defaming the writer E. Jean Carroll when he denied her allegation that he raped her in a New York City department store.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-16T17:18:16.000Z",
-        "sentiment": {
-          "posP": 10.3,
-          "negP": 14.8,
-          "neuP": 74.9,
-          "label": "negative",
-          "confidence": 0.51
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-        "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-16T07:58:06.000Z",
-        "sentiment": {
-          "posP": 5.7,
-          "negP": 0,
-          "neuP": 94.3,
-          "label": "positive",
-          "confidence": 0.27
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't",
-        "link": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363",
-        "source": "ABC News",
-        "sourceDomain": "abcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Trump said at the end of the G20 Summit that he believes Putin wants to make a deal to end the war in Ukraine but Zelenskyy doesn't.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-16T12:30:24.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 18.2,
-          "neuP": 81.8,
-          "label": "negative",
-          "confidence": 0.83
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Supreme Court to take up E. Jean Carroll case",
-        "link": "https://www.nbcnews.com/video/supreme-court-to-take-up-e-jean-carroll-case-275366469967",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The Supreme Court agreed to take up an appeal that could void an $83 million verdict against President Donald Trump for defaming writer E. Jean Carroll. NBC News’ Gary Grumbach explains what the justices will consider in this case.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-16T15:06:36.000Z",
-        "sentiment": {
-          "posP": 19.9,
-          "negP": 0,
-          "neuP": 80.1,
-          "label": "positive",
-          "confidence": 0.87
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine",
-        "link": "https://www.nbcnews.com/world/ukraine/russia-ukraine-prisoner-exchange-kushner-witkoff-belarus-trump-putin-rcna614871",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Donald Trump’s peace envoys oversaw the largest prisoner exchange of the war between Russia and Ukraine on Wednesday, in their latest effort to tout progress even as U.S. warmth toward Moscow angers Kyiv and the Kremlin intensifies its deadly bombardment.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-16T11:30:41.000Z",
-        "sentiment": {
-          "posP": 16,
-          "negP": 24.1,
-          "neuP": 59.9,
-          "label": "negative",
-          "confidence": 0.74
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump Meets With China’s Xi Jinping as G20 Summit Wraps Up",
-        "link": "https://www.today.com/video/trump-meets-with-china-s-xi-jinping-as-g20-summit-wraps-up-275358277779",
-        "source": "NBC News",
-        "sourceDomain": "today.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Donald Trump hosted Chinese President Xi Jinping Tuesday night for a private dinner in Florida, primarily to discuss managing the rapid growth of artificial intelligence. Their fourth high-stakes meeting of the year comes at the conclusion of the G20 summit, which was heavily focused on the war in Ukraine and saw many world leaders demand Russia’s Vladimir Putin to end the conflict. NBC’s Garrett Haake reports for TODAY.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-16T12:22:52.000Z",
-        "sentiment": {
-          "posP": 9.3,
-          "negP": 8.7,
-          "neuP": 82,
+          "posP": 16.1,
+          "negP": 17.7,
+          "neuP": 66.2,
           "label": "neutral",
-          "confidence": 0.15
+          "confidence": 0.18
         },
         "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 8.94,
-      "neu": 82.22,
-      "neg": 8.84,
-      "count": 39
+      "pos": 7.45,
+      "neu": 84,
+      "neg": 8.55,
+      "count": 42
     },
     "sourceLeaderboard": [
       {
         "source": "NBC News",
-        "pos": 13.46,
-        "neu": 77.46,
-        "neg": 9.08,
-        "count": 10
-      },
-      {
-        "source": "Washington Post",
-        "pos": 7.79,
-        "neu": 85.42,
-        "neg": 6.79,
-        "count": 8
-      },
-      {
-        "source": "CBS News",
-        "pos": 16.26,
-        "neu": 73.94,
-        "neg": 9.8,
-        "count": 5
+        "pos": 8.44,
+        "neu": 81,
+        "neg": 10.56,
+        "count": 9
       },
       {
         "source": "NYT",
-        "pos": 4.38,
-        "neu": 88.7,
-        "neg": 6.93,
+        "pos": 8.61,
+        "neu": 79.09,
+        "neg": 12.3,
+        "count": 8
+      },
+      {
+        "source": "Washington Post",
+        "pos": 9.13,
+        "neu": 83.26,
+        "neg": 7.61,
+        "count": 7
+      },
+      {
+        "source": "CBS News",
+        "pos": 12.58,
+        "neu": 79.5,
+        "neg": 7.92,
         "count": 4
       },
       {
@@ -5524,10 +5524,17 @@
         "count": 3
       },
       {
+        "source": "ABC News",
+        "pos": 2.9,
+        "neu": 97.1,
+        "neg": 0,
+        "count": 3
+      },
+      {
         "source": "Fox News",
-        "pos": 8.4,
-        "neu": 79.5,
-        "neg": 12.1,
+        "pos": 4.5,
+        "neu": 95.5,
+        "neg": 0,
         "count": 2
       },
       {
@@ -5540,32 +5547,32 @@
     ],
     "topicSentiment": [
       {
+        "topic": "Policy",
+        "pos": 5.83,
+        "neu": 84.95,
+        "neg": 9.22,
+        "count": 13
+      },
+      {
         "topic": "Campaign / Politics",
-        "pos": 5.87,
-        "neu": 84.71,
-        "neg": 9.42,
+        "pos": 5.96,
+        "neu": 84.87,
+        "neg": 9.17,
         "count": 13
       },
       {
         "topic": "Foreign Policy",
-        "pos": 6.53,
-        "neu": 82.16,
-        "neg": 11.31,
-        "count": 12
-      },
-      {
-        "topic": "Policy",
-        "pos": 8.48,
-        "neu": 82.35,
-        "neg": 9.17,
-        "count": 6
+        "pos": 7.45,
+        "neu": 83.15,
+        "neg": 9.39,
+        "count": 11
       },
       {
         "topic": "Legal",
-        "pos": 20.7,
-        "neu": 76.05,
-        "neg": 3.25,
-        "count": 6
+        "pos": 19.6,
+        "neu": 78.87,
+        "neg": 1.53,
+        "count": 3
       },
       {
         "topic": "Economy",
@@ -5599,28 +5606,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-16T14:17:22.283Z",
+        "label": "2026-12-16T20:16:08.544Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-16T15:17:22.283Z",
+        "label": "2026-12-16T21:16:08.544Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-16T16:17:22.283Z",
+        "label": "2026-12-16T22:16:08.544Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-16T17:17:22.283Z",
+        "label": "2026-12-16T23:16:08.544Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5629,28 +5636,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-16T14:17:22.283Z",
+        "label": "2026-12-16T20:16:08.544Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-16T15:17:22.283Z",
+        "label": "2026-12-16T21:16:08.544Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-16T16:17:22.283Z",
+        "label": "2026-12-16T22:16:08.544Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-16T17:17:22.283Z",
+        "label": "2026-12-16T23:16:08.544Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5730,7 +5737,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-16T18:17:22.284Z",
+    "generatedAt": "2026-12-17T00:16:08.544Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5851,8 +5858,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 189,
-      "potusArticles": 39,
+      "usaArticles": 190,
+      "potusArticles": 42,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
