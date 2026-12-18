@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T01:22:20.391Z",
+  "generatedAt": "2026-12-18T06:47:33.814Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 187,
-    "potusArticles": 43
+    "usaArticles": 188,
+    "potusArticles": 46
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-17T21:22:20.391Z",
+          "label": "2026-12-18T02:47:33.815Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-17T22:22:20.391Z",
+          "label": "2026-12-18T03:47:33.815Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-17T23:22:20.391Z",
+          "label": "2026-12-18T04:47:33.815Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-18T00:22:20.391Z",
+          "label": "2026-12-18T05:47:33.815Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-17T21:22:20.392Z",
+          "label": "2026-12-18T02:47:33.815Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-17T22:22:20.392Z",
+          "label": "2026-12-18T03:47:33.815Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-17T23:22:20.392Z",
+          "label": "2026-12-18T04:47:33.815Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-18T00:22:20.392Z",
+          "label": "2026-12-18T05:47:33.815Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,39 +4555,39 @@
       }
     ],
     "sentiment": {
-      "pos": 7.83,
-      "neu": 81.44,
-      "neg": 10.73,
-      "count": 187
+      "pos": 7.45,
+      "neu": 81.77,
+      "neg": 10.78,
+      "count": 188
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 8.92,
-        "neu": 81.38,
-        "neg": 9.7,
+        "pos": 8.37,
+        "neu": 82.14,
+        "neg": 9.49,
         "count": 42
       },
       {
         "source": "Fox News",
-        "pos": 8.38,
-        "neu": 80.51,
-        "neg": 11.1,
+        "pos": 9.82,
+        "neu": 79.61,
+        "neg": 10.57,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 5.98,
-        "neu": 81.58,
-        "neg": 12.44,
+        "pos": 4.93,
+        "neu": 82.61,
+        "neg": 12.46,
         "count": 26
       },
       {
         "source": "NYT",
-        "pos": 8.26,
-        "neu": 83.89,
-        "neg": 7.86,
-        "count": 21
+        "pos": 6.37,
+        "neu": 83.62,
+        "neg": 10.01,
+        "count": 22
       },
       {
         "source": "WSJ",
@@ -4598,16 +4598,16 @@
       },
       {
         "source": "ABC News",
-        "pos": 9.89,
-        "neu": 77.2,
-        "neg": 12.91,
+        "pos": 8.32,
+        "neu": 79.7,
+        "neg": 11.98,
         "count": 20
       },
       {
         "source": "Washington Post",
-        "pos": 6.43,
-        "neu": 85.05,
-        "neg": 8.52,
+        "pos": 7.17,
+        "neu": 84.08,
+        "neg": 8.75,
         "count": 20
       },
       {
@@ -4635,127 +4635,116 @@
     "industryLeaderboard": {
       "rows": [
         {
-          "name": "Utilities",
-          "bias": -19.3,
-          "count": 2
-        },
-        {
           "name": "Materials",
           "bias": -18.1,
           "count": 1
         },
         {
+          "name": "Utilities",
+          "bias": -17,
+          "count": 1
+        },
+        {
           "name": "Communication",
-          "bias": -9.67,
+          "bias": -12.5,
+          "count": 2
+        },
+        {
+          "name": "Healthcare",
+          "bias": -7.87,
+          "count": 9
+        },
+        {
+          "name": "Technology",
+          "bias": -3.37,
+          "count": 149
+        },
+        {
+          "name": "Finance",
+          "bias": -1.79,
+          "count": 19
+        },
+        {
+          "name": "Real Estate",
+          "bias": 1.4,
+          "count": 4
+        },
+        {
+          "name": "Manufacturing",
+          "bias": 1.13,
           "count": 3
         },
         {
-          "name": "Real Estate",
-          "bias": 7.5,
-          "count": 2
-        },
-        {
-          "name": "Healthcare",
-          "bias": -7.38,
-          "count": 9
-        },
-        {
-          "name": "Manufacturing",
-          "bias": 2.9,
-          "count": 1
-        },
-        {
-          "name": "Technology",
-          "bias": -2.88,
-          "count": 149
-        },
-        {
-          "name": "Finance",
-          "bias": -2.41,
-          "count": 20
-        },
-        {
           "name": "Energy",
-          "bias": 1.47,
-          "count": 10
+          "bias": 0.25,
+          "count": 13
         }
       ],
-      "pos": [
-        {
-          "name": "Real Estate",
-          "bias": 7.5,
-          "count": 2
-        },
-        {
-          "name": "Manufacturing",
-          "bias": 2.9,
-          "count": 1
-        }
-      ],
+      "pos": [],
       "neu": [
         {
           "name": "Healthcare",
-          "bias": -7.38,
+          "bias": -7.87,
           "count": 9
         },
         {
           "name": "Technology",
-          "bias": -2.88,
+          "bias": -3.37,
           "count": 149
         },
         {
           "name": "Finance",
-          "bias": -2.41,
-          "count": 20
+          "bias": -1.79,
+          "count": 19
         }
       ],
       "neg": [
         {
-          "name": "Utilities",
-          "bias": -19.3,
-          "count": 2
-        },
-        {
           "name": "Materials",
           "bias": -18.1,
           "count": 1
         },
         {
+          "name": "Utilities",
+          "bias": -17,
+          "count": 1
+        },
+        {
           "name": "Communication",
-          "bias": -9.67,
-          "count": 3
+          "bias": -12.5,
+          "count": 2
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-17T21:22:20.393Z",
-          "pos": 8,
+          "label": "2026-12-18T02:47:33.817Z",
+          "pos": 3,
           "neu": 82,
-          "neg": 10,
-          "count": 12
+          "neg": 15,
+          "count": 7
         },
         {
-          "label": "2026-12-17T22:22:20.393Z",
+          "label": "2026-12-18T03:47:33.817Z",
+          "pos": 6,
+          "neu": 79,
+          "neg": 16,
+          "count": 4
+        },
+        {
+          "label": "2026-12-18T04:47:33.817Z",
+          "pos": 10,
+          "neu": 87,
+          "neg": 4,
+          "count": 4
+        },
+        {
+          "label": "2026-12-18T05:47:33.817Z",
           "pos": 7,
-          "neu": 83,
-          "neg": 11,
-          "count": 22
-        },
-        {
-          "label": "2026-12-17T23:22:20.393Z",
-          "pos": 8,
           "neu": 80,
-          "neg": 12,
-          "count": 21
-        },
-        {
-          "label": "2026-12-18T00:22:20.393Z",
-          "pos": 9,
-          "neu": 81,
-          "neg": 11,
-          "count": 21
+          "neg": 13,
+          "count": 7
         }
       ]
     }
@@ -5245,26 +5234,6 @@
         "category": "usa"
       },
       {
-        "title": "Kamala Harris calls current minimum wage 'poverty wages,' urges Democrats to champion $25 hourly pay",
-        "link": "https://www.foxnews.com/politics/kamala-harris-calls-current-minimum-wage-poverty-wages-urges-democrats-champion-25-hourly-pay",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Kamala Harris calls for a $25 federal minimum wage and scrapping the Senate filibuster as she weighs a 2028 White House run amid affordability concerns.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-17T22:57:16.000Z",
-        "sentiment": {
-          "posP": 8.9,
-          "negP": 10.8,
-          "neuP": 80.3,
-          "label": "neutral",
-          "confidence": 0.05
-        },
-        "category": "usa"
-      },
-      {
         "title": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
         "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html",
         "source": "NYT",
@@ -5285,7 +5254,27 @@
         "category": "usa"
       },
       {
-        "title": "Congress Overrides Trump’s Veto of Epstein Bill",
+        "title": "Dan Bishop, Who Led Trump’s Election Fraud Inquiry, Resigns",
+        "link": "https://www.nytimes.com/2026/12/17/us/dan-bishop-resigns-election-investigation-trump.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The reason remained unclear, but Senator Thom Tillis of North Carolina told one news outlet that Dan Bishop had “refused to move forward with a matter he felt was not justified.”",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-17T22:25:41.000Z",
+        "sentiment": {
+          "posP": 2.8,
+          "negP": 13.3,
+          "neuP": 83.9,
+          "label": "negative",
+          "confidence": 0.53
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Epstein Files Bill Becomes Law After Congress Overrides Trump’s Veto",
         "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-trump-veto-congress-override.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
@@ -5296,31 +5285,131 @@
         "imageUrl": "",
         "publishedAt": "2026-12-17T21:51:58.000Z",
         "sentiment": {
-          "posP": 7.2,
+          "posP": 6.6,
           "negP": 0,
-          "neuP": 92.8,
+          "neuP": 93.4,
           "label": "positive",
           "confidence": 0.4
         },
         "category": "usa"
       },
       {
-        "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
-        "link": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
+        "title": "Conservatives at Turning Point Gathering Say They are Disappointed with Trump",
+        "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.",
+        "description": "The first day of the annual convention was supposed to focus on uniting Republicans, but it unfolded as President Trump fought with his own party over the Epstein files.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-17T17:33:46.000Z",
+        "publishedAt": "2026-12-18T04:44:29.000Z",
+        "sentiment": {
+          "posP": 7.8,
+          "negP": 11,
+          "neuP": 81.2,
+          "label": "neutral",
+          "confidence": 0.12
+        },
+        "category": "usa"
+      },
+      {
+        "title": "3 killed in latest U.S. strike on alleged drug boat in Caribbean",
+        "link": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-caribbean/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The attack brings the death toll in the U.S. military's drug boat strikes in Latin America to more than 250 people since the Trump administration began targeting those it calls \"narco-terrorists\" in September 2025.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-18T04:38:45.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 17,
-          "neuP": 83,
+          "negP": 27.9,
+          "neuP": 72.1,
           "label": "negative",
-          "confidence": 0.63
+          "confidence": 0.94
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Suit accuses Trump admin. of trying to \"ram through\" D.C. golf course",
+        "link": "https://www.cbsnews.com/news/lawsuit-trump-admin-ram-through-dc-golf-course-new-years-eve/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The city of Washington, D.C., is suing to block the federal government from greenlighting a slate of projects championed by President Trump at a New Year's Eve meeting.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-18T03:40:07.000Z",
+        "sentiment": {
+          "posP": 5,
+          "negP": 17,
+          "neuP": 78,
+          "label": "negative",
+          "confidence": 0.64
+        },
+        "category": "usa"
+      },
+      {
+        "title": "House and Senate override Trump's veto of bill to release more Epstein files",
+        "link": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The Republican-led House and Senate rebuked President Trump, voting to override his veto of legislation that would compel the release of more files on Jeffrey Epstein.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-18T01:38:41.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 0,
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
+        },
+        "category": "usa"
+      },
+      {
+        "title": "A look back at the biggest environmental news of 2026",
+        "link": "https://www.cbsnews.com/video/a-look-back-at-the-biggest-environmental-news-of-2026/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "From deadly mudslides in Nepal to President Trump's deregulation efforts, 2026 brought major environmental news. Tracy Wholf, an environmental policy expert, joins \"The Daily Report\" to discuss.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-18T01:29:27.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 0,
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Report claims Nvidia scandal was \"years in the making,\" couldn't have happened without Trump",
+        "link": "https://www.cbsnews.com/video/report-claims-nvidia-scandal-was-years-in-the-making-couldnt-have-happened-without-trump/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "A new report from Wired sheds light on Nvidia's effort to court the Trump administration over the years and how it played into the company's current scandal. Paresh Dave, a senior writer at Wired, joins \"The Daily Report.\"",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-18T01:24:51.000Z",
+        "sentiment": {
+          "posP": 4.3,
+          "negP": 10.5,
+          "neuP": 85.2,
+          "label": "negative",
+          "confidence": 0.53
         },
         "category": "usa"
       },
@@ -5365,106 +5454,6 @@
         "category": "usa"
       },
       {
-        "title": "Trump says Lutnick \"defended himself very well\" in Senate hearing on AI chip exports",
-        "link": "https://www.cbsnews.com/video/trump-says-lutnick-defended-himself-very-well-in-senate-hearing-on-ai-chip-exports/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Trump expressed support for Secretary of Commerce Howard Lutnick after he faced a Senate grilling over his handling of AI chip exports on Thursday. CBS News' Nikole Killion and Olivia Rinaldi report.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-18T00:37:34.000Z",
-        "sentiment": {
-          "posP": 10.4,
-          "negP": 0,
-          "neuP": 89.6,
-          "label": "positive",
-          "confidence": 0.62
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Lutnick struggles to answer why Commerce Department did not ban Megaspeed from buying chips earlier",
-        "link": "https://www.cbsnews.com/video/lutnick-struggles-to-answer-why-commerce-department-did-not-ban-megaspeed-from-buying-chips-earlier/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Trump’s Commerce Secretary Howard Lutnick was in the Senate hot seat on Thursday, deflecting blame for how Nvidia got hold of high-tech Nvidia AI chips. Weijia Jiang has more.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-18T00:35:40.000Z",
-        "sentiment": {
-          "posP": 5.9,
-          "negP": 9.8,
-          "neuP": 84.3,
-          "label": "negative",
-          "confidence": 0.24
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Republican-controlled Congress rejects Trump's veto on Epstein files release",
-        "link": "https://www.cbsnews.com/video/republican-controlled-congress-rejects-trumps-veto-epstein-files-release/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Congress' veto override on Thursday was the strongest rebuke of President Trump ever by members of his own party on the Epstein files bill. Ed O'Keefe has more details.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-18T00:29:20.000Z",
-        "sentiment": {
-          "posP": 12.8,
-          "negP": 7.3,
-          "neuP": 79.9,
-          "label": "positive",
-          "confidence": 0.34
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump pollster finds reinstating ACA subsidies could be a winning move for GOP, Axios reports",
-        "link": "https://www.cbsnews.com/video/trump-pollster-finds-reinstating-aca-subsidies-could-be-a-winning-move-for-gop-axios-reports/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "A new survey from President Trump's longtime pollster, Tony Fabrizio, shows the GOP would gain support if the government reinstated enhanced Affordable Care Act subsidies, according to a new report from Axios. Axios White House reporter and CBS News contributor Marc Caputo joins \"The Takeout\" to discuss.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-18T00:10:00.000Z",
-        "sentiment": {
-          "posP": 18.8,
-          "negP": 0,
-          "neuP": 81.2,
-          "label": "positive",
-          "confidence": 0.91
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Epstein survivor reacts to Congress' override of Trump veto on Epstein files bill",
-        "link": "https://www.cbsnews.com/video/epstein-survivor-reacts-to-trump-veto-of-epstein-files-bill-congress-override-of-veto/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Dani Bensky, an Jeffrey Epstein survivor, joins \"The Takeout\" to discuss President Trump's veto of the latest Epstein files bill and Congress' subsequent override of the veto.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-17T23:53:16.000Z",
-        "sentiment": {
-          "posP": 11.6,
-          "negP": 0,
-          "neuP": 88.4,
-          "label": "positive",
-          "confidence": 0.61
-        },
-        "category": "usa"
-      },
-      {
         "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
         "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
         "source": "CNBC",
@@ -5486,46 +5475,39 @@
       }
     ],
     "sentiment": {
-      "pos": 6.01,
-      "neu": 88.11,
-      "neg": 5.88,
-      "count": 43
+      "pos": 4.9,
+      "neu": 87.8,
+      "neg": 7.31,
+      "count": 46
     },
     "sourceLeaderboard": [
       {
         "source": "Washington Post",
-        "pos": 3.56,
-        "neu": 90.55,
-        "neg": 5.89,
+        "pos": 4.91,
+        "neu": 88.78,
+        "neg": 6.31,
         "count": 11
       },
       {
         "source": "CBS News",
-        "pos": 9.19,
-        "neu": 86.4,
-        "neg": 4.41,
+        "pos": 2.91,
+        "neu": 87.89,
+        "neg": 9.2,
         "count": 8
       },
       {
         "source": "NBC News",
-        "pos": 9.45,
-        "neu": 88.43,
-        "neg": 2.12,
-        "count": 6
+        "pos": 8.29,
+        "neu": 88.21,
+        "neg": 3.5,
+        "count": 7
       },
       {
         "source": "NYT",
-        "pos": 5.2,
-        "neu": 87.88,
-        "neg": 6.92,
-        "count": 5
-      },
-      {
-        "source": "Fox News",
-        "pos": 6.65,
-        "neu": 87.13,
-        "neg": 6.22,
-        "count": 4
+        "pos": 6,
+        "neu": 87.02,
+        "neg": 6.98,
+        "count": 6
       },
       {
         "source": "WSJ",
@@ -5542,33 +5524,47 @@
         "count": 3
       },
       {
+        "source": "Fox News",
+        "pos": 5.9,
+        "neu": 89.4,
+        "neg": 4.7,
+        "count": 3
+      },
+      {
         "source": "Bloomberg",
         "pos": 3,
         "neu": 88,
         "neg": 9,
+        "count": 2
+      },
+      {
+        "source": "ABC News",
+        "pos": 0,
+        "neu": 83.95,
+        "neg": 16.05,
         "count": 2
       }
     ],
     "topicSentiment": [
       {
         "topic": "Policy",
-        "pos": 4.36,
-        "neu": 92.13,
-        "neg": 3.51,
-        "count": 17
+        "pos": 2.86,
+        "neu": 91.29,
+        "neg": 5.86,
+        "count": 23
       },
       {
         "topic": "Campaign / Politics",
-        "pos": 6.14,
-        "neu": 86.35,
-        "neg": 7.51,
-        "count": 14
+        "pos": 5.74,
+        "neu": 84.49,
+        "neg": 9.77,
+        "count": 12
       },
       {
         "topic": "Foreign Policy",
-        "pos": 3.7,
-        "neu": 84.88,
-        "neg": 11.42,
+        "pos": 4.26,
+        "neu": 85.06,
+        "neg": 10.68,
         "count": 5
       },
       {
@@ -5580,10 +5576,10 @@
       },
       {
         "topic": "Public Statements",
-        "pos": 6.37,
-        "neu": 88.93,
-        "neg": 4.7,
-        "count": 3
+        "pos": 4.35,
+        "neu": 88.6,
+        "neg": 7.05,
+        "count": 2
       },
       {
         "topic": "Legal",
@@ -5617,28 +5613,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-17T21:22:20.396Z",
+        "label": "2026-12-18T02:47:33.818Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-17T22:22:20.396Z",
+        "label": "2026-12-18T03:47:33.818Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-17T23:22:20.396Z",
+        "label": "2026-12-18T04:47:33.818Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-18T00:22:20.396Z",
+        "label": "2026-12-18T05:47:33.818Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5647,28 +5643,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-17T21:22:20.396Z",
+        "label": "2026-12-18T02:47:33.818Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-17T22:22:20.396Z",
+        "label": "2026-12-18T03:47:33.818Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-17T23:22:20.396Z",
+        "label": "2026-12-18T04:47:33.818Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-18T00:22:20.396Z",
+        "label": "2026-12-18T05:47:33.818Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5748,7 +5744,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-18T01:22:20.397Z",
+    "generatedAt": "2026-12-18T06:47:33.819Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5869,8 +5865,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 187,
-      "potusArticles": 43,
+      "usaArticles": 188,
+      "potusArticles": 46,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
