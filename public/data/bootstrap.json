@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T22:11:15.273Z",
+  "generatedAt": "2026-12-19T01:23:02.094Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 190,
-    "potusArticles": 38
+    "usaArticles": 189,
+    "potusArticles": 50
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-18T18:11:15.274Z",
+          "label": "2026-12-18T21:23:02.094Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-18T19:11:15.274Z",
+          "label": "2026-12-18T22:23:02.094Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-18T20:11:15.274Z",
+          "label": "2026-12-18T23:23:02.094Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-18T21:11:15.274Z",
+          "label": "2026-12-19T00:23:02.094Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-18T18:11:15.274Z",
+          "label": "2026-12-18T21:23:02.094Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-18T19:11:15.274Z",
+          "label": "2026-12-18T22:23:02.094Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-18T20:11:15.274Z",
+          "label": "2026-12-18T23:23:02.094Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-18T21:11:15.274Z",
+          "label": "2026-12-19T00:23:02.094Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,39 +4555,39 @@
       }
     ],
     "sentiment": {
-      "pos": 7.32,
-      "neu": 81.41,
-      "neg": 11.27,
-      "count": 190
+      "pos": 7.56,
+      "neu": 80.58,
+      "neg": 11.86,
+      "count": 189
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 9.3,
-        "neu": 82.33,
-        "neg": 8.37,
+        "pos": 9.22,
+        "neu": 80.75,
+        "neg": 10.03,
         "count": 43
       },
       {
         "source": "Fox News",
-        "pos": 7.55,
-        "neu": 79.82,
-        "neg": 12.63,
+        "pos": 10.7,
+        "neu": 75.7,
+        "neg": 13.61,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 4.54,
-        "neu": 79.92,
-        "neg": 15.54,
-        "count": 25
+        "pos": 4.6,
+        "neu": 79.77,
+        "neg": 15.63,
+        "count": 26
       },
       {
         "source": "NYT",
-        "pos": 7.17,
-        "neu": 82.27,
-        "neg": 10.56,
-        "count": 24
+        "pos": 5.53,
+        "neu": 81.77,
+        "neg": 12.7,
+        "count": 23
       },
       {
         "source": "WSJ",
@@ -4597,18 +4597,18 @@
         "count": 20
       },
       {
-        "source": "ABC News",
-        "pos": 6.19,
-        "neu": 80.1,
-        "neg": 13.72,
+        "source": "Washington Post",
+        "pos": 7.03,
+        "neu": 85,
+        "neg": 7.97,
         "count": 20
       },
       {
-        "source": "Washington Post",
-        "pos": 8.51,
-        "neu": 84.34,
-        "neg": 7.14,
-        "count": 20
+        "source": "ABC News",
+        "pos": 7.94,
+        "neu": 81.28,
+        "neg": 10.78,
+        "count": 19
       },
       {
         "source": "NPR",
@@ -4635,9 +4635,14 @@
     "industryLeaderboard": {
       "rows": [
         {
+          "name": "Healthcare",
+          "bias": -13.96,
+          "count": 15
+        },
+        {
           "name": "Communication",
-          "bias": -14,
-          "count": 1
+          "bias": -13.85,
+          "count": 2
         },
         {
           "name": "Materials",
@@ -4645,14 +4650,24 @@
           "count": 1
         },
         {
-          "name": "Healthcare",
-          "bias": -11.03,
-          "count": 20
+          "name": "Utilities",
+          "bias": -8.5,
+          "count": 2
         },
         {
-          "name": "Utilities",
-          "bias": -4.43,
-          "count": 3
+          "name": "Energy",
+          "bias": -4.95,
+          "count": 11
+        },
+        {
+          "name": "Finance",
+          "bias": -4.95,
+          "count": 19
+        },
+        {
+          "name": "Technology",
+          "bias": -4.58,
+          "count": 148
         },
         {
           "name": "Manufacturing",
@@ -4663,21 +4678,6 @@
           "name": "Real Estate",
           "bias": 4.15,
           "count": 2
-        },
-        {
-          "name": "Finance",
-          "bias": -3.54,
-          "count": 16
-        },
-        {
-          "name": "Technology",
-          "bias": -3.24,
-          "count": 145
-        },
-        {
-          "name": "Energy",
-          "bias": -2.57,
-          "count": 10
         }
       ],
       "pos": [
@@ -4699,68 +4699,68 @@
       ],
       "neu": [
         {
+          "name": "Energy",
+          "bias": -4.95,
+          "count": 11
+        },
+        {
           "name": "Finance",
-          "bias": -3.54,
-          "count": 16
+          "bias": -4.95,
+          "count": 19
         },
         {
           "name": "Technology",
-          "bias": -3.24,
-          "count": 145
-        },
-        {
-          "name": "Energy",
-          "bias": -2.57,
-          "count": 10
+          "bias": -4.58,
+          "count": 148
         }
       ],
       "neg": [
         {
-          "name": "Communication",
-          "bias": -14,
-          "count": 1
+          "name": "Healthcare",
+          "bias": -13.96,
+          "count": 15
         },
         {
-          "name": "Healthcare",
-          "bias": -11.03,
-          "count": 20
+          "name": "Communication",
+          "bias": -13.85,
+          "count": 2
         },
         {
           "name": "Utilities",
-          "bias": -4.43,
-          "count": 3
+          "bias": -8.5,
+          "count": 2
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-18T18:11:15.275Z",
+          "label": "2026-12-18T21:23:02.095Z",
           "pos": 5,
-          "neu": 82,
-          "neg": 13,
-          "count": 6
+          "neu": 85,
+          "neg": 10,
+          "count": 17
         },
         {
-          "label": "2026-12-18T19:11:15.275Z",
-          "pos": 7,
-          "neu": 82,
+          "label": "2026-12-18T22:23:02.095Z",
+          "pos": 8,
+          "neu": 81,
           "neg": 11,
-          "count": 20
+          "count": 23
         },
         {
-          "label": "2026-12-18T20:11:15.275Z",
-          "pos": 6,
-          "neu": 87,
-          "neg": 7,
-          "count": 25
-        },
-        {
-          "label": "2026-12-18T21:11:15.275Z",
+          "label": "2026-12-18T23:23:02.095Z",
           "pos": 5,
-          "neu": 80,
-          "neg": 15,
-          "count": 30
+          "neu": 81,
+          "neg": 14,
+          "count": 21
+        },
+        {
+          "label": "2026-12-19T00:23:02.095Z",
+          "pos": 7,
+          "neu": 74,
+          "neg": 19,
+          "count": 21
         }
       ]
     }
@@ -4968,42 +4968,42 @@
         "category": "world"
       },
       {
-        "title": "Cory Booker's 'through the night' Senate speech fizzles out after 2 hours, delaying farm bill he supports",
-        "link": "https://www.foxnews.com/us/cory-booker-through-night-senate-speech-fizzles-2-hours-delaying-farm-bill-supports",
+        "title": "An audience of one: How Lutnick's Senate testimony played with President Trump",
+        "link": "https://www.foxnews.com/politics/audience-one-how-lutnicks-senate-testimony-played-president-trump",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Cory Booker vowed to speak all night against Trump's judicial nominees, but his Senate floor protest ended before midnight, delaying the farm bill vote.",
+        "description": "Commerce Secretary Howard Lutnick said \"fake news\" eight times as senators grilled him on Nvidia chips reaching China's military and possible indictments.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-18T19:39:19.000Z",
+        "publishedAt": "2026-12-18T23:07:46.000Z",
         "sentiment": {
-          "posP": 4.1,
-          "negP": 5.9,
-          "neuP": 90,
+          "posP": 11,
+          "negP": 8.1,
+          "neuP": 80.9,
           "label": "neutral",
-          "confidence": 0.19
+          "confidence": 0.03
         },
         "category": "usa"
       },
       {
-        "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-        "link": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "EXCLUSIVE: Melania Trump earns rare New York Times praise as top advisor details how she’s redefining her role",
+        "link": "https://www.foxnews.com/media/exclusive-melania-trump-earns-rare-new-york-times-praise-top-advisor-details-how-shes-redefining-her-role",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
+        "description": "First lady Melania Trump earns rare praise from The New York Times for brokering a Ukraine ceasefire, with Marc Beckman saying legacy media must \"tell the truth.\"",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-18T20:11:03.000Z",
+        "publishedAt": "2026-12-18T22:54:43.000Z",
         "sentiment": {
-          "posP": 0,
+          "posP": 21.9,
           "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
+          "neuP": 78.1,
+          "label": "positive",
+          "confidence": 0.88
         },
         "category": "usa"
       }
@@ -5210,22 +5210,82 @@
         "category": "world"
       },
       {
-        "title": "Cory Booker's 'through the night' Senate speech fizzles out after 2 hours, delaying farm bill he supports",
-        "link": "https://www.foxnews.com/us/cory-booker-through-night-senate-speech-fizzles-2-hours-delaying-farm-bill-supports",
+        "title": "An audience of one: How Lutnick's Senate testimony played with President Trump",
+        "link": "https://www.foxnews.com/politics/audience-one-how-lutnicks-senate-testimony-played-president-trump",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Cory Booker vowed to speak all night against Trump's judicial nominees, but his Senate floor protest ended before midnight, delaying the farm bill vote.",
+        "description": "Commerce Secretary Howard Lutnick said \"fake news\" eight times as senators grilled him on Nvidia chips reaching China's military and possible indictments.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-18T19:39:19.000Z",
+        "publishedAt": "2026-12-18T23:07:46.000Z",
         "sentiment": {
-          "posP": 4.1,
-          "negP": 5.9,
-          "neuP": 90,
+          "posP": 11,
+          "negP": 8.1,
+          "neuP": 80.9,
           "label": "neutral",
-          "confidence": 0.19
+          "confidence": 0.03
+        },
+        "category": "usa"
+      },
+      {
+        "title": "EXCLUSIVE: Melania Trump earns rare New York Times praise as top advisor details how she’s redefining her role",
+        "link": "https://www.foxnews.com/media/exclusive-melania-trump-earns-rare-new-york-times-praise-top-advisor-details-how-shes-redefining-her-role",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "First lady Melania Trump earns rare praise from The New York Times for brokering a Ukraine ceasefire, with Marc Beckman saying legacy media must \"tell the truth.\"",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-18T22:54:43.000Z",
+        "sentiment": {
+          "posP": 21.9,
+          "negP": 0,
+          "neuP": 78.1,
+          "label": "positive",
+          "confidence": 0.88
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
+        "link": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "New accounts of the Nvidia chief’s campaign against export controls during the Biden administration show how aggressive he has been in pushing back on national security concerns about chip sales abroad.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-18T23:41:05.000Z",
+        "sentiment": {
+          "posP": 5.5,
+          "negP": 3.6,
+          "neuP": 90.9,
+          "label": "positive",
+          "confidence": 0.2
+        },
+        "category": "usa"
+      },
+      {
+        "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+        "link": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-18T23:48:00.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 21.9,
+          "neuP": 78.1,
+          "label": "negative",
+          "confidence": 0.81
         },
         "category": "usa"
       },
@@ -5270,6 +5330,26 @@
         "category": "usa"
       },
       {
+        "title": "Democrats’ First 100-Hour To-Do List: Medicaid, Iran and Tariffs",
+        "link": "https://www.nytimes.com/2026/12/18/us/politics/democrats-congress-agenda.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Representative Hakeem Jeffries, the incoming speaker, said his party’s first three bills will roll back Medicaid cuts, repeal President Trump’s tariffs and direct him to end the war.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-19T00:01:43.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 14.8,
+          "neuP": 85.2,
+          "label": "negative",
+          "confidence": 0.73
+        },
+        "category": "usa"
+      },
+      {
         "title": "Warning of ‘Revolution,’ Vance Tests Populist Themes With an Eye on 2028",
         "link": "https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html",
         "source": "NYT",
@@ -5290,22 +5370,42 @@
         "category": "usa"
       },
       {
-        "title": "Democrats’ First 100-Hour To-Do List: Medicaid, Iran and Tariffs",
-        "link": "https://www.nytimes.com/2026/12/18/us/politics/democrats-congress-agenda.html",
+        "title": "Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’",
+        "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Representative Hakeem Jeffries, the incoming speaker, said his party’s first three bills will roll back Medicaid cuts, repeal President Trump’s tariffs and direct him to end the war.",
+        "description": "During a meeting with South Korea’s president, Mr. Trump threatened to remove U.S. troops if the South did not spend more on its defense.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-18T21:37:43.000Z",
+        "publishedAt": "2026-12-19T01:19:59.000Z",
+        "sentiment": {
+          "posP": 4.5,
+          "negP": 7.7,
+          "neuP": 87.8,
+          "label": "negative",
+          "confidence": 0.3
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
+        "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The State Department is pushing through the offensive weapons sales over Democrats’ objections, leaving Congress little time to intervene before the new session begins.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-19T00:58:50.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 14.8,
-          "neuP": 85.2,
+          "negP": 14.4,
+          "neuP": 85.6,
           "label": "negative",
-          "confidence": 0.73
+          "confidence": 0.71
         },
         "category": "usa"
       },
@@ -5330,200 +5430,100 @@
         "category": "usa"
       },
       {
-        "title": "First lawsuits filed seeking more Epstein records under new law",
-        "link": "https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/",
+        "title": "Trump tries to settle spat between Lutnick, Bessent over Nvidia scandal",
+        "link": "https://www.cbsnews.com/video/trump-tries-to-settle-spat-between-lutnick-bessent-over-nvidia-scandal/",
         "source": "CBS News",
         "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "At least three lawsuits invoking the Epstein Files Transparency Act II have been filed in the wake of House and Senate votes overriding President Trump's veto of the law.",
+        "description": "President Trump appeared to take on the role of mediator-in-chief Friday as he tried to settle a public spat over the Nvidia scandal between Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick. Weijia Jiang reports.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-18T20:48:00.000Z",
+        "publishedAt": "2026-12-19T01:06:18.000Z",
+        "sentiment": {
+          "posP": 3.6,
+          "negP": 11.5,
+          "neuP": 84.9,
+          "label": "negative",
+          "confidence": 0.61
+        },
+        "category": "usa"
+      },
+      {
+        "title": "24-year-old intern on his capture of viral Trump photo",
+        "link": "https://www.cbsnews.com/video/24-year-old-intern-captures-viral-photo-of-trump/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "A Getty Images intern captured an incredible, zoomed in close-up of President Trump where you can see members of the press corps reflected in his eye. Finn Gomez joins CBS News to discuss his shot.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-19T00:19:45.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 8,
-          "neuP": 92,
-          "label": "negative",
-          "confidence": 0.3
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Mike Johnson says he doubts there's a smoking gun in Epstein files",
-        "link": "https://www.cbsnews.com/news/house-speaker-mike-johnson-epstein-files-vote-interview/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "In an interview with CBS News' Bob Costa, House Speaker Mike Johnson also said Trump isn't upset with House Republicans, who voted to override his veto of the bill to release the remaining Epstein files.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-18T20:12:00.000Z",
-        "sentiment": {
-          "posP": 4.4,
-          "negP": 9.2,
-          "neuP": 86.4,
-          "label": "negative",
-          "confidence": 0.34
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Suit accuses Trump admin. of trying to \"ram through\" D.C. golf course",
-        "link": "https://www.cbsnews.com/news/lawsuit-trump-admin-ram-through-dc-golf-course-new-years-eve/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The city of Washington, D.C., is suing to block the federal government from greenlighting a slate of projects championed by President Trump at a New Year's Eve meeting.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-18T19:51:37.000Z",
-        "sentiment": {
-          "posP": 5,
-          "negP": 17,
-          "neuP": 78,
-          "label": "negative",
-          "confidence": 0.64
-        },
-        "category": "usa"
-      },
-      {
-        "title": "The Trump administration can’t escape Nvidia: From the Politics Desk",
-        "link": "https://www.nbcnews.com/politics/politics-news/trump-administration-cant-escape-nvidia-politics-desk-rcna615403",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Welcome to From the Politics Desk, a daily newsletter that brings you the NBC News Politics team’s latest reporting and analysis from the White House, Capitol Hill and the campaign trail.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-18T22:00:00.000Z",
-        "sentiment": {
-          "posP": 11,
           "negP": 0,
-          "neuP": 89,
-          "label": "positive",
-          "confidence": 0.57
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
         },
         "category": "usa"
       },
       {
-        "title": "Focus groups: Voters explain Democratic wins in South Carolina and Kansas — and what they want next",
-        "link": "https://www.nbcnews.com/politics/2026-election/focus-groups-voters-explain-democratic-wins-south-carolina-kansas-want-rcna614917",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
+        "title": "Judge says Trump effort to hold ICE detainees at Guantanamo Bay is illegal",
+        "link": "https://www.cbsnews.com/video/judge-says-trump-effort-to-hold-ice-detainees-at-guantanamo-bay-is-illegal/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Deep frustration with President Donald Trump and the direction of the country united two disparate groups of midterm voters behind Democrats last month.",
+        "description": "A federal judge has ruled that President Trump's plan to hold people who were detained on immigration charges at Guantanamo Bay is illegal. The administration has been converting the infamous naval base in Cuba into a holding site for people picked up by ICE. CBS News' Camilo Montoya-Galvez has more.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-18T21:00:00.000Z",
-        "sentiment": {
-          "posP": 17,
-          "negP": 6.8,
-          "neuP": 76.2,
-          "label": "positive",
-          "confidence": 0.57
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Gov. Wes Moore opts Maryland out of federal education tax credit",
-        "link": "https://www.nbcnews.com/politics/politics-news/gov-wes-moore-opts-maryland-federal-education-tax-credit-rcna615391",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Maryland Gov. Wes Moore on Friday became the latest Democratic governor to opt his state out of a federal scholarship program created by President Donald Trump.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-18T19:33:31.000Z",
-        "sentiment": {
-          "posP": 11.9,
-          "negP": 0,
-          "neuP": 88.1,
-          "label": "positive",
-          "confidence": 0.56
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Senate passes farm bill that delays some SNAP cuts, sending measure to Trump",
-        "link": "https://www.nbcnews.com/politics/congress/senate-passes-farm-bill-delays-snap-cuts-sending-measure-trump-rcna614507",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The Senate voted 88-9 Friday to pass a sweeping farm bill setting agriculture and food assistance policy for the next five years, sending the measure to President Donald Trump to become law.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-18T15:48:34.000Z",
+        "publishedAt": "2026-12-19T00:08:39.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 4.9,
-          "neuP": 95.1,
+          "negP": 17.4,
+          "neuP": 82.6,
           "label": "negative",
-          "confidence": 0.3
-        },
-        "category": "usa"
-      },
-      {
-        "title": "DC sues to block 'unprecedented' New Year's Eve vote on Trump development projects",
-        "link": "https://abcnews.com/Politics/dc-sues-block-trumps-minute-push-reshape-nations/story?id=139026733",
-        "source": "ABC News",
-        "sourceDomain": "abcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The District of Columbia has filed a lawsuit seeking to block a scheduled New Year’s Eve vote on some of the Trump administration’s proposed D.C development projects.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-18T19:47:47.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 18,
-          "neuP": 82,
-          "label": "negative",
-          "confidence": 0.77
+          "confidence": 0.9
         },
         "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 5.24,
-      "neu": 86.78,
-      "neg": 7.98,
-      "count": 38
+      "pos": 5.54,
+      "neu": 86.23,
+      "neg": 8.23,
+      "count": 50
     },
     "sourceLeaderboard": [
       {
-        "source": "Washington Post",
-        "pos": 4.93,
-        "neu": 87.63,
-        "neg": 7.45,
-        "count": 8
+        "source": "NYT",
+        "pos": 4.29,
+        "neu": 87.02,
+        "neg": 8.69,
+        "count": 11
       },
       {
-        "source": "NYT",
-        "pos": 5.31,
-        "neu": 87.83,
-        "neg": 6.86,
-        "count": 7
+        "source": "Washington Post",
+        "pos": 4.82,
+        "neu": 86.93,
+        "neg": 8.25,
+        "count": 11
       },
       {
         "source": "NBC News",
-        "pos": 8.51,
-        "neu": 85.31,
-        "neg": 6.17,
-        "count": 7
+        "pos": 9.4,
+        "neu": 84.79,
+        "neg": 5.81,
+        "count": 9
       },
       {
         "source": "CBS News",
-        "pos": 3.35,
-        "neu": 84.6,
-        "neg": 12.05,
-        "count": 4
+        "pos": 2.78,
+        "neu": 87.58,
+        "neg": 9.64,
+        "count": 5
       },
       {
         "source": "WSJ",
@@ -5541,10 +5541,10 @@
       },
       {
         "source": "Fox News",
-        "pos": 6.55,
-        "neu": 90.5,
-        "neg": 2.95,
-        "count": 2
+        "pos": 13.97,
+        "neu": 83.33,
+        "neg": 2.7,
+        "count": 3
       },
       {
         "source": "Bloomberg",
@@ -5552,29 +5552,36 @@
         "neu": 88,
         "neg": 9,
         "count": 2
+      },
+      {
+        "source": "ABC News",
+        "pos": 0,
+        "neu": 81.95,
+        "neg": 18.05,
+        "count": 2
       }
     ],
     "topicSentiment": [
       {
         "topic": "Policy",
-        "pos": 2.82,
-        "neu": 90.63,
-        "neg": 6.55,
-        "count": 14
+        "pos": 4.09,
+        "neu": 87.49,
+        "neg": 8.42,
+        "count": 19
       },
       {
         "topic": "Campaign / Politics",
-        "pos": 7.39,
-        "neu": 83.46,
-        "neg": 9.15,
-        "count": 14
+        "pos": 5.72,
+        "neu": 85.15,
+        "neg": 9.13,
+        "count": 18
       },
       {
         "topic": "Foreign Policy",
-        "pos": 4.63,
-        "neu": 85.35,
-        "neg": 10.03,
-        "count": 4
+        "pos": 8.08,
+        "neu": 83.9,
+        "neg": 8.02,
+        "count": 5
       },
       {
         "topic": "Economy",
@@ -5585,10 +5592,17 @@
       },
       {
         "topic": "Legal",
+        "pos": 6.03,
+        "neu": 83.67,
+        "neg": 10.3,
+        "count": 3
+      },
+      {
+        "topic": "Public Statements",
         "pos": 0,
-        "neu": 86.45,
-        "neg": 13.55,
-        "count": 2
+        "neu": 100,
+        "neg": 0,
+        "count": 1
       }
     ]
   },
@@ -5615,28 +5629,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-18T18:11:15.278Z",
+        "label": "2026-12-18T21:23:02.097Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-18T19:11:15.278Z",
+        "label": "2026-12-18T22:23:02.097Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-18T20:11:15.278Z",
+        "label": "2026-12-18T23:23:02.097Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-18T21:11:15.278Z",
+        "label": "2026-12-19T00:23:02.097Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5645,28 +5659,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-18T18:11:15.278Z",
+        "label": "2026-12-18T21:23:02.097Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-18T19:11:15.278Z",
+        "label": "2026-12-18T22:23:02.097Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-18T20:11:15.278Z",
+        "label": "2026-12-18T23:23:02.097Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-18T21:11:15.278Z",
+        "label": "2026-12-19T00:23:02.097Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5746,7 +5760,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-18T22:11:15.278Z",
+    "generatedAt": "2026-12-19T01:23:02.097Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5867,8 +5881,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 190,
-      "potusArticles": 38,
+      "usaArticles": 189,
+      "potusArticles": 50,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
