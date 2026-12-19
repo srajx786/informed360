@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-19T01:23:02.094Z",
+  "generatedAt": "2026-12-19T06:52:58.818Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 189,
-    "potusArticles": 50
+    "usaArticles": 184,
+    "potusArticles": 52
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-18T21:23:02.094Z",
+          "label": "2026-12-19T02:52:58.819Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-18T22:23:02.094Z",
+          "label": "2026-12-19T03:52:58.819Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-18T23:23:02.094Z",
+          "label": "2026-12-19T04:52:58.819Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-19T00:23:02.094Z",
+          "label": "2026-12-19T05:52:58.819Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-18T21:23:02.094Z",
+          "label": "2026-12-19T02:52:58.819Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-18T22:23:02.094Z",
+          "label": "2026-12-19T03:52:58.819Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-18T23:23:02.094Z",
+          "label": "2026-12-19T04:52:58.819Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-19T00:23:02.094Z",
+          "label": "2026-12-19T05:52:58.819Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,45 +4555,45 @@
       }
     ],
     "sentiment": {
-      "pos": 7.56,
-      "neu": 80.58,
-      "neg": 11.86,
-      "count": 189
+      "pos": 7.14,
+      "neu": 81.32,
+      "neg": 11.54,
+      "count": 184
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 9.22,
-        "neu": 80.75,
-        "neg": 10.03,
-        "count": 43
+        "pos": 8.4,
+        "neu": 81.59,
+        "neg": 10,
+        "count": 41
       },
       {
         "source": "Fox News",
-        "pos": 10.7,
-        "neu": 75.7,
-        "neg": 13.61,
+        "pos": 9.63,
+        "neu": 76.32,
+        "neg": 14.06,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 4.6,
-        "neu": 79.77,
-        "neg": 15.63,
+        "pos": 5.39,
+        "neu": 82.16,
+        "neg": 12.45,
         "count": 26
-      },
-      {
-        "source": "NYT",
-        "pos": 5.53,
-        "neu": 81.77,
-        "neg": 12.7,
-        "count": 23
       },
       {
         "source": "WSJ",
         "pos": 6.33,
         "neu": 79.08,
         "neg": 14.6,
+        "count": 20
+      },
+      {
+        "source": "NYT",
+        "pos": 4.24,
+        "neu": 81.49,
+        "neg": 14.27,
         "count": 20
       },
       {
@@ -4605,9 +4605,9 @@
       },
       {
         "source": "ABC News",
-        "pos": 7.94,
-        "neu": 81.28,
-        "neg": 10.78,
+        "pos": 7.25,
+        "neu": 83.02,
+        "neg": 9.73,
         "count": 19
       },
       {
@@ -4635,14 +4635,14 @@
     "industryLeaderboard": {
       "rows": [
         {
-          "name": "Healthcare",
-          "bias": -13.96,
-          "count": 15
+          "name": "Utilities",
+          "bias": -17,
+          "count": 1
         },
         {
           "name": "Communication",
-          "bias": -13.85,
-          "count": 2
+          "bias": -14,
+          "count": 1
         },
         {
           "name": "Materials",
@@ -4650,34 +4650,34 @@
           "count": 1
         },
         {
-          "name": "Utilities",
-          "bias": -8.5,
-          "count": 2
-        },
-        {
-          "name": "Energy",
-          "bias": -4.95,
-          "count": 11
-        },
-        {
-          "name": "Finance",
-          "bias": -4.95,
-          "count": 19
+          "name": "Healthcare",
+          "bias": -11.53,
+          "count": 12
         },
         {
           "name": "Technology",
-          "bias": -4.58,
-          "count": 148
+          "bias": -4.73,
+          "count": 147
         },
         {
-          "name": "Manufacturing",
-          "bias": 4.3,
-          "count": 1
+          "name": "Finance",
+          "bias": -4.41,
+          "count": 19
         },
         {
           "name": "Real Estate",
           "bias": 4.15,
           "count": 2
+        },
+        {
+          "name": "Energy",
+          "bias": 2.45,
+          "count": 13
+        },
+        {
+          "name": "Manufacturing",
+          "bias": -2.1,
+          "count": 3
         }
       ],
       "pos": [
@@ -4687,80 +4687,80 @@
           "count": 1
         },
         {
-          "name": "Manufacturing",
-          "bias": 4.3,
-          "count": 1
-        },
-        {
           "name": "Real Estate",
           "bias": 4.15,
           "count": 2
+        },
+        {
+          "name": "Energy",
+          "bias": 2.45,
+          "count": 13
         }
       ],
       "neu": [
         {
-          "name": "Energy",
-          "bias": -4.95,
-          "count": 11
+          "name": "Technology",
+          "bias": -4.73,
+          "count": 147
         },
         {
           "name": "Finance",
-          "bias": -4.95,
+          "bias": -4.41,
           "count": 19
         },
         {
-          "name": "Technology",
-          "bias": -4.58,
-          "count": 148
+          "name": "Manufacturing",
+          "bias": -2.1,
+          "count": 3
         }
       ],
       "neg": [
         {
-          "name": "Healthcare",
-          "bias": -13.96,
-          "count": 15
+          "name": "Utilities",
+          "bias": -17,
+          "count": 1
         },
         {
           "name": "Communication",
-          "bias": -13.85,
-          "count": 2
+          "bias": -14,
+          "count": 1
         },
         {
-          "name": "Utilities",
-          "bias": -8.5,
-          "count": 2
+          "name": "Healthcare",
+          "bias": -11.53,
+          "count": 12
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-18T21:23:02.095Z",
-          "pos": 5,
+          "label": "2026-12-19T02:52:58.821Z",
+          "pos": 6,
           "neu": 85,
-          "neg": 10,
-          "count": 17
+          "neg": 9,
+          "count": 6
         },
         {
-          "label": "2026-12-18T22:23:02.095Z",
-          "pos": 8,
-          "neu": 81,
-          "neg": 11,
-          "count": 23
-        },
-        {
-          "label": "2026-12-18T23:23:02.095Z",
+          "label": "2026-12-19T03:52:58.821Z",
           "pos": 5,
-          "neu": 81,
-          "neg": 14,
-          "count": 21
+          "neu": 78,
+          "neg": 18,
+          "count": 5
         },
         {
-          "label": "2026-12-19T00:23:02.095Z",
-          "pos": 7,
-          "neu": 74,
-          "neg": 19,
-          "count": 21
+          "label": "2026-12-19T04:52:58.821Z",
+          "pos": 10,
+          "neu": 82,
+          "neg": 8,
+          "count": 4
+        },
+        {
+          "label": "2026-12-19T05:52:58.821Z",
+          "pos": 13,
+          "neu": 81,
+          "neg": 6,
+          "count": 2
         }
       ]
     }
@@ -4968,42 +4968,42 @@
         "category": "world"
       },
       {
-        "title": "An audience of one: How Lutnick's Senate testimony played with President Trump",
-        "link": "https://www.foxnews.com/politics/audience-one-how-lutnicks-senate-testimony-played-president-trump",
+        "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
+        "link": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Commerce Secretary Howard Lutnick said \"fake news\" eight times as senators grilled him on Nvidia chips reaching China's military and possible indictments.",
+        "description": "President Donald Trump threatened to pull U.S. troops from South Korea unless Seoul cuts its $90 billion trade deficit and pays more for defense.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-18T23:07:46.000Z",
+        "publishedAt": "2026-12-19T04:56:30.000Z",
         "sentiment": {
-          "posP": 11,
-          "negP": 8.1,
-          "neuP": 80.9,
-          "label": "neutral",
-          "confidence": 0.03
+          "posP": 3.9,
+          "negP": 23.2,
+          "neuP": 72.9,
+          "label": "negative",
+          "confidence": 0.83
         },
         "category": "usa"
       },
       {
-        "title": "EXCLUSIVE: Melania Trump earns rare New York Times praise as top advisor details how she’s redefining her role",
-        "link": "https://www.foxnews.com/media/exclusive-melania-trump-earns-rare-new-york-times-praise-top-advisor-details-how-shes-redefining-her-role",
+        "title": "Trump administration ramps up pressure on Cuban regime with new round of sanctions",
+        "link": "https://www.foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "First lady Melania Trump earns rare praise from The New York Times for brokering a Ukraine ceasefire, with Marc Beckman saying legacy media must \"tell the truth.\"",
+        "description": "Secretary of State Marco Rubio sanctioned five individuals and 11 entities in Cuba's financial, manufacturing and energy sectors in a fresh Friday round.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-18T22:54:43.000Z",
+        "publishedAt": "2026-12-19T01:41:23.000Z",
         "sentiment": {
-          "posP": 21.9,
-          "negP": 0,
-          "neuP": 78.1,
+          "posP": 11.4,
+          "negP": 5.7,
+          "neuP": 82.9,
           "label": "positive",
-          "confidence": 0.88
+          "confidence": 0.3
         },
         "category": "usa"
       }
@@ -5210,42 +5210,42 @@
         "category": "world"
       },
       {
-        "title": "An audience of one: How Lutnick's Senate testimony played with President Trump",
-        "link": "https://www.foxnews.com/politics/audience-one-how-lutnicks-senate-testimony-played-president-trump",
+        "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
+        "link": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Commerce Secretary Howard Lutnick said \"fake news\" eight times as senators grilled him on Nvidia chips reaching China's military and possible indictments.",
+        "description": "President Donald Trump threatened to pull U.S. troops from South Korea unless Seoul cuts its $90 billion trade deficit and pays more for defense.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-18T23:07:46.000Z",
+        "publishedAt": "2026-12-19T04:56:30.000Z",
         "sentiment": {
-          "posP": 11,
-          "negP": 8.1,
-          "neuP": 80.9,
-          "label": "neutral",
-          "confidence": 0.03
+          "posP": 3.9,
+          "negP": 23.2,
+          "neuP": 72.9,
+          "label": "negative",
+          "confidence": 0.83
         },
         "category": "usa"
       },
       {
-        "title": "EXCLUSIVE: Melania Trump earns rare New York Times praise as top advisor details how she’s redefining her role",
-        "link": "https://www.foxnews.com/media/exclusive-melania-trump-earns-rare-new-york-times-praise-top-advisor-details-how-shes-redefining-her-role",
+        "title": "Trump administration ramps up pressure on Cuban regime with new round of sanctions",
+        "link": "https://www.foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "First lady Melania Trump earns rare praise from The New York Times for brokering a Ukraine ceasefire, with Marc Beckman saying legacy media must \"tell the truth.\"",
+        "description": "Secretary of State Marco Rubio sanctioned five individuals and 11 entities in Cuba's financial, manufacturing and energy sectors in a fresh Friday round.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-18T22:54:43.000Z",
+        "publishedAt": "2026-12-19T01:41:23.000Z",
         "sentiment": {
-          "posP": 21.9,
-          "negP": 0,
-          "neuP": 78.1,
+          "posP": 11.4,
+          "negP": 5.7,
+          "neuP": 82.9,
           "label": "positive",
-          "confidence": 0.88
+          "confidence": 0.3
         },
         "category": "usa"
       },
@@ -5299,7 +5299,7 @@
         "description": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-18T20:11:03.000Z",
+        "publishedAt": "2026-12-18T20:11:04.000Z",
         "sentiment": {
           "posP": 0,
           "negP": 0,
@@ -5310,22 +5310,42 @@
         "category": "usa"
       },
       {
-        "title": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance",
-        "link": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html",
+        "title": "Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’",
+        "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "After two years of ceding power to President Trump, Republicans in the waning days of their power appear newly interested in aggressive oversight.",
+        "description": "During a meeting with South Korea’s president, Mr. Trump threatened to remove U.S. troops if the South did not spend more on its defense.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-18T15:46:02.000Z",
+        "publishedAt": "2026-12-19T01:48:46.000Z",
         "sentiment": {
-          "posP": 7.7,
-          "negP": 12.8,
-          "neuP": 79.5,
+          "posP": 4.5,
+          "negP": 7.7,
+          "neuP": 87.8,
           "label": "negative",
-          "confidence": 0.2
+          "confidence": 0.3
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
+        "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The State Department is pushing through the offensive weapons sales over Democrats’ objections, leaving Congress little time to intervene before the new session begins.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-19T00:58:50.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 14.4,
+          "neuP": 85.6,
+          "label": "negative",
+          "confidence": 0.71
         },
         "category": "usa"
       },
@@ -5370,46 +5390,6 @@
         "category": "usa"
       },
       {
-        "title": "Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’",
-        "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "During a meeting with South Korea’s president, Mr. Trump threatened to remove U.S. troops if the South did not spend more on its defense.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-19T01:19:59.000Z",
-        "sentiment": {
-          "posP": 4.5,
-          "negP": 7.7,
-          "neuP": 87.8,
-          "label": "negative",
-          "confidence": 0.3
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
-        "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The State Department is pushing through the offensive weapons sales over Democrats’ objections, leaving Congress little time to intervene before the new session begins.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-19T00:58:50.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 14.4,
-          "neuP": 85.6,
-          "label": "negative",
-          "confidence": 0.71
-        },
-        "category": "usa"
-      },
-      {
         "title": "For Trump, the Reckoning Is Almost Here",
         "link": "https://www.nytimes.com/2026/12/18/opinion/maga-democrats-trump-money-accountability.html",
         "source": "NYT",
@@ -5426,6 +5406,66 @@
           "neuP": 93,
           "label": "neutral",
           "confidence": 0.19
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
+        "link": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The Energy Department said in court filings that the funding was cut because it was going to states that did not vote for President Trump. The grants were worth over $7 billion.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-19T05:26:16.000Z",
+        "sentiment": {
+          "posP": 20,
+          "negP": 4.2,
+          "neuP": 75.8,
+          "label": "positive",
+          "confidence": 0.71
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Mike Waltz says if U.S. decides to intervene in Cuba, its people \"will be far better for it\"",
+        "link": "https://www.cbsnews.com/video/mike-waltz-says-if-u-s-decides-to-intervene-in-cuba-its-people-will-be-far-better-for-it/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Incoming White House press secretary Mike Waltz said the Trump administration's plans for Cuba are \"ultimately [Mr. Trump's] choice,\" but pointed to the operation to remove Nicolas Maduro from power in Venezuela as a success.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-19T03:36:08.000Z",
+        "sentiment": {
+          "posP": 12.3,
+          "negP": 0,
+          "neuP": 87.7,
+          "label": "positive",
+          "confidence": 0.79
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Nvidia board offers Congress new details on why Huang was rehired",
+        "link": "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The Nvidia board of directors and its representative spoke with multiple Trump administration officials in the 11-day period between CEO Jensen Huang's resignation and reinstatement, the company confirmed in a letter.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-19T01:42:28.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 5.2,
+          "neuP": 94.8,
+          "label": "negative",
+          "confidence": 0.3
         },
         "category": "usa"
       },
@@ -5448,60 +5488,20 @@
           "confidence": 0.61
         },
         "category": "usa"
-      },
-      {
-        "title": "24-year-old intern on his capture of viral Trump photo",
-        "link": "https://www.cbsnews.com/video/24-year-old-intern-captures-viral-photo-of-trump/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "A Getty Images intern captured an incredible, zoomed in close-up of President Trump where you can see members of the press corps reflected in his eye. Finn Gomez joins CBS News to discuss his shot.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-19T00:19:45.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Judge says Trump effort to hold ICE detainees at Guantanamo Bay is illegal",
-        "link": "https://www.cbsnews.com/video/judge-says-trump-effort-to-hold-ice-detainees-at-guantanamo-bay-is-illegal/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "A federal judge has ruled that President Trump's plan to hold people who were detained on immigration charges at Guantanamo Bay is illegal. The administration has been converting the infamous naval base in Cuba into a holding site for people picked up by ICE. CBS News' Camilo Montoya-Galvez has more.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-19T00:08:39.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 17.4,
-          "neuP": 82.6,
-          "label": "negative",
-          "confidence": 0.9
-        },
-        "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 5.54,
-      "neu": 86.23,
-      "neg": 8.23,
-      "count": 50
+      "pos": 5.35,
+      "neu": 86.51,
+      "neg": 8.15,
+      "count": 52
     },
     "sourceLeaderboard": [
       {
         "source": "NYT",
-        "pos": 4.29,
-        "neu": 87.02,
-        "neg": 8.69,
+        "pos": 5.41,
+        "neu": 86.68,
+        "neg": 7.91,
         "count": 11
       },
       {
@@ -5513,17 +5513,17 @@
       },
       {
         "source": "NBC News",
-        "pos": 9.4,
-        "neu": 84.79,
-        "neg": 5.81,
-        "count": 9
+        "pos": 8.5,
+        "neu": 86.27,
+        "neg": 5.23,
+        "count": 10
       },
       {
         "source": "CBS News",
-        "pos": 2.78,
-        "neu": 87.58,
-        "neg": 9.64,
-        "count": 5
+        "pos": 3.32,
+        "neu": 88.67,
+        "neg": 8.02,
+        "count": 6
       },
       {
         "source": "WSJ",
@@ -5541,9 +5541,9 @@
       },
       {
         "source": "Fox News",
-        "pos": 13.97,
-        "neu": 83.33,
-        "neg": 2.7,
+        "pos": 8.1,
+        "neu": 82.27,
+        "neg": 9.63,
         "count": 3
       },
       {
@@ -5564,22 +5564,22 @@
     "topicSentiment": [
       {
         "topic": "Policy",
-        "pos": 4.09,
-        "neu": 87.49,
-        "neg": 8.42,
-        "count": 19
+        "pos": 5.2,
+        "neu": 86.42,
+        "neg": 8.39,
+        "count": 23
       },
       {
         "topic": "Campaign / Politics",
-        "pos": 5.72,
-        "neu": 85.15,
-        "neg": 9.13,
-        "count": 18
+        "pos": 5.61,
+        "neu": 85.48,
+        "neg": 8.91,
+        "count": 17
       },
       {
         "topic": "Foreign Policy",
-        "pos": 8.08,
-        "neu": 83.9,
+        "pos": 3.7,
+        "neu": 88.28,
         "neg": 8.02,
         "count": 5
       },
@@ -5592,10 +5592,10 @@
       },
       {
         "topic": "Legal",
-        "pos": 6.03,
-        "neu": 83.67,
-        "neg": 10.3,
-        "count": 3
+        "pos": 3.55,
+        "neu": 85.05,
+        "neg": 11.4,
+        "count": 2
       },
       {
         "topic": "Public Statements",
@@ -5629,28 +5629,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-18T21:23:02.097Z",
+        "label": "2026-12-19T02:52:58.822Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-18T22:23:02.097Z",
+        "label": "2026-12-19T03:52:58.822Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-18T23:23:02.097Z",
+        "label": "2026-12-19T04:52:58.822Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-19T00:23:02.097Z",
+        "label": "2026-12-19T05:52:58.822Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5659,28 +5659,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-18T21:23:02.097Z",
+        "label": "2026-12-19T02:52:58.822Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-18T22:23:02.097Z",
+        "label": "2026-12-19T03:52:58.822Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-18T23:23:02.097Z",
+        "label": "2026-12-19T04:52:58.822Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-19T00:23:02.097Z",
+        "label": "2026-12-19T05:52:58.822Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5760,7 +5760,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-19T01:23:02.097Z",
+    "generatedAt": "2026-12-19T06:52:58.823Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5881,8 +5881,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 189,
-      "potusArticles": 50,
+      "usaArticles": 184,
+      "potusArticles": 52,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
