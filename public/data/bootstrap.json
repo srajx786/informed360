@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T14:39:25.453Z",
+  "generatedAt": "2026-12-20T18:54:02.846Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 182,
-    "potusArticles": 33
+    "usaArticles": 185,
+    "potusArticles": 42
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-20T10:39:25.454Z",
+          "label": "2026-12-20T14:54:02.847Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T11:39:25.454Z",
+          "label": "2026-12-20T15:54:02.847Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T12:39:25.454Z",
+          "label": "2026-12-20T16:54:02.847Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T13:39:25.454Z",
+          "label": "2026-12-20T17:54:02.847Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-20T10:39:25.454Z",
+          "label": "2026-12-20T14:54:02.847Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T11:39:25.454Z",
+          "label": "2026-12-20T15:54:02.847Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T12:39:25.454Z",
+          "label": "2026-12-20T16:54:02.847Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T13:39:25.454Z",
+          "label": "2026-12-20T17:54:02.847Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,31 +4555,31 @@
       }
     ],
     "sentiment": {
-      "pos": 8.61,
-      "neu": 81.34,
-      "neg": 10.05,
-      "count": 182
+      "pos": 8.07,
+      "neu": 82.21,
+      "neg": 9.73,
+      "count": 185
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 9.38,
-        "neu": 81.25,
-        "neg": 9.38,
-        "count": 41
+        "pos": 10.82,
+        "neu": 80.9,
+        "neg": 8.28,
+        "count": 43
       },
       {
         "source": "Fox News",
-        "pos": 10.63,
-        "neu": 77.17,
-        "neg": 12.2,
+        "pos": 8.53,
+        "neu": 80.37,
+        "neg": 11.1,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 10.02,
-        "neu": 81.1,
-        "neg": 8.88,
+        "pos": 5.2,
+        "neu": 87.14,
+        "neg": 7.66,
         "count": 26
       },
       {
@@ -4591,24 +4591,24 @@
       },
       {
         "source": "ABC News",
-        "pos": 7.09,
-        "neu": 83.81,
-        "neg": 9.1,
+        "pos": 6.93,
+        "neu": 81.94,
+        "neg": 11.13,
         "count": 20
       },
       {
         "source": "Washington Post",
-        "pos": 7.23,
-        "neu": 84.87,
-        "neg": 7.9,
+        "pos": 7.52,
+        "neu": 86.62,
+        "neg": 5.86,
         "count": 20
       },
       {
         "source": "NYT",
-        "pos": 8.41,
-        "neu": 81.99,
-        "neg": 9.59,
-        "count": 17
+        "pos": 9.21,
+        "neu": 78.46,
+        "neg": 12.33,
+        "count": 18
       },
       {
         "source": "NPR",
@@ -4635,127 +4635,127 @@
     "industryLeaderboard": {
       "rows": [
         {
+          "name": "Utilities",
+          "bias": -19.6,
+          "count": 2
+        },
+        {
           "name": "Communication",
           "bias": -14,
           "count": 1
         },
         {
-          "name": "Utilities",
-          "bias": -13.15,
-          "count": 4
-        },
-        {
-          "name": "Healthcare",
-          "bias": -9.7,
-          "count": 10
-        },
-        {
-          "name": "Materials",
-          "bias": -6.1,
-          "count": 2
+          "name": "Manufacturing",
+          "bias": 7.43,
+          "count": 3
         },
         {
           "name": "Real Estate",
-          "bias": 5.9,
-          "count": 1
-        },
-        {
-          "name": "Manufacturing",
-          "bias": 4.9,
+          "bias": 2.95,
           "count": 2
         },
         {
-          "name": "Finance",
-          "bias": -3.08,
-          "count": 18
-        },
-        {
           "name": "Technology",
-          "bias": -2.04,
-          "count": 138
+          "bias": -2.56,
+          "count": 142
         },
         {
           "name": "Energy",
-          "bias": -0.99,
-          "count": 17
+          "bias": -2.23,
+          "count": 16
+        },
+        {
+          "name": "Finance",
+          "bias": 1.49,
+          "count": 15
+        },
+        {
+          "name": "Materials",
+          "bias": 0.7,
+          "count": 3
+        },
+        {
+          "name": "Healthcare",
+          "bias": -0.67,
+          "count": 11
         }
       ],
       "pos": [
         {
-          "name": "Real Estate",
-          "bias": 5.9,
-          "count": 1
+          "name": "Manufacturing",
+          "bias": 7.43,
+          "count": 3
         },
         {
-          "name": "Manufacturing",
-          "bias": 4.9,
+          "name": "Real Estate",
+          "bias": 2.95,
           "count": 2
         }
       ],
       "neu": [
         {
-          "name": "Materials",
-          "bias": -6.1,
-          "count": 2
+          "name": "Energy",
+          "bias": -2.23,
+          "count": 16
         },
         {
           "name": "Finance",
-          "bias": -3.08,
-          "count": 18
+          "bias": 1.49,
+          "count": 15
         },
         {
-          "name": "Technology",
-          "bias": -2.04,
-          "count": 138
+          "name": "Materials",
+          "bias": 0.7,
+          "count": 3
         }
       ],
       "neg": [
+        {
+          "name": "Utilities",
+          "bias": -19.6,
+          "count": 2
+        },
         {
           "name": "Communication",
           "bias": -14,
           "count": 1
         },
         {
-          "name": "Utilities",
-          "bias": -13.15,
-          "count": 4
-        },
-        {
-          "name": "Healthcare",
-          "bias": -9.7,
-          "count": 10
+          "name": "Technology",
+          "bias": -2.56,
+          "count": 142
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-20T10:39:25.458Z",
-          "pos": 8,
-          "neu": 89,
-          "neg": 3,
-          "count": 1
-        },
-        {
-          "label": "2026-12-20T11:39:25.458Z",
-          "pos": 9,
+          "label": "2026-12-20T14:54:02.848Z",
+          "pos": 11,
           "neu": 81,
+          "neg": 8,
+          "count": 7
+        },
+        {
+          "label": "2026-12-20T15:54:02.848Z",
+          "pos": 9,
+          "neu": 82,
+          "neg": 9,
+          "count": 18
+        },
+        {
+          "label": "2026-12-20T16:54:02.848Z",
+          "pos": 5,
+          "neu": 88,
+          "neg": 6,
+          "count": 24
+        },
+        {
+          "label": "2026-12-20T17:54:02.848Z",
+          "pos": 7,
+          "neu": 84,
           "neg": 10,
-          "count": 9
-        },
-        {
-          "label": "2026-12-20T12:39:25.458Z",
-          "pos": 14,
-          "neu": 75,
-          "neg": 11,
-          "count": 17
-        },
-        {
-          "label": "2026-12-20T13:39:25.458Z",
-          "pos": 10,
-          "neu": 83,
-          "neg": 7,
-          "count": 28
+          "count": 11
         }
       ]
     }
@@ -4963,42 +4963,42 @@
         "category": "world"
       },
       {
-        "title": "Trump’s own party delivers a ‘danger sign’ before Democrats even get their hands on Congress",
-        "link": "https://www.foxnews.com/politics/trumps-own-party-delivers-danger-sign-before-democrats-get-hands-congress",
+        "title": "Senate extends surveillance power without new safeguards for Americans",
+        "link": "https://www.foxnews.com/politics/senate-extends-surveillance-power-without-new-safeguards-americans",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Lawmakers voted 415–5 in the House and 98–1 in the Senate to override President Donald Trump's veto of the Epstein Files Transparency Act II.",
+        "description": "The Senate's 73–25 vote reauthorizes FISA Section 702 without FBI warrant protections, sending the surveillance extension to Donald Trump's desk.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T14:00:31.000Z",
+        "publishedAt": "2026-12-20T17:46:44.000Z",
         "sentiment": {
-          "posP": 6.8,
-          "negP": 0,
-          "neuP": 93.2,
-          "label": "positive",
-          "confidence": 0.4
+          "posP": 4.9,
+          "negP": 6.7,
+          "neuP": 88.4,
+          "label": "neutral",
+          "confidence": 0.14
         },
         "category": "usa"
       },
       {
-        "title": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
-        "link": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "Staunch Trump ally Mike Johnson reveals why he voted to override president’s Epstein veto",
+        "link": "https://www.foxnews.com/media/staunch-trump-ally-mike-johnson-reveals-why-voted-override-presidents-epstein-veto",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
+        "description": "Mike Johnson said he voted to override Trump's veto of the Epstein Files Transparency Act II to uphold Congress' Article I duty as a co-equal branch.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T12:26:37.000Z",
+        "publishedAt": "2026-12-20T17:25:40.000Z",
         "sentiment": {
-          "posP": 4.8,
-          "negP": 27.8,
-          "neuP": 67.4,
-          "label": "negative",
-          "confidence": 0.88
+          "posP": 0,
+          "negP": 0,
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
         },
         "category": "usa"
       }
@@ -5205,27 +5205,127 @@
         "category": "world"
       },
       {
-        "title": "Trump’s own party delivers a ‘danger sign’ before Democrats even get their hands on Congress",
-        "link": "https://www.foxnews.com/politics/trumps-own-party-delivers-danger-sign-before-democrats-get-hands-congress",
+        "title": "Senate extends surveillance power without new safeguards for Americans",
+        "link": "https://www.foxnews.com/politics/senate-extends-surveillance-power-without-new-safeguards-americans",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Lawmakers voted 415–5 in the House and 98–1 in the Senate to override President Donald Trump's veto of the Epstein Files Transparency Act II.",
+        "description": "The Senate's 73–25 vote reauthorizes FISA Section 702 without FBI warrant protections, sending the surveillance extension to Donald Trump's desk.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T14:00:31.000Z",
+        "publishedAt": "2026-12-20T17:46:44.000Z",
         "sentiment": {
-          "posP": 6.8,
-          "negP": 0,
-          "neuP": 93.2,
-          "label": "positive",
-          "confidence": 0.4
+          "posP": 4.9,
+          "negP": 6.7,
+          "neuP": 88.4,
+          "label": "neutral",
+          "confidence": 0.14
         },
         "category": "usa"
       },
       {
-        "title": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
+        "title": "Staunch Trump ally Mike Johnson reveals why he voted to override president’s Epstein veto",
+        "link": "https://www.foxnews.com/media/staunch-trump-ally-mike-johnson-reveals-why-voted-override-presidents-epstein-veto",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Mike Johnson said he voted to override Trump's veto of the Epstein Files Transparency Act II to uphold Congress' Article I duty as a co-equal branch.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-20T17:25:40.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 0,
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Nicole Saphier confirmed as US surgeon general after Republicans race to clear Trump picks",
+        "link": "https://www.foxnews.com/politics/nicole-saphier-confirmed-us-surgeon-general-republicans-race-clear-trump-picks",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Radiologist Nicole Saphier cleared the Senate in a 50-47 vote as one of 103 Trump nominees confirmed in a rushed weekend slate before Congress expires.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-20T17:21:08.000Z",
+        "sentiment": {
+          "posP": 10.3,
+          "negP": 0,
+          "neuP": 89.7,
+          "label": "positive",
+          "confidence": 0.46
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump faces new lawsuit over the renaming of Lake Ontario to 'Lake America'",
+        "link": "https://www.foxnews.com/politics/trump-faces-new-lawsuit-renaming-lake-ontario-lake-america",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Rochester and Monroe County are suing President Donald Trump to restore Lake Ontario's name, saying the \"Lake America\" change hurt Canadian tourism.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-20T16:23:23.000Z",
+        "sentiment": {
+          "posP": 5.4,
+          "negP": 18.2,
+          "neuP": 76.4,
+          "label": "negative",
+          "confidence": 0.64
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Rubio calls Cuba a 'failed state,' says Trump administration will push to 'accelerate' change",
+        "link": "https://www.foxnews.com/media/rubio-calls-cuba-failed-state-says-trump-administration-push-accelerate-change",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Secretary of State Marco Rubio calls Cuba a \"failed state,\" saying the Trump administration will do everything it can to \"accelerate\" change on the island.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-20T16:21:09.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 15.9,
+          "neuP": 84.1,
+          "label": "negative",
+          "confidence": 0.77
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address",
+        "link": "https://www.foxnews.com/world/pope-welcomes-christmas-ceasefire-ukraine-cuba-prisoner-release-pre-holiday-address",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Pope Leo XIV voiced hope the Trump-brokered truce between Russia and Ukraine opens the way to a definitive ceasefire, praying weapons will fall silent.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-20T16:11:40.000Z",
+        "sentiment": {
+          "posP": 18.2,
+          "negP": 14.4,
+          "neuP": 67.4,
+          "label": "neutral",
+          "confidence": 0.18
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Cancer Research Has Been Disrupted Under Trump",
         "link": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
@@ -5234,13 +5334,13 @@
         "description": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T12:26:37.000Z",
+        "publishedAt": "2026-12-20T18:38:26.000Z",
         "sentiment": {
-          "posP": 4.8,
-          "negP": 27.8,
-          "neuP": 67.4,
+          "posP": 0,
+          "negP": 26,
+          "neuP": 74,
           "label": "negative",
-          "confidence": 0.88
+          "confidence": 0.87
         },
         "category": "usa"
       },
@@ -5254,53 +5354,13 @@
         "description": "President Trump has shaken the American research engine to its core.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T13:41:48.000Z",
+        "publishedAt": "2026-12-20T16:42:46.000Z",
         "sentiment": {
           "posP": 0,
           "negP": 7.5,
           "neuP": 92.5,
           "label": "neutral",
           "confidence": 0.08
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Congress Gives Final Approval to Landmark College Sports Bill",
-        "link": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The Senate passed the legislation, clearing it for President Trump’s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-20T06:51:43.000Z",
-        "sentiment": {
-          "posP": 10.7,
-          "negP": 9,
-          "neuP": 80.3,
-          "label": "neutral",
-          "confidence": 0.08
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
-        "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-20T10:00:38.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
         },
         "category": "usa"
       },
@@ -5314,13 +5374,93 @@
         "description": "Republicans devoted to President Trump retained control of the City Council in Huntington Beach, Calif., long a conservative enclave in a liberal state. Mindful of the sweeping Democratic gains all around them, they pledge to govern with more comity.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T10:01:23.000Z",
+        "publishedAt": "2026-12-20T17:23:02.000Z",
         "sentiment": {
           "posP": 12.4,
           "negP": 0,
           "neuP": 87.6,
           "label": "positive",
           "confidence": 0.64
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+        "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-20T10:00:39.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 0,
+          "neuP": 100,
+          "label": "neutral",
+          "confidence": 0
+        },
+        "category": "usa"
+      },
+      {
+        "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants",
+        "link": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described “the worst types of fighting and violence” there. It is part of a pattern.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-20T13:12:15.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 19.8,
+          "neuP": 80.2,
+          "label": "negative",
+          "confidence": 0.87
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Virginia Gov. Spanberger says there's a \"complete disinvestment\" in federal cyber preparedness",
+        "link": "https://www.cbsnews.com/video/virginia-gov-spanberger-says-theres-a-complete-disinvestment-in-federal-cyber-preparedness/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Virginia's Democratic Gov. Abigail Spanberger, who recently revealed her state was targeted in multiple separate cyber attacks and activated the cyber unit of the Virginia National Guard, told \"Face the Nation with Margaret Brennan\" that the Trump administration \"continues to represent a complete disinvestment\" in cyber preparedness.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-20T17:21:48.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 4.9,
+          "neuP": 95.1,
+          "label": "negative",
+          "confidence": 0.44
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Sen. Bernie Sanders says voters said they \"don't want to give Trump more money\" for Iran war",
+        "link": "https://www.cbsnews.com/video/sen-bernie-sanders-says-voters-said-they-dont-want-to-give-trump-more-money-for-iran-war/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Senate Democrats early Sunday blocked the annual defense policy bill, and Sen. Bernie Sanders told \"Face the Nation with Margaret Brennan\" only a few hours later that he has \"no apologies\" for voting against the bill. \"That's what this last election was about -- people said, we want to end this war in Iran, we don't want to give Trump more money for it,\" Sanders added.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-20T17:15:11.000Z",
+        "sentiment": {
+          "posP": 3,
+          "negP": 16.6,
+          "neuP": 80.4,
+          "label": "negative",
+          "confidence": 0.91
         },
         "category": "usa"
       },
@@ -5334,7 +5474,7 @@
         "description": "The ex-U.N. ambassador is about to be White House press secretary and his deputy has been fired. A third Trump administration official at the U.N. has been under scrutiny over complaints of harassment.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T12:15:01.000Z",
+        "publishedAt": "2026-12-20T16:00:00.000Z",
         "sentiment": {
           "posP": 3.2,
           "negP": 27.9,
@@ -5343,168 +5483,49 @@
           "confidence": 0.93
         },
         "category": "usa"
-      },
-      {
-        "title": "JD Vance Heckled During Speech With ‘Never Vance’ Chants",
-        "link": "https://www.today.com/video/jd-vance-heckled-during-speech-with-never-vance-chants-275611717931",
-        "source": "NBC News",
-        "sourceDomain": "today.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Vice President JD Vance, a potential candidate for the 2028 presidential nomination, confronted young voters that booed him at a Turning Point USA event in Phoenix on Saturday, acknowledging “there are people who wish we made even more progress over the last couple years.” The discontent comes as Republican lawmakers overwhelmingly rejected President Donald Trump’s veto of an Epstein transparency measure that is now law. NBC’s Kelly O’Donnell reports for Sunday TODAY.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-20T14:16:40.000Z",
-        "sentiment": {
-          "posP": 6.7,
-          "negP": 7.6,
-          "neuP": 85.7,
-          "label": "neutral",
-          "confidence": 0.05
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-        "link": "https://abcnews.com/US/wireStory/congress-approves-sweeping-overhaul-college-sports-sending-trump-139070339",
-        "source": "ABC News",
-        "sourceDomain": "abcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The Senate has approved a sweeping overhaul of college sports, sending the legislation to President Donald Trump's desk for his signature",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-20T08:28:16.000Z",
-        "sentiment": {
-          "posP": 15.9,
-          "negP": 0,
-          "neuP": 84.1,
-          "label": "positive",
-          "confidence": 0.67
-        },
-        "category": "usa"
-      },
-      {
-        "title": "DC sues to block 'unprecedented' New Year's Eve vote on Trump development projects",
-        "link": "https://abcnews.com/Politics/dc-sues-block-trumps-minute-push-reshape-nations/story?id=139026733",
-        "source": "ABC News",
-        "sourceDomain": "abcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The District of Columbia has filed a lawsuit seeking to block a scheduled New Year’s Eve vote on some of the Trump administration’s proposed D.C development projects.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-18T19:47:47.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 18,
-          "neuP": 82,
-          "label": "negative",
-          "confidence": 0.77
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Nvidia board says it spoke to Clayton and Bessent after Huang resigned",
-        "link": "https://abcnews.com/Politics/nvidia-board-spoke-clayton-bessent-after-huang-resigned/story?id=139049233",
-        "source": "ABC News",
-        "sourceDomain": "abcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The board doesn't mention Trump, who said he \"made the deal\" to reinstate Huang.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-19T03:20:07.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 7.4,
-          "neuP": 92.6,
-          "label": "negative",
-          "confidence": 0.25
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump Says Colombia Will Accept Deportees, Ending Tariff Standoff",
-        "link": "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The president has made immigration an early priority to start second term, with ICE making more than 900 arrests Sunday.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2025-01-27T03:59:00.000Z",
-        "sentiment": {
-          "posP": 7.9,
-          "negP": 9.7,
-          "neuP": 82.4,
-          "label": "neutral",
-          "confidence": 0.14
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump Says He Wants to 'Clean Out' Gaza, Send Refugees to Egypt and Jordan",
-        "link": "https://www.wsj.com/articles/trump-says-he-wants-to-clean-out-gaza-send-refugees-to-egypt-and-jordan-d90beccc",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The president, calling the heavily bombed enclave “a demolition site,” proposed relocating Palestinians temporarily or long-term, a move rejected by Arab countries since the war began.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2025-01-26T23:30:00.000Z",
-        "sentiment": {
-          "posP": 5.9,
-          "negP": 15.7,
-          "neuP": 78.4,
-          "label": "negative",
-          "confidence": 0.67
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Beijing Signals Readiness to Talk to Trump's Team, Even Old Foes",
-        "link": "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The Chinese foreign minister spoke by phone with Marco Rubio, the new secretary of state who has been a critic of Beijing.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2025-01-25T00:58:00.000Z",
-        "sentiment": {
-          "posP": 5.5,
-          "negP": 14.1,
-          "neuP": 80.4,
-          "label": "negative",
-          "confidence": 0.48
-        },
-        "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 6.08,
-      "neu": 85.73,
-      "neg": 8.19,
-      "count": 33
+      "pos": 5.66,
+      "neu": 85.41,
+      "neg": 8.93,
+      "count": 42
     },
     "sourceLeaderboard": [
       {
-        "source": "Washington Post",
-        "pos": 8.1,
-        "neu": 85.59,
-        "neg": 6.31,
-        "count": 8
+        "source": "NYT",
+        "pos": 3.63,
+        "neu": 87.04,
+        "neg": 9.33,
+        "count": 7
       },
       {
-        "source": "NYT",
-        "pos": 5.84,
-        "neu": 86.11,
-        "neg": 8.04,
+        "source": "Fox News",
+        "pos": 6.83,
+        "neu": 85.29,
+        "neg": 7.89,
         "count": 7
+      },
+      {
+        "source": "Washington Post",
+        "pos": 8.43,
+        "neu": 85.84,
+        "neg": 5.73,
+        "count": 7
+      },
+      {
+        "source": "NBC News",
+        "pos": 9.85,
+        "neu": 82.62,
+        "neg": 7.53,
+        "count": 6
+      },
+      {
+        "source": "CBS News",
+        "pos": 2.55,
+        "neu": 81.6,
+        "neg": 15.85,
+        "count": 4
       },
       {
         "source": "WSJ",
@@ -5521,61 +5542,40 @@
         "count": 3
       },
       {
-        "source": "ABC News",
-        "pos": 5.3,
-        "neu": 86.23,
-        "neg": 8.47,
-        "count": 3
-      },
-      {
-        "source": "Fox News",
-        "pos": 7.9,
-        "neu": 92.1,
-        "neg": 0,
-        "count": 2
-      },
-      {
-        "source": "NBC News",
-        "pos": 9.85,
-        "neu": 82.35,
-        "neg": 7.8,
-        "count": 2
-      },
-      {
-        "source": "CBS News",
-        "pos": 3.6,
-        "neu": 75.45,
-        "neg": 20.95,
-        "count": 2
-      },
-      {
         "source": "Bloomberg",
         "pos": 3,
         "neu": 88,
         "neg": 9,
         "count": 2
+      },
+      {
+        "source": "ABC News",
+        "pos": 0,
+        "neu": 87.3,
+        "neg": 12.7,
+        "count": 2
       }
     ],
     "topicSentiment": [
       {
-        "topic": "Campaign / Politics",
-        "pos": 6.31,
-        "neu": 88.24,
-        "neg": 5.45,
-        "count": 15
+        "topic": "Policy",
+        "pos": 4.93,
+        "neu": 84.01,
+        "neg": 11.06,
+        "count": 17
       },
       {
-        "topic": "Policy",
-        "pos": 4.4,
-        "neu": 83.92,
-        "neg": 11.68,
-        "count": 10
+        "topic": "Campaign / Politics",
+        "pos": 5.09,
+        "neu": 88.91,
+        "neg": 6.01,
+        "count": 16
       },
       {
         "topic": "Foreign Policy",
-        "pos": 6.3,
-        "neu": 83.04,
-        "neg": 10.66,
+        "pos": 7.34,
+        "neu": 81.76,
+        "neg": 10.9,
         "count": 5
       },
       {
@@ -5584,6 +5584,13 @@
         "neu": 84.5,
         "neg": 6,
         "count": 2
+      },
+      {
+        "topic": "Legal",
+        "pos": 5.4,
+        "neu": 76.4,
+        "neg": 18.2,
+        "count": 1
       },
       {
         "topic": "Public Statements",
@@ -5617,28 +5624,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-20T10:39:25.461Z",
+        "label": "2026-12-20T14:54:02.850Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T11:39:25.461Z",
+        "label": "2026-12-20T15:54:02.850Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T12:39:25.461Z",
+        "label": "2026-12-20T16:54:02.850Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T13:39:25.461Z",
+        "label": "2026-12-20T17:54:02.850Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5647,28 +5654,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-20T10:39:25.461Z",
+        "label": "2026-12-20T14:54:02.850Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T11:39:25.461Z",
+        "label": "2026-12-20T15:54:02.850Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T12:39:25.461Z",
+        "label": "2026-12-20T16:54:02.850Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T13:39:25.461Z",
+        "label": "2026-12-20T17:54:02.850Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5748,7 +5755,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-20T14:39:25.463Z",
+    "generatedAt": "2026-12-20T18:54:02.851Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5869,8 +5876,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 182,
-      "potusArticles": 33,
+      "usaArticles": 185,
+      "potusArticles": 42,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
