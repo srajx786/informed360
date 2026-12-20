@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T02:15:50.250Z",
+  "generatedAt": "2026-12-20T08:18:39.683Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 183,
-    "potusArticles": 35
+    "usaArticles": 184,
+    "potusArticles": 34
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-19T22:15:50.251Z",
+          "label": "2026-12-20T04:18:39.684Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-19T23:15:50.251Z",
+          "label": "2026-12-20T05:18:39.684Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T00:15:50.251Z",
+          "label": "2026-12-20T06:18:39.684Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T01:15:50.251Z",
+          "label": "2026-12-20T07:18:39.684Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-19T22:15:50.251Z",
+          "label": "2026-12-20T04:18:39.684Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-19T23:15:50.251Z",
+          "label": "2026-12-20T05:18:39.684Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T00:15:50.251Z",
+          "label": "2026-12-20T06:18:39.684Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T01:15:50.251Z",
+          "label": "2026-12-20T07:18:39.684Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,31 +4555,31 @@
       }
     ],
     "sentiment": {
-      "pos": 8.16,
-      "neu": 80.89,
-      "neg": 10.95,
-      "count": 183
+      "pos": 8.26,
+      "neu": 81.47,
+      "neg": 10.27,
+      "count": 184
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 10.36,
-        "neu": 81.57,
-        "neg": 8.06,
-        "count": 40
+        "pos": 9.78,
+        "neu": 81.68,
+        "neg": 8.54,
+        "count": 41
       },
       {
         "source": "Fox News",
-        "pos": 10.5,
-        "neu": 76.63,
-        "neg": 12.87,
+        "pos": 10.62,
+        "neu": 78.5,
+        "neg": 10.87,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 5.79,
-        "neu": 81.4,
-        "neg": 12.81,
+        "pos": 6.65,
+        "neu": 81.83,
+        "neg": 11.52,
         "count": 26
       },
       {
@@ -4591,9 +4591,9 @@
       },
       {
         "source": "ABC News",
-        "pos": 6.76,
-        "neu": 81.78,
-        "neg": 11.46,
+        "pos": 7.4,
+        "neu": 81.28,
+        "neg": 11.32,
         "count": 20
       },
       {
@@ -4605,9 +4605,9 @@
       },
       {
         "source": "NYT",
-        "pos": 8.82,
-        "neu": 79.51,
-        "neg": 11.68,
+        "pos": 8.91,
+        "neu": 82.18,
+        "neg": 8.91,
         "count": 19
       },
       {
@@ -4635,19 +4635,14 @@
     "industryLeaderboard": {
       "rows": [
         {
+          "name": "Utilities",
+          "bias": -15.38,
+          "count": 6
+        },
+        {
           "name": "Communication",
           "bias": -14,
           "count": 1
-        },
-        {
-          "name": "Utilities",
-          "bias": -13.26,
-          "count": 5
-        },
-        {
-          "name": "Real Estate",
-          "bias": 11.15,
-          "count": 2
         },
         {
           "name": "Manufacturing",
@@ -4655,65 +4650,65 @@
           "count": 3
         },
         {
+          "name": "Real Estate",
+          "bias": 5.9,
+          "count": 1
+        },
+        {
           "name": "Healthcare",
-          "bias": -5.01,
+          "bias": -5.4,
           "count": 11
         },
         {
           "name": "Finance",
-          "bias": -4.43,
-          "count": 18
-        },
-        {
-          "name": "Energy",
-          "bias": 2.82,
-          "count": 11
+          "bias": -4.04,
+          "count": 17
         },
         {
           "name": "Technology",
-          "bias": -2.71,
-          "count": 143
+          "bias": -2.33,
+          "count": 146
+        },
+        {
+          "name": "Energy",
+          "bias": 1.11,
+          "count": 12
         }
       ],
       "pos": [
         {
           "name": "Real Estate",
-          "bias": 11.15,
-          "count": 2
-        },
-        {
-          "name": "Energy",
-          "bias": 2.82,
-          "count": 11
+          "bias": 5.9,
+          "count": 1
         }
       ],
       "neu": [
         {
           "name": "Healthcare",
-          "bias": -5.01,
+          "bias": -5.4,
           "count": 11
         },
         {
           "name": "Finance",
-          "bias": -4.43,
-          "count": 18
+          "bias": -4.04,
+          "count": 17
         },
         {
           "name": "Technology",
-          "bias": -2.71,
-          "count": 143
+          "bias": -2.33,
+          "count": 146
         }
       ],
       "neg": [
         {
+          "name": "Utilities",
+          "bias": -15.38,
+          "count": 6
+        },
+        {
           "name": "Communication",
           "bias": -14,
           "count": 1
-        },
-        {
-          "name": "Utilities",
-          "bias": -13.26,
-          "count": 5
         },
         {
           "name": "Manufacturing",
@@ -4725,32 +4720,32 @@
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-19T22:15:50.253Z",
+          "label": "2026-12-20T04:18:39.685Z",
           "pos": 9,
-          "neu": 85,
-          "neg": 5,
-          "count": 8
-        },
-        {
-          "label": "2026-12-19T23:15:50.253Z",
-          "pos": 11,
-          "neu": 78,
-          "neg": 11,
-          "count": 9
-        },
-        {
-          "label": "2026-12-20T00:15:50.253Z",
-          "pos": 3,
-          "neu": 84,
-          "neg": 13,
-          "count": 8
-        },
-        {
-          "label": "2026-12-20T01:15:50.253Z",
-          "pos": 7,
-          "neu": 84,
+          "neu": 82,
           "neg": 9,
-          "count": 8
+          "count": 5
+        },
+        {
+          "label": "2026-12-20T05:18:39.685Z",
+          "pos": 27,
+          "neu": 69,
+          "neg": 4,
+          "count": 1
+        },
+        {
+          "label": "2026-12-20T06:18:39.685Z",
+          "pos": 12,
+          "neu": 81,
+          "neg": 7,
+          "count": 4
+        },
+        {
+          "label": "2026-12-20T07:18:39.685Z",
+          "pos": 21,
+          "neu": 71,
+          "neg": 8,
+          "count": 3
         }
       ]
     }
@@ -4958,42 +4953,42 @@
         "category": "world"
       },
       {
-        "title": "Supreme Court lawyers up in secret standoff with Trump DOJ over Dobbs leak probe: report",
-        "link": "https://www.foxnews.com/politics/supreme-court-lawyers-secret-standoff-trump-doj-dobbs-leak-probe-report",
+        "title": "The bill Washington couldn't kill: Senate passes Protect College Sports Act, awaits Trump's signature",
+        "link": "https://www.foxnews.com/outkick-sports/bill-washington-couldnt-kill-senate-passes-protect-college-sports-act-awaits-trumps-signature",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The Supreme Court hired outside counsel Beth Wilkinson as it moves to limit the Justice Department's Dobbs leak investigation, the New York Times reports.",
+        "description": "Sen. Ted Cruz and Maria Cantwell's Protect College Sports Act adds a five-year eligibility framework and a $200 million catastrophic injury fund.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-19T22:05:18.000Z",
+        "publishedAt": "2026-12-20T07:21:33.000Z",
         "sentiment": {
-          "posP": 21.5,
-          "negP": 9.7,
-          "neuP": 68.8,
+          "posP": 23.1,
+          "negP": 13.6,
+          "neuP": 63.3,
           "label": "positive",
-          "confidence": 0.78
+          "confidence": 0.5
         },
         "category": "usa"
       },
       {
-        "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
-        "link": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
+        "title": "Congress Gives Final Approval to Landmark College Sports Bill",
+        "link": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.",
+        "description": "The Senate passed the legislation, clearing it for President Trump’s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T00:45:50.000Z",
+        "publishedAt": "2026-12-20T06:51:42.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 7.1,
-          "neuP": 92.9,
-          "label": "negative",
-          "confidence": 0.44
+          "posP": 10.7,
+          "negP": 9,
+          "neuP": 80.3,
+          "label": "neutral",
+          "confidence": 0.08
         },
         "category": "usa"
       }
@@ -5200,22 +5195,42 @@
         "category": "world"
       },
       {
-        "title": "Supreme Court lawyers up in secret standoff with Trump DOJ over Dobbs leak probe: report",
-        "link": "https://www.foxnews.com/politics/supreme-court-lawyers-secret-standoff-trump-doj-dobbs-leak-probe-report",
+        "title": "The bill Washington couldn't kill: Senate passes Protect College Sports Act, awaits Trump's signature",
+        "link": "https://www.foxnews.com/outkick-sports/bill-washington-couldnt-kill-senate-passes-protect-college-sports-act-awaits-trumps-signature",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The Supreme Court hired outside counsel Beth Wilkinson as it moves to limit the Justice Department's Dobbs leak investigation, the New York Times reports.",
+        "description": "Sen. Ted Cruz and Maria Cantwell's Protect College Sports Act adds a five-year eligibility framework and a $200 million catastrophic injury fund.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-19T22:05:18.000Z",
+        "publishedAt": "2026-12-20T07:21:33.000Z",
         "sentiment": {
-          "posP": 21.5,
-          "negP": 9.7,
-          "neuP": 68.8,
+          "posP": 23.1,
+          "negP": 13.6,
+          "neuP": 63.3,
           "label": "positive",
-          "confidence": 0.78
+          "confidence": 0.5
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Congress Gives Final Approval to Landmark College Sports Bill",
+        "link": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The Senate passed the legislation, clearing it for President Trump’s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-20T06:51:42.000Z",
+        "sentiment": {
+          "posP": 10.7,
+          "negP": 9,
+          "neuP": 80.3,
+          "label": "neutral",
+          "confidence": 0.08
         },
         "category": "usa"
       },
@@ -5240,26 +5255,6 @@
         "category": "usa"
       },
       {
-        "title": "At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.",
-        "link": "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Nothing quite so starkly demonstrated President Trump’s hands-on approach more than his determination to defeat legal challenges to his growing list of pet construction projects.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-19T10:01:52.000Z",
-        "sentiment": {
-          "posP": 22.7,
-          "negP": 6.3,
-          "neuP": 71,
-          "label": "positive",
-          "confidence": 0.71
-        },
-        "category": "usa"
-      },
-      {
         "title": "Trump’s Oddest Decorating Plan? Paint a Granite Landmark White.",
         "link": "https://www.nytimes.com/2026/12/18/arts/design/trump-eisenhower-building-granite.html",
         "source": "NYT",
@@ -5276,6 +5271,26 @@
           "neuP": 77.2,
           "label": "positive",
           "confidence": 0.25
+        },
+        "category": "usa"
+      },
+      {
+        "title": "For Trump, the Reckoning Is Almost Here",
+        "link": "https://www.nytimes.com/2026/12/18/opinion/maga-democrats-trump-money-accountability.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Democrats have to figure out how to redress this administration’s iniquities without getting stuck in a partisan tit-for-tat.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-18T20:14:41.000Z",
+        "sentiment": {
+          "posP": 7,
+          "negP": 0,
+          "neuP": 93,
+          "label": "neutral",
+          "confidence": 0.19
         },
         "category": "usa"
       },
@@ -5320,26 +5335,6 @@
         "category": "usa"
       },
       {
-        "title": "Trump says he'll sign farm bill amid congressional Epstein files rebuke",
-        "link": "https://www.cbsnews.com/video/trump-says-hell-sign-farm-bill-amid-congressional-epstein-files-rebuke/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Republicans turned against President Trump by overriding his veto of an Epstein bill and joining Democrats in grilling Commerce Secretary Howard Lutnick on the Nvidia chip-smuggling scandal. Cristian Benavides reports.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-19T15:44:00.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 6.8,
-          "neuP": 93.2,
-          "label": "negative",
-          "confidence": 0.44
-        },
-        "category": "usa"
-      },
-      {
         "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
         "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
         "source": "CNBC",
@@ -5356,6 +5351,26 @@
           "neuP": 88.9,
           "label": "neutral",
           "confidence": 0.18
+        },
+        "category": "usa"
+      },
+      {
+        "title": "DC sues to block 'unprecedented' New Year's Eve vote on Trump development projects",
+        "link": "https://abcnews.com/Politics/dc-sues-block-trumps-minute-push-reshape-nations/story?id=139026733",
+        "source": "ABC News",
+        "sourceDomain": "abcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The District of Columbia has filed a lawsuit seeking to block a scheduled New Year’s Eve vote on some of the Trump administration’s proposed D.C development projects.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-18T19:47:47.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 18,
+          "neuP": 82,
+          "label": "negative",
+          "confidence": 0.77
         },
         "category": "usa"
       },
@@ -5440,51 +5455,31 @@
         "category": "usa"
       },
       {
-        "title": "A massive rebuke to Trump, and MacKenzie Scott’s mega donation: The news quiz",
-        "link": "https://www.nbcnews.com/news/news-quiz/epstein-files-news-quiz-rcna615228",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
+        "title": "Vance defiant as hecklers try to overtake Turning Point speech",
+        "link": "https://www.washingtonpost.com/politics/2026/12/19/vance-defiant-hecklers-try-overtake-turning-point-speech/",
+        "source": "Washington Post",
+        "sourceDomain": "washingtonpost.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Oklahoma officers resign en masse, Britain’s prime minister announces a radical plan, and runners compete in an unusual marathon.",
+        "description": "The vice president is seeking to build his own following as President Donald Trump tests MAGA's loyalty.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-19T10:15:00.000Z",
+        "publishedAt": "2026-12-19T21:28:57.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 7.6,
-          "neuP": 92.4,
-          "label": "negative",
-          "confidence": 0.34
-        },
-        "category": "usa"
-      },
-      {
-        "title": "DC sues to block 'unprecedented' New Year's Eve vote on Trump development projects",
-        "link": "https://abcnews.com/Politics/dc-sues-block-trumps-minute-push-reshape-nations/story?id=139026733",
-        "source": "ABC News",
-        "sourceDomain": "abcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The District of Columbia has filed a lawsuit seeking to block a scheduled New Year’s Eve vote on some of the Trump administration’s proposed D.C development projects.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-18T19:47:47.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 18,
-          "neuP": 82,
-          "label": "negative",
-          "confidence": 0.77
+          "posP": 11.5,
+          "negP": 6.3,
+          "neuP": 82.2,
+          "label": "positive",
+          "confidence": 0.38
         },
         "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 6.73,
-      "neu": 85.22,
-      "neg": 8.04,
-      "count": 35
+      "pos": 6.83,
+      "neu": 85.12,
+      "neg": 8.05,
+      "count": 34
     },
     "sourceLeaderboard": [
       {
@@ -5496,17 +5491,10 @@
       },
       {
         "source": "NYT",
-        "pos": 10.42,
-        "neu": 83.22,
-        "neg": 6.36,
-        "count": 5
-      },
-      {
-        "source": "CBS News",
-        "pos": 3.88,
-        "neu": 87.52,
-        "neg": 8.6,
-        "count": 4
+        "pos": 7.85,
+        "neu": 86.4,
+        "neg": 5.75,
+        "count": 6
       },
       {
         "source": "WSJ",
@@ -5523,17 +5511,24 @@
         "count": 3
       },
       {
-        "source": "NBC News",
-        "pos": 6.57,
-        "neu": 86.77,
-        "neg": 6.67,
+        "source": "CBS News",
+        "pos": 5.17,
+        "neu": 85.63,
+        "neg": 9.2,
         "count": 3
       },
       {
         "source": "Fox News",
-        "pos": 15.25,
-        "neu": 79.9,
-        "neg": 4.85,
+        "pos": 16.05,
+        "neu": 77.15,
+        "neg": 6.8,
+        "count": 2
+      },
+      {
+        "source": "NBC News",
+        "pos": 9.85,
+        "neu": 83.95,
+        "neg": 6.2,
         "count": 2
       },
       {
@@ -5546,18 +5541,18 @@
     ],
     "topicSentiment": [
       {
-        "topic": "Campaign / Politics",
-        "pos": 4.38,
-        "neu": 87.68,
-        "neg": 7.94,
+        "topic": "Policy",
+        "pos": 7.3,
+        "neu": 84.38,
+        "neg": 8.33,
         "count": 12
       },
       {
-        "topic": "Policy",
-        "pos": 4.68,
-        "neu": 86.91,
-        "neg": 8.41,
-        "count": 10
+        "topic": "Campaign / Politics",
+        "pos": 4.77,
+        "neu": 87.25,
+        "neg": 7.97,
+        "count": 11
       },
       {
         "topic": "Foreign Policy",
@@ -5567,18 +5562,18 @@
         "count": 5
       },
       {
-        "topic": "Legal",
-        "pos": 16.93,
-        "neu": 76.55,
-        "neg": 6.52,
-        "count": 4
-      },
-      {
         "topic": "Economy",
         "pos": 8.57,
         "neu": 85.97,
         "neg": 5.47,
         "count": 3
+      },
+      {
+        "topic": "Legal",
+        "pos": 11.75,
+        "neu": 83.2,
+        "neg": 5.05,
+        "count": 2
       },
       {
         "topic": "Public Statements",
@@ -5612,28 +5607,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-19T22:15:50.255Z",
+        "label": "2026-12-20T04:18:39.687Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-19T23:15:50.255Z",
+        "label": "2026-12-20T05:18:39.687Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T00:15:50.255Z",
+        "label": "2026-12-20T06:18:39.687Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T01:15:50.255Z",
+        "label": "2026-12-20T07:18:39.687Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5642,28 +5637,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-19T22:15:50.255Z",
+        "label": "2026-12-20T04:18:39.687Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-19T23:15:50.255Z",
+        "label": "2026-12-20T05:18:39.687Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T00:15:50.255Z",
+        "label": "2026-12-20T06:18:39.687Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T01:15:50.255Z",
+        "label": "2026-12-20T07:18:39.687Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5743,7 +5738,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-20T02:15:50.256Z",
+    "generatedAt": "2026-12-20T08:18:39.688Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5864,8 +5859,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 183,
-      "potusArticles": 35,
+      "usaArticles": 184,
+      "potusArticles": 34,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
