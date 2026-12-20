@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T08:18:39.683Z",
+  "generatedAt": "2026-12-20T14:39:25.453Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 184,
-    "potusArticles": 34
+    "usaArticles": 182,
+    "potusArticles": 33
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-20T04:18:39.684Z",
+          "label": "2026-12-20T10:39:25.454Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T05:18:39.684Z",
+          "label": "2026-12-20T11:39:25.454Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T06:18:39.684Z",
+          "label": "2026-12-20T12:39:25.454Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T07:18:39.684Z",
+          "label": "2026-12-20T13:39:25.454Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-20T04:18:39.684Z",
+          "label": "2026-12-20T10:39:25.454Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T05:18:39.684Z",
+          "label": "2026-12-20T11:39:25.454Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T06:18:39.684Z",
+          "label": "2026-12-20T12:39:25.454Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T07:18:39.684Z",
+          "label": "2026-12-20T13:39:25.454Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,31 +4555,31 @@
       }
     ],
     "sentiment": {
-      "pos": 8.26,
-      "neu": 81.47,
-      "neg": 10.27,
-      "count": 184
+      "pos": 8.61,
+      "neu": 81.34,
+      "neg": 10.05,
+      "count": 182
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 9.78,
-        "neu": 81.68,
-        "neg": 8.54,
+        "pos": 9.38,
+        "neu": 81.25,
+        "neg": 9.38,
         "count": 41
       },
       {
         "source": "Fox News",
-        "pos": 10.62,
-        "neu": 78.5,
-        "neg": 10.87,
+        "pos": 10.63,
+        "neu": 77.17,
+        "neg": 12.2,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 6.65,
-        "neu": 81.83,
-        "neg": 11.52,
+        "pos": 10.02,
+        "neu": 81.1,
+        "neg": 8.88,
         "count": 26
       },
       {
@@ -4591,24 +4591,24 @@
       },
       {
         "source": "ABC News",
-        "pos": 7.4,
-        "neu": 81.28,
-        "neg": 11.32,
+        "pos": 7.09,
+        "neu": 83.81,
+        "neg": 9.1,
         "count": 20
       },
       {
         "source": "Washington Post",
-        "pos": 6.85,
-        "neu": 84.76,
-        "neg": 8.4,
+        "pos": 7.23,
+        "neu": 84.87,
+        "neg": 7.9,
         "count": 20
       },
       {
         "source": "NYT",
-        "pos": 8.91,
-        "neu": 82.18,
-        "neg": 8.91,
-        "count": 19
+        "pos": 8.41,
+        "neu": 81.99,
+        "neg": 9.59,
+        "count": 17
       },
       {
         "source": "NPR",
@@ -4635,19 +4635,24 @@
     "industryLeaderboard": {
       "rows": [
         {
-          "name": "Utilities",
-          "bias": -15.38,
-          "count": 6
-        },
-        {
           "name": "Communication",
           "bias": -14,
           "count": 1
         },
         {
-          "name": "Manufacturing",
-          "bias": -7.7,
-          "count": 3
+          "name": "Utilities",
+          "bias": -13.15,
+          "count": 4
+        },
+        {
+          "name": "Healthcare",
+          "bias": -9.7,
+          "count": 10
+        },
+        {
+          "name": "Materials",
+          "bias": -6.1,
+          "count": 2
         },
         {
           "name": "Real Estate",
@@ -4655,24 +4660,24 @@
           "count": 1
         },
         {
-          "name": "Healthcare",
-          "bias": -5.4,
-          "count": 11
+          "name": "Manufacturing",
+          "bias": 4.9,
+          "count": 2
         },
         {
           "name": "Finance",
-          "bias": -4.04,
-          "count": 17
+          "bias": -3.08,
+          "count": 18
         },
         {
           "name": "Technology",
-          "bias": -2.33,
-          "count": 146
+          "bias": -2.04,
+          "count": 138
         },
         {
           "name": "Energy",
-          "bias": 1.11,
-          "count": 12
+          "bias": -0.99,
+          "count": 17
         }
       ],
       "pos": [
@@ -4680,72 +4685,77 @@
           "name": "Real Estate",
           "bias": 5.9,
           "count": 1
+        },
+        {
+          "name": "Manufacturing",
+          "bias": 4.9,
+          "count": 2
         }
       ],
       "neu": [
         {
-          "name": "Healthcare",
-          "bias": -5.4,
-          "count": 11
+          "name": "Materials",
+          "bias": -6.1,
+          "count": 2
         },
         {
           "name": "Finance",
-          "bias": -4.04,
-          "count": 17
+          "bias": -3.08,
+          "count": 18
         },
         {
           "name": "Technology",
-          "bias": -2.33,
-          "count": 146
+          "bias": -2.04,
+          "count": 138
         }
       ],
       "neg": [
-        {
-          "name": "Utilities",
-          "bias": -15.38,
-          "count": 6
-        },
         {
           "name": "Communication",
           "bias": -14,
           "count": 1
         },
         {
-          "name": "Manufacturing",
-          "bias": -7.7,
-          "count": 3
+          "name": "Utilities",
+          "bias": -13.15,
+          "count": 4
+        },
+        {
+          "name": "Healthcare",
+          "bias": -9.7,
+          "count": 10
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-20T04:18:39.685Z",
-          "pos": 9,
-          "neu": 82,
-          "neg": 9,
-          "count": 5
-        },
-        {
-          "label": "2026-12-20T05:18:39.685Z",
-          "pos": 27,
-          "neu": 69,
-          "neg": 4,
+          "label": "2026-12-20T10:39:25.458Z",
+          "pos": 8,
+          "neu": 89,
+          "neg": 3,
           "count": 1
         },
         {
-          "label": "2026-12-20T06:18:39.685Z",
-          "pos": 12,
+          "label": "2026-12-20T11:39:25.458Z",
+          "pos": 9,
           "neu": 81,
-          "neg": 7,
-          "count": 4
+          "neg": 10,
+          "count": 9
         },
         {
-          "label": "2026-12-20T07:18:39.685Z",
-          "pos": 21,
-          "neu": 71,
-          "neg": 8,
-          "count": 3
+          "label": "2026-12-20T12:39:25.458Z",
+          "pos": 14,
+          "neu": 75,
+          "neg": 11,
+          "count": 17
+        },
+        {
+          "label": "2026-12-20T13:39:25.458Z",
+          "pos": 10,
+          "neu": 83,
+          "neg": 7,
+          "count": 28
         }
       ]
     }
@@ -4953,42 +4963,42 @@
         "category": "world"
       },
       {
-        "title": "The bill Washington couldn't kill: Senate passes Protect College Sports Act, awaits Trump's signature",
-        "link": "https://www.foxnews.com/outkick-sports/bill-washington-couldnt-kill-senate-passes-protect-college-sports-act-awaits-trumps-signature",
+        "title": "Trump’s own party delivers a ‘danger sign’ before Democrats even get their hands on Congress",
+        "link": "https://www.foxnews.com/politics/trumps-own-party-delivers-danger-sign-before-democrats-get-hands-congress",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Sen. Ted Cruz and Maria Cantwell's Protect College Sports Act adds a five-year eligibility framework and a $200 million catastrophic injury fund.",
+        "description": "Lawmakers voted 415–5 in the House and 98–1 in the Senate to override President Donald Trump's veto of the Epstein Files Transparency Act II.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T07:21:33.000Z",
+        "publishedAt": "2026-12-20T14:00:31.000Z",
         "sentiment": {
-          "posP": 23.1,
-          "negP": 13.6,
-          "neuP": 63.3,
+          "posP": 6.8,
+          "negP": 0,
+          "neuP": 93.2,
           "label": "positive",
-          "confidence": 0.5
+          "confidence": 0.4
         },
         "category": "usa"
       },
       {
-        "title": "Congress Gives Final Approval to Landmark College Sports Bill",
-        "link": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
+        "title": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
+        "link": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The Senate passed the legislation, clearing it for President Trump’s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.",
+        "description": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T06:51:42.000Z",
+        "publishedAt": "2026-12-20T12:26:37.000Z",
         "sentiment": {
-          "posP": 10.7,
-          "negP": 9,
-          "neuP": 80.3,
-          "label": "neutral",
-          "confidence": 0.08
+          "posP": 4.8,
+          "negP": 27.8,
+          "neuP": 67.4,
+          "label": "negative",
+          "confidence": 0.88
         },
         "category": "usa"
       }
@@ -5195,22 +5205,62 @@
         "category": "world"
       },
       {
-        "title": "The bill Washington couldn't kill: Senate passes Protect College Sports Act, awaits Trump's signature",
-        "link": "https://www.foxnews.com/outkick-sports/bill-washington-couldnt-kill-senate-passes-protect-college-sports-act-awaits-trumps-signature",
+        "title": "Trump’s own party delivers a ‘danger sign’ before Democrats even get their hands on Congress",
+        "link": "https://www.foxnews.com/politics/trumps-own-party-delivers-danger-sign-before-democrats-get-hands-congress",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Sen. Ted Cruz and Maria Cantwell's Protect College Sports Act adds a five-year eligibility framework and a $200 million catastrophic injury fund.",
+        "description": "Lawmakers voted 415–5 in the House and 98–1 in the Senate to override President Donald Trump's veto of the Epstein Files Transparency Act II.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T07:21:33.000Z",
+        "publishedAt": "2026-12-20T14:00:31.000Z",
         "sentiment": {
-          "posP": 23.1,
-          "negP": 13.6,
-          "neuP": 63.3,
+          "posP": 6.8,
+          "negP": 0,
+          "neuP": 93.2,
           "label": "positive",
-          "confidence": 0.5
+          "confidence": 0.4
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
+        "link": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-20T12:26:37.000Z",
+        "sentiment": {
+          "posP": 4.8,
+          "negP": 27.8,
+          "neuP": 67.4,
+          "label": "negative",
+          "confidence": 0.88
+        },
+        "category": "usa"
+      },
+      {
+        "title": "10 Ways Science Is Under Siege",
+        "link": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "President Trump has shaken the American research engine to its core.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-20T13:41:48.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 7.5,
+          "neuP": 92.5,
+          "label": "neutral",
+          "confidence": 0.08
         },
         "category": "usa"
       },
@@ -5224,7 +5274,7 @@
         "description": "The Senate passed the legislation, clearing it for President Trump’s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T06:51:42.000Z",
+        "publishedAt": "2026-12-20T06:51:43.000Z",
         "sentiment": {
           "posP": 10.7,
           "negP": 9,
@@ -5235,122 +5285,102 @@
         "category": "usa"
       },
       {
-        "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
-        "link": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
+        "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+        "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.",
+        "description": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T00:45:50.000Z",
+        "publishedAt": "2026-12-20T10:00:38.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 7.1,
-          "neuP": 92.9,
-          "label": "negative",
-          "confidence": 0.44
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump’s Oddest Decorating Plan? Paint a Granite Landmark White.",
-        "link": "https://www.nytimes.com/2026/12/18/arts/design/trump-eisenhower-building-granite.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "A fresh lawsuit challenges the president’s plans to remake sites around the capital, including the lesser-known Eisenhower Executive Office Building.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-18T19:46:19.000Z",
-        "sentiment": {
-          "posP": 16.4,
-          "negP": 6.4,
-          "neuP": 77.2,
-          "label": "positive",
-          "confidence": 0.25
-        },
-        "category": "usa"
-      },
-      {
-        "title": "For Trump, the Reckoning Is Almost Here",
-        "link": "https://www.nytimes.com/2026/12/18/opinion/maga-democrats-trump-money-accountability.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Democrats have to figure out how to redress this administration’s iniquities without getting stuck in a partisan tit-for-tat.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-18T20:14:41.000Z",
-        "sentiment": {
-          "posP": 7,
           "negP": 0,
-          "neuP": 93,
+          "neuP": 100,
           "label": "neutral",
-          "confidence": 0.19
+          "confidence": 0
         },
         "category": "usa"
       },
       {
-        "title": "Watch: Mike Waltz talks Trump administration's plans in Cuba",
-        "link": "https://www.cbsnews.com/video/watch-mike-waltz-talks-trump-administrations-plans-in-cuba/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
+        "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
+        "link": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Ambassador to the United Nations Mike Waltz sat down with CBS News' Aaron MacLean on the \"School of War\" podcast to discuss the Trump administration's plans in Cuba amid reports that U.S. troops are being sent to Guantanamo Bay for training. Waltz is set to become the new White House press secretary starting in January. Watch the full exchange.",
+        "description": "Republicans devoted to President Trump retained control of the City Council in Huntington Beach, Calif., long a conservative enclave in a liberal state. Mindful of the sweeping Democratic gains all around them, they pledge to govern with more comity.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-19T22:18:00.000Z",
+        "publishedAt": "2026-12-20T10:01:23.000Z",
         "sentiment": {
-          "posP": 3.9,
-          "negP": 5.4,
-          "neuP": 90.7,
-          "label": "negative",
-          "confidence": 0.27
-        },
-        "category": "usa"
-      },
-      {
-        "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
-        "link": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The strike was the latest by the military since the Trump administration began targeting ships allegedly involved in the South American drug trade.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-19T19:26:14.000Z",
-        "sentiment": {
-          "posP": 7.6,
-          "negP": 8.2,
-          "neuP": 84.2,
+          "posP": 12.4,
+          "negP": 0,
+          "neuP": 87.6,
           "label": "positive",
-          "confidence": 0.2
+          "confidence": 0.64
         },
         "category": "usa"
       },
       {
-        "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-        "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
+        "title": "Top U.S. posts at U.N. about to be vacant amid turmoil, harassment allegations",
+        "link": "https://www.cbsnews.com/news/us-posts-united-nations-vacant-turmoil-racist-sexist-harassment-diplomat/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+        "description": "The ex-U.N. ambassador is about to be White House press secretary and his deputy has been fired. A third Trump administration official at the U.N. has been under scrutiny over complaints of harassment.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-18T22:43:03.000Z",
+        "publishedAt": "2026-12-20T12:15:01.000Z",
+        "sentiment": {
+          "posP": 3.2,
+          "negP": 27.9,
+          "neuP": 68.9,
+          "label": "negative",
+          "confidence": 0.93
+        },
+        "category": "usa"
+      },
+      {
+        "title": "JD Vance Heckled During Speech With ‘Never Vance’ Chants",
+        "link": "https://www.today.com/video/jd-vance-heckled-during-speech-with-never-vance-chants-275611717931",
+        "source": "NBC News",
+        "sourceDomain": "today.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Vice President JD Vance, a potential candidate for the 2028 presidential nomination, confronted young voters that booed him at a Turning Point USA event in Phoenix on Saturday, acknowledging “there are people who wish we made even more progress over the last couple years.” The discontent comes as Republican lawmakers overwhelmingly rejected President Donald Trump’s veto of an Epstein transparency measure that is now law. NBC’s Kelly O’Donnell reports for Sunday TODAY.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-20T14:16:40.000Z",
         "sentiment": {
           "posP": 6.7,
-          "negP": 4.4,
-          "neuP": 88.9,
+          "negP": 7.6,
+          "neuP": 85.7,
           "label": "neutral",
-          "confidence": 0.18
+          "confidence": 0.05
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+        "link": "https://abcnews.com/US/wireStory/congress-approves-sweeping-overhaul-college-sports-sending-trump-139070339",
+        "source": "ABC News",
+        "sourceDomain": "abcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The Senate has approved a sweeping overhaul of college sports, sending the legislation to President Donald Trump's desk for his signature",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-20T08:28:16.000Z",
+        "sentiment": {
+          "posP": 15.9,
+          "negP": 0,
+          "neuP": 84.1,
+          "label": "positive",
+          "confidence": 0.67
         },
         "category": "usa"
       },
@@ -5371,6 +5401,26 @@
           "neuP": 82,
           "label": "negative",
           "confidence": 0.77
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Nvidia board says it spoke to Clayton and Bessent after Huang resigned",
+        "link": "https://abcnews.com/Politics/nvidia-board-spoke-clayton-bessent-after-huang-resigned/story?id=139049233",
+        "source": "ABC News",
+        "sourceDomain": "abcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The board doesn't mention Trump, who said he \"made the deal\" to reinstate Huang.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-19T03:20:07.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 7.4,
+          "neuP": 92.6,
+          "label": "negative",
+          "confidence": 0.25
         },
         "category": "usa"
       },
@@ -5433,68 +5483,28 @@
           "confidence": 0.48
         },
         "category": "usa"
-      },
-      {
-        "title": "Canada Is Becoming a Fentanyl Exporter, and a Target for Trump",
-        "link": "https://www.wsj.com/articles/canada-fentanyl-increase-organized-crime-00886863",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The drug is increasingly manufactured in and trafficked from the U.S.’s northern neighbor, though the numbers remain small compared with Mexico.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2025-01-24T22:56:00.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Vance defiant as hecklers try to overtake Turning Point speech",
-        "link": "https://www.washingtonpost.com/politics/2026/12/19/vance-defiant-hecklers-try-overtake-turning-point-speech/",
-        "source": "Washington Post",
-        "sourceDomain": "washingtonpost.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The vice president is seeking to build his own following as President Donald Trump tests MAGA's loyalty.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-19T21:28:57.000Z",
-        "sentiment": {
-          "posP": 11.5,
-          "negP": 6.3,
-          "neuP": 82.2,
-          "label": "positive",
-          "confidence": 0.38
-        },
-        "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 6.83,
-      "neu": 85.12,
-      "neg": 8.05,
-      "count": 34
+      "pos": 6.08,
+      "neu": 85.73,
+      "neg": 8.19,
+      "count": 33
     },
     "sourceLeaderboard": [
       {
         "source": "Washington Post",
-        "pos": 7.42,
-        "neu": 84.66,
-        "neg": 7.92,
-        "count": 11
+        "pos": 8.1,
+        "neu": 85.59,
+        "neg": 6.31,
+        "count": 8
       },
       {
         "source": "NYT",
-        "pos": 7.85,
-        "neu": 86.4,
-        "neg": 5.75,
-        "count": 6
+        "pos": 5.84,
+        "neu": 86.11,
+        "neg": 8.04,
+        "count": 7
       },
       {
         "source": "WSJ",
@@ -5511,24 +5521,31 @@
         "count": 3
       },
       {
-        "source": "CBS News",
-        "pos": 5.17,
-        "neu": 85.63,
-        "neg": 9.2,
+        "source": "ABC News",
+        "pos": 5.3,
+        "neu": 86.23,
+        "neg": 8.47,
         "count": 3
       },
       {
         "source": "Fox News",
-        "pos": 16.05,
-        "neu": 77.15,
-        "neg": 6.8,
+        "pos": 7.9,
+        "neu": 92.1,
+        "neg": 0,
         "count": 2
       },
       {
         "source": "NBC News",
         "pos": 9.85,
-        "neu": 83.95,
-        "neg": 6.2,
+        "neu": 82.35,
+        "neg": 7.8,
+        "count": 2
+      },
+      {
+        "source": "CBS News",
+        "pos": 3.6,
+        "neu": 75.45,
+        "neg": 20.95,
         "count": 2
       },
       {
@@ -5541,18 +5558,18 @@
     ],
     "topicSentiment": [
       {
-        "topic": "Policy",
-        "pos": 7.3,
-        "neu": 84.38,
-        "neg": 8.33,
-        "count": 12
+        "topic": "Campaign / Politics",
+        "pos": 6.31,
+        "neu": 88.24,
+        "neg": 5.45,
+        "count": 15
       },
       {
-        "topic": "Campaign / Politics",
-        "pos": 4.77,
-        "neu": 87.25,
-        "neg": 7.97,
-        "count": 11
+        "topic": "Policy",
+        "pos": 4.4,
+        "neu": 83.92,
+        "neg": 11.68,
+        "count": 10
       },
       {
         "topic": "Foreign Policy",
@@ -5563,16 +5580,9 @@
       },
       {
         "topic": "Economy",
-        "pos": 8.57,
-        "neu": 85.97,
-        "neg": 5.47,
-        "count": 3
-      },
-      {
-        "topic": "Legal",
-        "pos": 11.75,
-        "neu": 83.2,
-        "neg": 5.05,
+        "pos": 9.5,
+        "neu": 84.5,
+        "neg": 6,
         "count": 2
       },
       {
@@ -5607,28 +5617,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-20T04:18:39.687Z",
+        "label": "2026-12-20T10:39:25.461Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T05:18:39.687Z",
+        "label": "2026-12-20T11:39:25.461Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T06:18:39.687Z",
+        "label": "2026-12-20T12:39:25.461Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T07:18:39.687Z",
+        "label": "2026-12-20T13:39:25.461Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5637,28 +5647,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-20T04:18:39.687Z",
+        "label": "2026-12-20T10:39:25.461Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T05:18:39.687Z",
+        "label": "2026-12-20T11:39:25.461Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T06:18:39.687Z",
+        "label": "2026-12-20T12:39:25.461Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T07:18:39.687Z",
+        "label": "2026-12-20T13:39:25.461Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5738,7 +5748,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-20T08:18:39.688Z",
+    "generatedAt": "2026-12-20T14:39:25.463Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5859,8 +5869,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 184,
-      "potusArticles": 34,
+      "usaArticles": 182,
+      "potusArticles": 33,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
