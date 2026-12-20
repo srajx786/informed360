@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-19T23:23:47.054Z",
+  "generatedAt": "2026-12-20T02:15:50.250Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 182,
-    "potusArticles": 39
+    "usaArticles": 183,
+    "potusArticles": 35
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-19T19:23:47.054Z",
+          "label": "2026-12-19T22:15:50.251Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-19T20:23:47.054Z",
+          "label": "2026-12-19T23:15:50.251Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-19T21:23:47.054Z",
+          "label": "2026-12-20T00:15:50.251Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-19T22:23:47.054Z",
+          "label": "2026-12-20T01:15:50.251Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-19T19:23:47.054Z",
+          "label": "2026-12-19T22:15:50.251Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-19T20:23:47.054Z",
+          "label": "2026-12-19T23:15:50.251Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-19T21:23:47.054Z",
+          "label": "2026-12-20T00:15:50.251Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-19T22:23:47.054Z",
+          "label": "2026-12-20T01:15:50.251Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,31 +4555,31 @@
       }
     ],
     "sentiment": {
-      "pos": 8.47,
-      "neu": 80.8,
-      "neg": 10.73,
-      "count": 182
+      "pos": 8.16,
+      "neu": 80.89,
+      "neg": 10.95,
+      "count": 183
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 9.58,
-        "neu": 81.47,
-        "neg": 8.96,
-        "count": 39
+        "pos": 10.36,
+        "neu": 81.57,
+        "neg": 8.06,
+        "count": 40
       },
       {
         "source": "Fox News",
-        "pos": 12.13,
-        "neu": 76.72,
-        "neg": 11.15,
+        "pos": 10.5,
+        "neu": 76.63,
+        "neg": 12.87,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 7.63,
-        "neu": 80.6,
-        "neg": 11.77,
+        "pos": 5.79,
+        "neu": 81.4,
+        "neg": 12.81,
         "count": 26
       },
       {
@@ -4591,9 +4591,9 @@
       },
       {
         "source": "ABC News",
-        "pos": 6.65,
-        "neu": 81.05,
-        "neg": 12.31,
+        "pos": 6.76,
+        "neu": 81.78,
+        "neg": 11.46,
         "count": 20
       },
       {
@@ -4605,9 +4605,9 @@
       },
       {
         "source": "NYT",
-        "pos": 8.93,
-        "neu": 80.59,
-        "neg": 10.48,
+        "pos": 8.82,
+        "neu": 79.51,
+        "neg": 11.68,
         "count": 19
       },
       {
@@ -4635,19 +4635,14 @@
     "industryLeaderboard": {
       "rows": [
         {
-          "name": "Utilities",
-          "bias": -14.25,
-          "count": 4
-        },
-        {
           "name": "Communication",
           "bias": -14,
           "count": 1
         },
         {
-          "name": "Manufacturing",
-          "bias": -11.68,
-          "count": 4
+          "name": "Utilities",
+          "bias": -13.26,
+          "count": 5
         },
         {
           "name": "Real Estate",
@@ -4655,24 +4650,29 @@
           "count": 2
         },
         {
+          "name": "Manufacturing",
+          "bias": -7.7,
+          "count": 3
+        },
+        {
           "name": "Healthcare",
-          "bias": -6.59,
+          "bias": -5.01,
           "count": 11
         },
         {
           "name": "Finance",
-          "bias": -4.19,
-          "count": 19
+          "bias": -4.43,
+          "count": 18
         },
         {
           "name": "Energy",
-          "bias": 3.48,
+          "bias": 2.82,
           "count": 11
         },
         {
           "name": "Technology",
-          "bias": -1.98,
-          "count": 145
+          "bias": -2.71,
+          "count": 143
         }
       ],
       "pos": [
@@ -4683,74 +4683,74 @@
         },
         {
           "name": "Energy",
-          "bias": 3.48,
+          "bias": 2.82,
           "count": 11
         }
       ],
       "neu": [
         {
           "name": "Healthcare",
-          "bias": -6.59,
+          "bias": -5.01,
           "count": 11
         },
         {
           "name": "Finance",
-          "bias": -4.19,
-          "count": 19
+          "bias": -4.43,
+          "count": 18
         },
         {
           "name": "Technology",
-          "bias": -1.98,
-          "count": 145
+          "bias": -2.71,
+          "count": 143
         }
       ],
       "neg": [
-        {
-          "name": "Utilities",
-          "bias": -14.25,
-          "count": 4
-        },
         {
           "name": "Communication",
           "bias": -14,
           "count": 1
         },
         {
+          "name": "Utilities",
+          "bias": -13.26,
+          "count": 5
+        },
+        {
           "name": "Manufacturing",
-          "bias": -11.68,
-          "count": 4
+          "bias": -7.7,
+          "count": 3
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-19T19:23:47.055Z",
+          "label": "2026-12-19T22:15:50.253Z",
           "pos": 9,
-          "neu": 82,
-          "neg": 10,
-          "count": 7
+          "neu": 85,
+          "neg": 5,
+          "count": 8
         },
         {
-          "label": "2026-12-19T20:23:47.055Z",
-          "pos": 9,
-          "neu": 79,
-          "neg": 12,
-          "count": 7
-        },
-        {
-          "label": "2026-12-19T21:23:47.055Z",
-          "pos": 10,
+          "label": "2026-12-19T23:15:50.253Z",
+          "pos": 11,
           "neu": 78,
-          "neg": 12,
-          "count": 16
+          "neg": 11,
+          "count": 9
         },
         {
-          "label": "2026-12-19T22:23:47.055Z",
-          "pos": 9,
-          "neu": 83,
-          "neg": 8,
-          "count": 6
+          "label": "2026-12-20T00:15:50.253Z",
+          "pos": 3,
+          "neu": 84,
+          "neg": 13,
+          "count": 8
+        },
+        {
+          "label": "2026-12-20T01:15:50.253Z",
+          "pos": 7,
+          "neu": 84,
+          "neg": 9,
+          "count": 8
         }
       ]
     }
@@ -4978,22 +4978,22 @@
         "category": "usa"
       },
       {
-        "title": "FBI Director Kash Patel vows crackdown on violent NYC subway offenders, urges cities to call Trump for help",
-        "link": "https://www.foxnews.com/media/fbi-director-kash-patel-vows-crackdown-violent-nyc-subway-offenders-urges-cities-call-trump-help",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
+        "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
+        "link": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "FBI Director Kash Patel says Operation Safe Passage will target violent subway offenders in New York City, urging major cities to request federal help.",
+        "description": "“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-19T21:24:26.000Z",
+        "publishedAt": "2026-12-20T00:45:50.000Z",
         "sentiment": {
-          "posP": 14.8,
-          "negP": 22.8,
-          "neuP": 62.4,
+          "posP": 0,
+          "negP": 7.1,
+          "neuP": 92.9,
           "label": "negative",
-          "confidence": 0.67
+          "confidence": 0.44
         },
         "category": "usa"
       }
@@ -5220,46 +5220,6 @@
         "category": "usa"
       },
       {
-        "title": "FBI Director Kash Patel vows crackdown on violent NYC subway offenders, urges cities to call Trump for help",
-        "link": "https://www.foxnews.com/media/fbi-director-kash-patel-vows-crackdown-violent-nyc-subway-offenders-urges-cities-call-trump-help",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "FBI Director Kash Patel says Operation Safe Passage will target violent subway offenders in New York City, urging major cities to request federal help.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-19T21:24:26.000Z",
-        "sentiment": {
-          "posP": 14.8,
-          "negP": 22.8,
-          "neuP": 62.4,
-          "label": "negative",
-          "confidence": 0.67
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Melania demands apology after Massie suggests 'there's something really embarrassing' to her in Epstein files",
-        "link": "https://www.foxnews.com/politics/melania-demands-apology-massie-suggests-something-really-embarrassing-epstein-files",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "First lady Melania Trump calls for Rep. Thomas Massie to apologize for suggesting that there is something in the Epstein files that would be \"embarrassing\" to her.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-19T19:31:13.000Z",
-        "sentiment": {
-          "posP": 5.8,
-          "negP": 6.5,
-          "neuP": 87.7,
-          "label": "negative",
-          "confidence": 0.32
-        },
-        "category": "usa"
-      },
-      {
         "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
         "link": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
         "source": "NYT",
@@ -5269,7 +5229,7 @@
         "description": "“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-19T17:01:05.000Z",
+        "publishedAt": "2026-12-20T00:45:50.000Z",
         "sentiment": {
           "posP": 0,
           "negP": 7.1,
@@ -5320,42 +5280,82 @@
         "category": "usa"
       },
       {
-        "title": "Trump Is Scrooged",
-        "link": "https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "Watch: Mike Waltz talks Trump administration's plans in Cuba",
+        "link": "https://www.cbsnews.com/video/watch-mike-waltz-talks-trump-administrations-plans-in-cuba/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The president doesn’t have a ghost of a chance with Democrats coming into power.",
+        "description": "Ambassador to the United Nations Mike Waltz sat down with CBS News' Aaron MacLean on the \"School of War\" podcast to discuss the Trump administration's plans in Cuba amid reports that U.S. troops are being sent to Guantanamo Bay for training. Waltz is set to become the new White House press secretary starting in January. Watch the full exchange.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-19T12:00:19.000Z",
+        "publishedAt": "2026-12-19T22:18:00.000Z",
         "sentiment": {
-          "posP": 11.6,
-          "negP": 13.3,
-          "neuP": 75.1,
-          "label": "neutral",
-          "confidence": 0.08
+          "posP": 3.9,
+          "negP": 5.4,
+          "neuP": 90.7,
+          "label": "negative",
+          "confidence": 0.27
         },
         "category": "usa"
       },
       {
-        "title": "Trump’s Way of Doing Things Is Over",
-        "link": "https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
+        "link": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "American politics is at a turning point. Robert Siegel, E.J. Dionne Jr. and Christine Rosen takes stock of the year and looks ahead to what’s next.",
+        "description": "The strike was the latest by the military since the Trump administration began targeting ships allegedly involved in the South American drug trade.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-19T17:11:27.000Z",
+        "publishedAt": "2026-12-19T19:26:14.000Z",
+        "sentiment": {
+          "posP": 7.6,
+          "negP": 8.2,
+          "neuP": 84.2,
+          "label": "positive",
+          "confidence": 0.2
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump says he'll sign farm bill amid congressional Epstein files rebuke",
+        "link": "https://www.cbsnews.com/video/trump-says-hell-sign-farm-bill-amid-congressional-epstein-files-rebuke/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Republicans turned against President Trump by overriding his veto of an Epstein bill and joining Democrats in grilling Commerce Secretary Howard Lutnick on the Nvidia chip-smuggling scandal. Cristian Benavides reports.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-19T15:44:00.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 0,
-          "neuP": 100,
+          "negP": 6.8,
+          "neuP": 93.2,
+          "label": "negative",
+          "confidence": 0.44
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+        "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-18T22:43:03.000Z",
+        "sentiment": {
+          "posP": 6.7,
+          "negP": 4.4,
+          "neuP": 88.9,
           "label": "neutral",
-          "confidence": 0
+          "confidence": 0.18
         },
         "category": "usa"
       },
@@ -5440,51 +5440,51 @@
         "category": "usa"
       },
       {
-        "title": "Watch: Mike Waltz talks Trump administration's plans in Cuba",
-        "link": "https://www.cbsnews.com/video/watch-mike-waltz-talks-trump-administrations-plans-in-cuba/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
+        "title": "A massive rebuke to Trump, and MacKenzie Scott’s mega donation: The news quiz",
+        "link": "https://www.nbcnews.com/news/news-quiz/epstein-files-news-quiz-rcna615228",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Ambassador to the United Nations Mike Waltz sat down with CBS News' Aaron MacLean on the \"School of War\" podcast to discuss the Trump administration's plans in Cuba amid reports that U.S. troops are being sent to Guantanamo Bay for training. Waltz is set to become the new White House press secretary starting in January. Watch the full exchange.",
+        "description": "Oklahoma officers resign en masse, Britain’s prime minister announces a radical plan, and runners compete in an unusual marathon.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-19T22:18:00.000Z",
+        "publishedAt": "2026-12-19T10:15:00.000Z",
         "sentiment": {
-          "posP": 3.9,
-          "negP": 5.4,
-          "neuP": 90.7,
+          "posP": 0,
+          "negP": 7.6,
+          "neuP": 92.4,
           "label": "negative",
-          "confidence": 0.27
+          "confidence": 0.34
         },
         "category": "usa"
       },
       {
-        "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
-        "link": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
+        "title": "DC sues to block 'unprecedented' New Year's Eve vote on Trump development projects",
+        "link": "https://abcnews.com/Politics/dc-sues-block-trumps-minute-push-reshape-nations/story?id=139026733",
+        "source": "ABC News",
+        "sourceDomain": "abcnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The strike was the latest by the military since the Trump administration began targeting ships allegedly involved in the South American drug trade.",
+        "description": "The District of Columbia has filed a lawsuit seeking to block a scheduled New Year’s Eve vote on some of the Trump administration’s proposed D.C development projects.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-19T19:26:14.000Z",
+        "publishedAt": "2026-12-18T19:47:47.000Z",
         "sentiment": {
-          "posP": 7.6,
-          "negP": 8.2,
-          "neuP": 84.2,
-          "label": "positive",
-          "confidence": 0.2
+          "posP": 0,
+          "negP": 18,
+          "neuP": 82,
+          "label": "negative",
+          "confidence": 0.77
         },
         "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 6.87,
-      "neu": 84.82,
-      "neg": 8.31,
-      "count": 39
+      "pos": 6.73,
+      "neu": 85.22,
+      "neg": 8.04,
+      "count": 35
     },
     "sourceLeaderboard": [
       {
@@ -5496,17 +5496,10 @@
       },
       {
         "source": "NYT",
-        "pos": 9.1,
-        "neu": 84.46,
-        "neg": 6.44,
-        "count": 7
-      },
-      {
-        "source": "Fox News",
-        "pos": 12.77,
-        "neu": 77.48,
-        "neg": 9.75,
-        "count": 4
+        "pos": 10.42,
+        "neu": 83.22,
+        "neg": 6.36,
+        "count": 5
       },
       {
         "source": "CBS News",
@@ -5537,6 +5530,13 @@
         "count": 3
       },
       {
+        "source": "Fox News",
+        "pos": 15.25,
+        "neu": 79.9,
+        "neg": 4.85,
+        "count": 2
+      },
+      {
         "source": "Bloomberg",
         "pos": 3,
         "neu": 88,
@@ -5547,10 +5547,10 @@
     "topicSentiment": [
       {
         "topic": "Campaign / Politics",
-        "pos": 5.29,
-        "neu": 86.09,
-        "neg": 8.62,
-        "count": 16
+        "pos": 4.38,
+        "neu": 87.68,
+        "neg": 7.94,
+        "count": 12
       },
       {
         "topic": "Policy",
@@ -5612,28 +5612,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-19T19:23:47.057Z",
+        "label": "2026-12-19T22:15:50.255Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-19T20:23:47.057Z",
+        "label": "2026-12-19T23:15:50.255Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-19T21:23:47.057Z",
+        "label": "2026-12-20T00:15:50.255Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-19T22:23:47.057Z",
+        "label": "2026-12-20T01:15:50.255Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5642,28 +5642,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-19T19:23:47.057Z",
+        "label": "2026-12-19T22:15:50.255Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-19T20:23:47.057Z",
+        "label": "2026-12-19T23:15:50.255Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-19T21:23:47.057Z",
+        "label": "2026-12-20T00:15:50.255Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-19T22:23:47.057Z",
+        "label": "2026-12-20T01:15:50.255Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5743,7 +5743,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-19T23:23:47.057Z",
+    "generatedAt": "2026-12-20T02:15:50.256Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5864,8 +5864,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 182,
-      "potusArticles": 39,
+      "usaArticles": 183,
+      "potusArticles": 35,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
