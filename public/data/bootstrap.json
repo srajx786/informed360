@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T18:54:02.846Z",
+  "generatedAt": "2026-12-20T22:14:38.885Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 185,
+    "usaArticles": 183,
     "potusArticles": 42
   },
   "version": 1,
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-20T14:54:02.847Z",
+          "label": "2026-12-20T18:14:38.886Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T15:54:02.847Z",
+          "label": "2026-12-20T19:14:38.886Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T16:54:02.847Z",
+          "label": "2026-12-20T20:14:38.886Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T17:54:02.847Z",
+          "label": "2026-12-20T21:14:38.886Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-20T14:54:02.847Z",
+          "label": "2026-12-20T18:14:38.886Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T15:54:02.847Z",
+          "label": "2026-12-20T19:14:38.886Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T16:54:02.847Z",
+          "label": "2026-12-20T20:14:38.886Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T17:54:02.847Z",
+          "label": "2026-12-20T21:14:38.886Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,31 +4555,31 @@
       }
     ],
     "sentiment": {
-      "pos": 8.07,
-      "neu": 82.21,
-      "neg": 9.73,
-      "count": 185
+      "pos": 7.38,
+      "neu": 83.05,
+      "neg": 9.57,
+      "count": 183
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 10.82,
-        "neu": 80.9,
-        "neg": 8.28,
+        "pos": 9.84,
+        "neu": 82.26,
+        "neg": 7.9,
         "count": 43
       },
       {
         "source": "Fox News",
-        "pos": 8.53,
-        "neu": 80.37,
-        "neg": 11.1,
+        "pos": 6.45,
+        "neu": 81.84,
+        "neg": 11.7,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 5.2,
-        "neu": 87.14,
-        "neg": 7.66,
+        "pos": 5.16,
+        "neu": 88.45,
+        "neg": 6.38,
         "count": 26
       },
       {
@@ -4591,24 +4591,24 @@
       },
       {
         "source": "ABC News",
-        "pos": 6.93,
-        "neu": 81.94,
-        "neg": 11.13,
+        "pos": 7.75,
+        "neu": 81.14,
+        "neg": 11.11,
         "count": 20
       },
       {
         "source": "Washington Post",
-        "pos": 7.52,
-        "neu": 86.62,
-        "neg": 5.86,
+        "pos": 7.41,
+        "neu": 85.81,
+        "neg": 6.78,
         "count": 20
       },
       {
         "source": "NYT",
-        "pos": 9.21,
-        "neu": 78.46,
-        "neg": 12.33,
-        "count": 18
+        "pos": 6.72,
+        "neu": 81.43,
+        "neg": 11.85,
+        "count": 16
       },
       {
         "source": "NPR",
@@ -4650,34 +4650,34 @@
           "count": 3
         },
         {
+          "name": "Materials",
+          "bias": -6.1,
+          "count": 2
+        },
+        {
           "name": "Real Estate",
           "bias": 2.95,
           "count": 2
         },
         {
           "name": "Technology",
-          "bias": -2.56,
-          "count": 142
-        },
-        {
-          "name": "Energy",
-          "bias": -2.23,
-          "count": 16
-        },
-        {
-          "name": "Finance",
-          "bias": 1.49,
-          "count": 15
-        },
-        {
-          "name": "Materials",
-          "bias": 0.7,
-          "count": 3
+          "bias": -2.74,
+          "count": 146
         },
         {
           "name": "Healthcare",
-          "bias": -0.67,
-          "count": 11
+          "bias": -1.28,
+          "count": 15
+        },
+        {
+          "name": "Energy",
+          "bias": 0.97,
+          "count": 12
+        },
+        {
+          "name": "Finance",
+          "bias": -0.95,
+          "count": 17
         }
       ],
       "pos": [
@@ -4694,19 +4694,19 @@
       ],
       "neu": [
         {
-          "name": "Energy",
-          "bias": -2.23,
-          "count": 16
+          "name": "Technology",
+          "bias": -2.74,
+          "count": 146
         },
         {
-          "name": "Finance",
-          "bias": 1.49,
+          "name": "Healthcare",
+          "bias": -1.28,
           "count": 15
         },
         {
-          "name": "Materials",
-          "bias": 0.7,
-          "count": 3
+          "name": "Energy",
+          "bias": 0.97,
+          "count": 12
         }
       ],
       "neg": [
@@ -4721,41 +4721,41 @@
           "count": 1
         },
         {
-          "name": "Technology",
-          "bias": -2.56,
-          "count": 142
+          "name": "Materials",
+          "bias": -6.1,
+          "count": 2
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-20T14:54:02.848Z",
-          "pos": 11,
-          "neu": 81,
-          "neg": 8,
-          "count": 7
-        },
-        {
-          "label": "2026-12-20T15:54:02.848Z",
-          "pos": 9,
-          "neu": 82,
-          "neg": 9,
-          "count": 18
-        },
-        {
-          "label": "2026-12-20T16:54:02.848Z",
+          "label": "2026-12-20T18:14:38.887Z",
           "pos": 5,
-          "neu": 88,
-          "neg": 6,
-          "count": 24
+          "neu": 87,
+          "neg": 8,
+          "count": 15
         },
         {
-          "label": "2026-12-20T17:54:02.848Z",
+          "label": "2026-12-20T19:14:38.887Z",
           "pos": 7,
-          "neu": 84,
-          "neg": 10,
-          "count": 11
+          "neu": 86,
+          "neg": 7,
+          "count": 12
+        },
+        {
+          "label": "2026-12-20T20:14:38.887Z",
+          "pos": 7,
+          "neu": 86,
+          "neg": 8,
+          "count": 8
+        },
+        {
+          "label": "2026-12-20T21:14:38.887Z",
+          "pos": 4,
+          "neu": 85,
+          "neg": 11,
+          "count": 5
         }
       ]
     }
@@ -4963,6 +4963,26 @@
         "category": "world"
       },
       {
+        "title": "Klobuchar says Minnesota ICE resistance will be one of the ‘top civil rights movements of our century’",
+        "link": "https://www.foxnews.com/media/klobuchar-says-minnesota-ice-resistance-one-top-civil-rights-movements-our-century",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Sen. Amy Klobuchar says Minnesota's upheaval over the Trump immigration crackdown will be remembered as a top civil rights moment of the 21st century.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-20T20:19:18.000Z",
+        "sentiment": {
+          "posP": 4.4,
+          "negP": 0,
+          "neuP": 95.6,
+          "label": "positive",
+          "confidence": 0.2
+        },
+        "category": "usa"
+      },
+      {
         "title": "Senate extends surveillance power without new safeguards for Americans",
         "link": "https://www.foxnews.com/politics/senate-extends-surveillance-power-without-new-safeguards-americans",
         "source": "Fox News",
@@ -4979,26 +4999,6 @@
           "neuP": 88.4,
           "label": "neutral",
           "confidence": 0.14
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Staunch Trump ally Mike Johnson reveals why he voted to override president’s Epstein veto",
-        "link": "https://www.foxnews.com/media/staunch-trump-ally-mike-johnson-reveals-why-voted-override-presidents-epstein-veto",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Mike Johnson said he voted to override Trump's veto of the Epstein Files Transparency Act II to uphold Congress' Article I duty as a co-equal branch.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-20T17:25:40.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
         },
         "category": "usa"
       }
@@ -5205,6 +5205,26 @@
         "category": "world"
       },
       {
+        "title": "Klobuchar says Minnesota ICE resistance will be one of the ‘top civil rights movements of our century’",
+        "link": "https://www.foxnews.com/media/klobuchar-says-minnesota-ice-resistance-one-top-civil-rights-movements-our-century",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Sen. Amy Klobuchar says Minnesota's upheaval over the Trump immigration crackdown will be remembered as a top civil rights moment of the 21st century.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-20T20:19:18.000Z",
+        "sentiment": {
+          "posP": 4.4,
+          "negP": 0,
+          "neuP": 95.6,
+          "label": "positive",
+          "confidence": 0.2
+        },
+        "category": "usa"
+      },
+      {
         "title": "Senate extends surveillance power without new safeguards for Americans",
         "link": "https://www.foxnews.com/politics/senate-extends-surveillance-power-without-new-safeguards-americans",
         "source": "Fox News",
@@ -5241,86 +5261,6 @@
           "neuP": 100,
           "label": "neutral",
           "confidence": 0
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Nicole Saphier confirmed as US surgeon general after Republicans race to clear Trump picks",
-        "link": "https://www.foxnews.com/politics/nicole-saphier-confirmed-us-surgeon-general-republicans-race-clear-trump-picks",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Radiologist Nicole Saphier cleared the Senate in a 50-47 vote as one of 103 Trump nominees confirmed in a rushed weekend slate before Congress expires.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-20T17:21:08.000Z",
-        "sentiment": {
-          "posP": 10.3,
-          "negP": 0,
-          "neuP": 89.7,
-          "label": "positive",
-          "confidence": 0.46
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump faces new lawsuit over the renaming of Lake Ontario to 'Lake America'",
-        "link": "https://www.foxnews.com/politics/trump-faces-new-lawsuit-renaming-lake-ontario-lake-america",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Rochester and Monroe County are suing President Donald Trump to restore Lake Ontario's name, saying the \"Lake America\" change hurt Canadian tourism.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-20T16:23:23.000Z",
-        "sentiment": {
-          "posP": 5.4,
-          "negP": 18.2,
-          "neuP": 76.4,
-          "label": "negative",
-          "confidence": 0.64
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Rubio calls Cuba a 'failed state,' says Trump administration will push to 'accelerate' change",
-        "link": "https://www.foxnews.com/media/rubio-calls-cuba-failed-state-says-trump-administration-push-accelerate-change",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Secretary of State Marco Rubio calls Cuba a \"failed state,\" saying the Trump administration will do everything it can to \"accelerate\" change on the island.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-20T16:21:09.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 15.9,
-          "neuP": 84.1,
-          "label": "negative",
-          "confidence": 0.77
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address",
-        "link": "https://www.foxnews.com/world/pope-welcomes-christmas-ceasefire-ukraine-cuba-prisoner-release-pre-holiday-address",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Pope Leo XIV voiced hope the Trump-brokered truce between Russia and Ukraine opens the way to a definitive ceasefire, praying weapons will fall silent.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-20T16:11:40.000Z",
-        "sentiment": {
-          "posP": 18.2,
-          "negP": 14.4,
-          "neuP": 67.4,
-          "label": "neutral",
-          "confidence": 0.18
         },
         "category": "usa"
       },
@@ -5365,6 +5305,26 @@
         "category": "usa"
       },
       {
+        "title": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming",
+        "link": "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "At Turning Point USA’s annual festival, the former Trump White House aide John McEntee created a stir, and far-right activists heckling the vice president later chanted his name.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-20T21:08:29.000Z",
+        "sentiment": {
+          "posP": 19.4,
+          "negP": 0,
+          "neuP": 80.6,
+          "label": "positive",
+          "confidence": 0.77
+        },
+        "category": "usa"
+      },
+      {
         "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
         "link": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html",
         "source": "NYT",
@@ -5385,6 +5345,46 @@
         "category": "usa"
       },
       {
+        "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants",
+        "link": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described “the worst types of fighting and violence” there. It is part of a pattern.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-20T13:12:16.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 19.8,
+          "neuP": 80.2,
+          "label": "negative",
+          "confidence": 0.87
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Under Trump, Efforts to Dispose of Military Explosives Have Stalled",
+        "link": "https://www.nytimes.com/2026/12/20/climate/military-explosives-open-detonation-trump.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The controversial decision in Iowa last month to blow up old military explosives raised calls for safer disposal methods. Two such efforts have been delayed.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-20T10:01:05.000Z",
+        "sentiment": {
+          "posP": 7.1,
+          "negP": 14,
+          "neuP": 78.9,
+          "label": "neutral",
+          "confidence": 0.18
+        },
+        "category": "usa"
+      },
+      {
         "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
         "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
         "source": "NYT",
@@ -5394,7 +5394,7 @@
         "description": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T10:00:39.000Z",
+        "publishedAt": "2026-12-20T20:59:44.000Z",
         "sentiment": {
           "posP": 0,
           "negP": 0,
@@ -5405,22 +5405,22 @@
         "category": "usa"
       },
       {
-        "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants",
-        "link": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "Dozens of Trump nominees confirmed before GOP loses Senate majority",
+        "link": "https://www.cbsnews.com/news/trump-nominees-confirmed-senate-republicans-lose-majority/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described “the worst types of fighting and violence” there. It is part of a pattern.",
+        "description": "The Senate has confirmed a package of more than 100 of President Donald Trump's executive branch nominees.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T13:12:15.000Z",
+        "publishedAt": "2026-12-20T18:58:00.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 19.8,
-          "neuP": 80.2,
+          "negP": 8.4,
+          "neuP": 91.6,
           "label": "negative",
-          "confidence": 0.87
+          "confidence": 0.32
         },
         "category": "usa"
       },
@@ -5465,66 +5465,66 @@
         "category": "usa"
       },
       {
-        "title": "Top U.S. posts at U.N. about to be vacant amid turmoil, harassment allegations",
-        "link": "https://www.cbsnews.com/news/us-posts-united-nations-vacant-turmoil-racist-sexist-harassment-diplomat/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
+        "title": "Tim Scott says ‘I can only speculate’ on why President Trump vetoed Epstein bill",
+        "link": "https://www.nbcnews.com/meet-the-press/video/tim-scott-says-i-can-only-speculate-on-why-president-trump-vetoed-epstein-bill-275611717942",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The ex-U.N. ambassador is about to be White House press secretary and his deputy has been fired. A third Trump administration official at the U.N. has been under scrutiny over complaints of harassment.",
+        "description": "In an exclusive interview with Meet the Press, Sen. Tim Scott (R-S.C.) says his vote to override President Trump’s Epstein bill veto was about “restoring trust” and responding to his “bosses” in South Carolina.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T16:00:00.000Z",
+        "publishedAt": "2026-12-20T14:16:58.000Z",
         "sentiment": {
-          "posP": 3.2,
-          "negP": 27.9,
-          "neuP": 68.9,
-          "label": "negative",
-          "confidence": 0.93
+          "posP": 3.1,
+          "negP": 0,
+          "neuP": 96.9,
+          "label": "neutral",
+          "confidence": 0.13
         },
         "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 5.66,
-      "neu": 85.41,
-      "neg": 8.93,
+      "pos": 6.03,
+      "neu": 85.75,
+      "neg": 8.22,
       "count": 42
     },
     "sourceLeaderboard": [
       {
         "source": "NYT",
-        "pos": 3.63,
-        "neu": 87.04,
-        "neg": 9.33,
+        "pos": 5.77,
+        "neu": 85.42,
+        "neg": 8.81,
+        "count": 9
+      },
+      {
+        "source": "Washington Post",
+        "pos": 9.71,
+        "neu": 81.34,
+        "neg": 8.95,
+        "count": 8
+      },
+      {
+        "source": "NBC News",
+        "pos": 8.87,
+        "neu": 84.67,
+        "neg": 6.46,
         "count": 7
       },
       {
         "source": "Fox News",
-        "pos": 6.83,
-        "neu": 85.29,
-        "neg": 7.89,
-        "count": 7
-      },
-      {
-        "source": "Washington Post",
-        "pos": 8.43,
-        "neu": 85.84,
-        "neg": 5.73,
-        "count": 7
-      },
-      {
-        "source": "NBC News",
-        "pos": 9.85,
-        "neu": 82.62,
-        "neg": 7.53,
-        "count": 6
+        "pos": 4.58,
+        "neu": 93.75,
+        "neg": 1.68,
+        "count": 4
       },
       {
         "source": "CBS News",
-        "pos": 2.55,
-        "neu": 81.6,
-        "neg": 15.85,
+        "pos": 1.75,
+        "neu": 87.28,
+        "neg": 10.97,
         "count": 4
       },
       {
@@ -5547,36 +5547,29 @@
         "neu": 88,
         "neg": 9,
         "count": 2
-      },
-      {
-        "source": "ABC News",
-        "pos": 0,
-        "neu": 87.3,
-        "neg": 12.7,
-        "count": 2
       }
     ],
     "topicSentiment": [
       {
-        "topic": "Policy",
-        "pos": 4.93,
-        "neu": 84.01,
-        "neg": 11.06,
-        "count": 17
+        "topic": "Campaign / Politics",
+        "pos": 5.67,
+        "neu": 88.16,
+        "neg": 6.17,
+        "count": 18
       },
       {
-        "topic": "Campaign / Politics",
-        "pos": 5.09,
-        "neu": 88.91,
-        "neg": 6.01,
-        "count": 16
+        "topic": "Policy",
+        "pos": 6.08,
+        "neu": 83.91,
+        "neg": 10.01,
+        "count": 15
       },
       {
         "topic": "Foreign Policy",
-        "pos": 7.34,
-        "neu": 81.76,
-        "neg": 10.9,
-        "count": 5
+        "pos": 4.63,
+        "neu": 85.35,
+        "neg": 10.03,
+        "count": 4
       },
       {
         "topic": "Economy",
@@ -5586,17 +5579,17 @@
         "count": 2
       },
       {
-        "topic": "Legal",
-        "pos": 5.4,
-        "neu": 76.4,
-        "neg": 18.2,
-        "count": 1
+        "topic": "Public Statements",
+        "pos": 7.25,
+        "neu": 89.6,
+        "neg": 3.15,
+        "count": 2
       },
       {
-        "topic": "Public Statements",
-        "pos": 11.5,
-        "neu": 82.2,
-        "neg": 6.3,
+        "topic": "Legal",
+        "pos": 8.1,
+        "neu": 66.3,
+        "neg": 25.6,
         "count": 1
       }
     ]
@@ -5624,28 +5617,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-20T14:54:02.850Z",
+        "label": "2026-12-20T18:14:38.889Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T15:54:02.850Z",
+        "label": "2026-12-20T19:14:38.889Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T16:54:02.850Z",
+        "label": "2026-12-20T20:14:38.889Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T17:54:02.850Z",
+        "label": "2026-12-20T21:14:38.889Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5654,28 +5647,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-20T14:54:02.850Z",
+        "label": "2026-12-20T18:14:38.889Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T15:54:02.850Z",
+        "label": "2026-12-20T19:14:38.889Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T16:54:02.850Z",
+        "label": "2026-12-20T20:14:38.889Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T17:54:02.850Z",
+        "label": "2026-12-20T21:14:38.889Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5755,7 +5748,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-20T18:54:02.851Z",
+    "generatedAt": "2026-12-20T22:14:38.890Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5876,7 +5869,7 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 185,
+      "usaArticles": 183,
       "potusArticles": 42,
       "sourceRows": 12,
       "industryRows": 6,
