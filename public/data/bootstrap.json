@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T22:14:38.885Z",
+  "generatedAt": "2026-12-21T01:19:32.377Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 183,
-    "potusArticles": 42
+    "usaArticles": 185,
+    "potusArticles": 38
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-20T18:14:38.886Z",
+          "label": "2026-12-20T21:19:32.377Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T19:14:38.886Z",
+          "label": "2026-12-20T22:19:32.377Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T20:14:38.886Z",
+          "label": "2026-12-20T23:19:32.377Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T21:14:38.886Z",
+          "label": "2026-12-21T00:19:32.377Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-20T18:14:38.886Z",
+          "label": "2026-12-20T21:19:32.378Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T19:14:38.886Z",
+          "label": "2026-12-20T22:19:32.378Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T20:14:38.886Z",
+          "label": "2026-12-20T23:19:32.378Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-20T21:14:38.886Z",
+          "label": "2026-12-21T00:19:32.378Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,32 +4555,39 @@
       }
     ],
     "sentiment": {
-      "pos": 7.38,
-      "neu": 83.05,
-      "neg": 9.57,
-      "count": 183
+      "pos": 7.66,
+      "neu": 82.02,
+      "neg": 10.32,
+      "count": 185
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 9.84,
-        "neu": 82.26,
-        "neg": 7.9,
-        "count": 43
+        "pos": 10.96,
+        "neu": 81.64,
+        "neg": 7.41,
+        "count": 40
       },
       {
         "source": "Fox News",
-        "pos": 6.45,
-        "neu": 81.84,
-        "neg": 11.7,
+        "pos": 6.14,
+        "neu": 78.84,
+        "neg": 15.02,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 5.16,
-        "neu": 88.45,
-        "neg": 6.38,
+        "pos": 7.62,
+        "neu": 84.68,
+        "neg": 7.7,
         "count": 26
+      },
+      {
+        "source": "NYT",
+        "pos": 6.04,
+        "neu": 81.11,
+        "neg": 12.85,
+        "count": 21
       },
       {
         "source": "WSJ",
@@ -4591,24 +4598,17 @@
       },
       {
         "source": "ABC News",
-        "pos": 7.75,
-        "neu": 81.14,
-        "neg": 11.11,
+        "pos": 6.93,
+        "neu": 81.94,
+        "neg": 11.13,
         "count": 20
       },
       {
         "source": "Washington Post",
-        "pos": 7.41,
-        "neu": 85.81,
+        "pos": 6.99,
+        "neu": 86.23,
         "neg": 6.78,
         "count": 20
-      },
-      {
-        "source": "NYT",
-        "pos": 6.72,
-        "neu": 81.43,
-        "neg": 11.85,
-        "count": 16
       },
       {
         "source": "NPR",
@@ -4635,14 +4635,14 @@
     "industryLeaderboard": {
       "rows": [
         {
-          "name": "Utilities",
-          "bias": -19.6,
-          "count": 2
-        },
-        {
           "name": "Communication",
           "bias": -14,
           "count": 1
+        },
+        {
+          "name": "Utilities",
+          "bias": -10.47,
+          "count": 3
         },
         {
           "name": "Manufacturing",
@@ -4656,28 +4656,28 @@
         },
         {
           "name": "Real Estate",
-          "bias": 2.95,
-          "count": 2
+          "bias": 4.07,
+          "count": 3
         },
         {
           "name": "Technology",
-          "bias": -2.74,
-          "count": 146
+          "bias": -3.1,
+          "count": 145
         },
         {
           "name": "Healthcare",
-          "bias": -1.28,
-          "count": 15
-        },
-        {
-          "name": "Energy",
-          "bias": 0.97,
+          "bias": -2.93,
           "count": 12
         },
         {
+          "name": "Energy",
+          "bias": -0.33,
+          "count": 10
+        },
+        {
           "name": "Finance",
-          "bias": -0.95,
-          "count": 17
+          "bias": -0.33,
+          "count": 19
         }
       ],
       "pos": [
@@ -4688,37 +4688,37 @@
         },
         {
           "name": "Real Estate",
-          "bias": 2.95,
-          "count": 2
+          "bias": 4.07,
+          "count": 3
         }
       ],
       "neu": [
         {
           "name": "Technology",
-          "bias": -2.74,
-          "count": 146
+          "bias": -3.1,
+          "count": 145
         },
         {
           "name": "Healthcare",
-          "bias": -1.28,
-          "count": 15
+          "bias": -2.93,
+          "count": 12
         },
         {
           "name": "Energy",
-          "bias": 0.97,
-          "count": 12
+          "bias": -0.33,
+          "count": 10
         }
       ],
       "neg": [
         {
-          "name": "Utilities",
-          "bias": -19.6,
-          "count": 2
-        },
-        {
           "name": "Communication",
           "bias": -14,
           "count": 1
+        },
+        {
+          "name": "Utilities",
+          "bias": -10.47,
+          "count": 3
         },
         {
           "name": "Materials",
@@ -4730,32 +4730,32 @@
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-20T18:14:38.887Z",
+          "label": "2026-12-20T21:19:32.379Z",
           "pos": 5,
-          "neu": 87,
-          "neg": 8,
-          "count": 15
+          "neu": 85,
+          "neg": 9,
+          "count": 6
         },
         {
-          "label": "2026-12-20T19:14:38.887Z",
-          "pos": 7,
-          "neu": 86,
-          "neg": 7,
-          "count": 12
-        },
-        {
-          "label": "2026-12-20T20:14:38.887Z",
-          "pos": 7,
-          "neu": 86,
-          "neg": 8,
+          "label": "2026-12-20T22:19:32.379Z",
+          "pos": 5,
+          "neu": 81,
+          "neg": 13,
           "count": 8
         },
         {
-          "label": "2026-12-20T21:14:38.887Z",
-          "pos": 4,
+          "label": "2026-12-20T23:19:32.379Z",
+          "pos": 5,
+          "neu": 79,
+          "neg": 16,
+          "count": 11
+        },
+        {
+          "label": "2026-12-21T00:19:32.379Z",
+          "pos": 9,
           "neu": 85,
-          "neg": 11,
-          "count": 5
+          "neg": 6,
+          "count": 24
         }
       ]
     }
@@ -4963,42 +4963,42 @@
         "category": "world"
       },
       {
-        "title": "Klobuchar says Minnesota ICE resistance will be one of the ‘top civil rights movements of our century’",
-        "link": "https://www.foxnews.com/media/klobuchar-says-minnesota-ice-resistance-one-top-civil-rights-movements-our-century",
+        "title": "With ‘Protect College Sports Act’ set to pass in 2028, 2027 will be mad dash at last true ‘wild west’ season",
+        "link": "https://www.foxnews.com/outkick-sports/protect-college-sports-act-set-pass-2028-2027-mad-dash-last-true-wild-west-season",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Sen. Amy Klobuchar says Minnesota's upheaval over the Trump immigration crackdown will be remembered as a top civil rights moment of the 21st century.",
+        "description": "President Donald Trump now holds the keys to the Protect College Sports Act, and college football's last unregulated NIL offseason before 2028 looms.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T20:19:18.000Z",
+        "publishedAt": "2026-12-20T22:13:16.000Z",
         "sentiment": {
-          "posP": 4.4,
-          "negP": 0,
-          "neuP": 95.6,
-          "label": "positive",
-          "confidence": 0.2
+          "posP": 10.8,
+          "negP": 9.6,
+          "neuP": 79.6,
+          "label": "neutral",
+          "confidence": 0.15
         },
         "category": "usa"
       },
       {
-        "title": "Senate extends surveillance power without new safeguards for Americans",
-        "link": "https://www.foxnews.com/politics/senate-extends-surveillance-power-without-new-safeguards-americans",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
+        "title": "Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It",
+        "link": "https://www.nytimes.com/2026/12/20/us/trump-immigration-economy.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The Senate's 73–25 vote reauthorizes FISA Section 702 without FBI warrant protections, sending the surveillance extension to Donald Trump's desk.",
+        "description": "Officials including the White House chief of staff Stephen Miller exulted in news that more people had left the United States than arrived because of the recent immigration crackdown.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T17:46:44.000Z",
+        "publishedAt": "2026-12-21T01:10:52.000Z",
         "sentiment": {
-          "posP": 4.9,
-          "negP": 6.7,
-          "neuP": 88.4,
-          "label": "neutral",
-          "confidence": 0.14
+          "posP": 14.6,
+          "negP": 0,
+          "neuP": 85.4,
+          "label": "positive",
+          "confidence": 0.76
         },
         "category": "usa"
       }
@@ -5205,62 +5205,62 @@
         "category": "world"
       },
       {
-        "title": "Klobuchar says Minnesota ICE resistance will be one of the ‘top civil rights movements of our century’",
-        "link": "https://www.foxnews.com/media/klobuchar-says-minnesota-ice-resistance-one-top-civil-rights-movements-our-century",
+        "title": "With ‘Protect College Sports Act’ set to pass in 2028, 2027 will be mad dash at last true ‘wild west’ season",
+        "link": "https://www.foxnews.com/outkick-sports/protect-college-sports-act-set-pass-2028-2027-mad-dash-last-true-wild-west-season",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Sen. Amy Klobuchar says Minnesota's upheaval over the Trump immigration crackdown will be remembered as a top civil rights moment of the 21st century.",
+        "description": "President Donald Trump now holds the keys to the Protect College Sports Act, and college football's last unregulated NIL offseason before 2028 looms.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T20:19:18.000Z",
+        "publishedAt": "2026-12-20T22:13:16.000Z",
         "sentiment": {
-          "posP": 4.4,
-          "negP": 0,
-          "neuP": 95.6,
-          "label": "positive",
-          "confidence": 0.2
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Senate extends surveillance power without new safeguards for Americans",
-        "link": "https://www.foxnews.com/politics/senate-extends-surveillance-power-without-new-safeguards-americans",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The Senate's 73–25 vote reauthorizes FISA Section 702 without FBI warrant protections, sending the surveillance extension to Donald Trump's desk.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-20T17:46:44.000Z",
-        "sentiment": {
-          "posP": 4.9,
-          "negP": 6.7,
-          "neuP": 88.4,
+          "posP": 10.8,
+          "negP": 9.6,
+          "neuP": 79.6,
           "label": "neutral",
-          "confidence": 0.14
+          "confidence": 0.15
         },
         "category": "usa"
       },
       {
-        "title": "Staunch Trump ally Mike Johnson reveals why he voted to override president’s Epstein veto",
-        "link": "https://www.foxnews.com/media/staunch-trump-ally-mike-johnson-reveals-why-voted-override-presidents-epstein-veto",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
+        "title": "Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It",
+        "link": "https://www.nytimes.com/2026/12/20/us/trump-immigration-economy.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Mike Johnson said he voted to override Trump's veto of the Epstein Files Transparency Act II to uphold Congress' Article I duty as a co-equal branch.",
+        "description": "Officials including the White House chief of staff Stephen Miller exulted in news that more people had left the United States than arrived because of the recent immigration crackdown.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T17:25:40.000Z",
+        "publishedAt": "2026-12-21T01:10:52.000Z",
+        "sentiment": {
+          "posP": 14.6,
+          "negP": 0,
+          "neuP": 85.4,
+          "label": "positive",
+          "confidence": 0.76
+        },
+        "category": "usa"
+      },
+      {
+        "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants",
+        "link": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described “the worst types of fighting and violence” there. It is part of a pattern.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-20T13:12:16.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
+          "negP": 19.8,
+          "neuP": 80.2,
+          "label": "negative",
+          "confidence": 0.87
         },
         "category": "usa"
       },
@@ -5325,82 +5325,42 @@
         "category": "usa"
       },
       {
-        "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
-        "link": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html",
+        "title": "South Africa’s U.S. Ambassador Dismisses Trump’s White Genocide Claims as ‘Nonsense’",
+        "link": "https://www.nytimes.com/2026/12/20/us/politics/south-africa-us-ambassador-trump.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Republicans devoted to President Trump retained control of the City Council in Huntington Beach, Calif., long a conservative enclave in a liberal state. Mindful of the sweeping Democratic gains all around them, they pledge to govern with more comity.",
+        "description": "In interviews with The New York Times, Ambassador Roelf Meyer drew on his past to push back against President Trump’s talk of white “genocide.”",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T17:23:02.000Z",
-        "sentiment": {
-          "posP": 12.4,
-          "negP": 0,
-          "neuP": 87.6,
-          "label": "positive",
-          "confidence": 0.64
-        },
-        "category": "usa"
-      },
-      {
-        "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants",
-        "link": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described “the worst types of fighting and violence” there. It is part of a pattern.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-20T13:12:16.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 19.8,
-          "neuP": 80.2,
-          "label": "negative",
-          "confidence": 0.87
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Under Trump, Efforts to Dispose of Military Explosives Have Stalled",
-        "link": "https://www.nytimes.com/2026/12/20/climate/military-explosives-open-detonation-trump.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The controversial decision in Iowa last month to blow up old military explosives raised calls for safer disposal methods. Two such efforts have been delayed.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-20T10:01:05.000Z",
-        "sentiment": {
-          "posP": 7.1,
-          "negP": 14,
-          "neuP": 78.9,
-          "label": "neutral",
-          "confidence": 0.18
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
-        "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-20T20:59:44.000Z",
+        "publishedAt": "2026-12-20T19:00:26.000Z",
         "sentiment": {
           "posP": 0,
           "negP": 0,
           "neuP": 100,
           "label": "neutral",
           "confidence": 0
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump admin. launching online tool for name changes after marriage",
+        "link": "https://www.cbsnews.com/news/name-change-marriage-online-tool/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The federal government on Monday will launch an online starting point for name changes with the goal of ending in-person visits to the Social Security office.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-21T00:26:01.000Z",
+        "sentiment": {
+          "posP": 6.4,
+          "negP": 0,
+          "neuP": 93.6,
+          "label": "positive",
+          "confidence": 0.34
         },
         "category": "usa"
       },
@@ -5414,7 +5374,7 @@
         "description": "The Senate has confirmed a package of more than 100 of President Donald Trump's executive branch nominees.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T18:58:00.000Z",
+        "publishedAt": "2026-12-21T00:20:59.000Z",
         "sentiment": {
           "posP": 0,
           "negP": 8.4,
@@ -5425,42 +5385,22 @@
         "category": "usa"
       },
       {
-        "title": "Virginia Gov. Spanberger says there's a \"complete disinvestment\" in federal cyber preparedness",
-        "link": "https://www.cbsnews.com/video/virginia-gov-spanberger-says-theres-a-complete-disinvestment-in-federal-cyber-preparedness/",
+        "title": "Republican-controlled Senate moves at breakneck speed before Democrats take over",
+        "link": "https://www.cbsnews.com/video/republican-controlled-senate-moves-breakneck-speed-before-democrats-take-over/",
         "source": "CBS News",
         "sourceDomain": "cbsnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Virginia's Democratic Gov. Abigail Spanberger, who recently revealed her state was targeted in multiple separate cyber attacks and activated the cyber unit of the Virginia National Guard, told \"Face the Nation with Margaret Brennan\" that the Trump administration \"continues to represent a complete disinvestment\" in cyber preparedness.",
+        "description": "The Republican-controlled Senate pushed through a number of President Trump's priorities overnight, scrambling before losing its majority in January. Cristian Benavides has the details on the congressional all-nighter.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T17:21:48.000Z",
+        "publishedAt": "2026-12-21T00:19:17.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 4.9,
-          "neuP": 95.1,
+          "posP": 3.3,
+          "negP": 6.7,
+          "neuP": 90,
           "label": "negative",
-          "confidence": 0.44
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Sen. Bernie Sanders says voters said they \"don't want to give Trump more money\" for Iran war",
-        "link": "https://www.cbsnews.com/video/sen-bernie-sanders-says-voters-said-they-dont-want-to-give-trump-more-money-for-iran-war/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Senate Democrats early Sunday blocked the annual defense policy bill, and Sen. Bernie Sanders told \"Face the Nation with Margaret Brennan\" only a few hours later that he has \"no apologies\" for voting against the bill. \"That's what this last election was about -- people said, we want to end this war in Iran, we don't want to give Trump more money for it,\" Sanders added.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-20T17:15:11.000Z",
-        "sentiment": {
-          "posP": 3,
-          "negP": 16.6,
-          "neuP": 80.4,
-          "label": "negative",
-          "confidence": 0.91
+          "confidence": 0.32
         },
         "category": "usa"
       },
@@ -5483,48 +5423,101 @@
           "confidence": 0.13
         },
         "category": "usa"
+      },
+      {
+        "title": "Thomas Massie defends comments that the Epstein files are ‘embarrassing’ for Melania Trump",
+        "link": "https://www.nbcnews.com/meet-the-press/video/thomas-massie-defends-comments-that-the-epstein-files-are-embarrassing-for-melania-trump-275615301691",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "In an exclusive interview with Meet the Press, Rep. Thomas Massie (R-Ky.) responds to First Lady Melania Trump’s social media post slamming him for saying there are “really embarrassing” things about her in the Epstein files.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-20T15:02:33.000Z",
+        "sentiment": {
+          "posP": 3,
+          "negP": 0,
+          "neuP": 97,
+          "label": "neutral",
+          "confidence": 0.13
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Thomas Massie dismisses Trump’s attacks on the new Epstein files law",
+        "link": "https://www.nbcnews.com/politics/congress/thomas-massie-trump-epstein-files-veto-override-rcna615611",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Rep. Thomas Massie, R-Ky., dismissed President Donald Trump’s claims that the new Epstein Files Transparency Act is unconstitutional.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-20T16:33:38.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 9.4,
+          "neuP": 90.6,
+          "label": "negative",
+          "confidence": 0.44
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Tim Scott says he’s unsure Howard Lutnick gave ‘the whole truth’ at hearing on chip diversion to China",
+        "link": "https://www.nbcnews.com/politics/congress/tim-scott-howard-lutnick-nvidia-megaspeed-chip-smuggling-china-rcna615593",
+        "source": "NBC News",
+        "sourceDomain": "nbcnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Sen. Tim Scott, R-S.C., said he isn’t sure whether Commerce Secretary Howard Lutnick was entirely truthful in his testimony at a Senate Banking Committee hearing last week that focused on the Trump administration’s regulation of U.S.-made computing chips.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-20T15:13:56.000Z",
+        "sentiment": {
+          "posP": 13.4,
+          "negP": 3.3,
+          "neuP": 83.3,
+          "label": "positive",
+          "confidence": 0.73
+        },
+        "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 6.03,
-      "neu": 85.75,
-      "neg": 8.22,
-      "count": 42
+      "pos": 6.36,
+      "neu": 85.24,
+      "neg": 8.4,
+      "count": 38
     },
     "sourceLeaderboard": [
       {
         "source": "NYT",
-        "pos": 5.77,
-        "neu": 85.42,
-        "neg": 8.81,
-        "count": 9
-      },
-      {
-        "source": "Washington Post",
-        "pos": 9.71,
-        "neu": 81.34,
-        "neg": 8.95,
+        "pos": 5.88,
+        "neu": 85.96,
+        "neg": 8.16,
         "count": 8
       },
       {
-        "source": "NBC News",
-        "pos": 8.87,
-        "neu": 84.67,
-        "neg": 6.46,
+        "source": "Washington Post",
+        "pos": 9.91,
+        "neu": 79.86,
+        "neg": 10.23,
         "count": 7
       },
       {
-        "source": "Fox News",
-        "pos": 4.58,
-        "neu": 93.75,
-        "neg": 1.68,
-        "count": 4
+        "source": "NBC News",
+        "pos": 9.23,
+        "neu": 84.5,
+        "neg": 6.27,
+        "count": 6
       },
       {
         "source": "CBS News",
-        "pos": 1.75,
-        "neu": 87.28,
-        "neg": 10.97,
+        "pos": 3.42,
+        "neu": 89.3,
+        "neg": 7.27,
         "count": 4
       },
       {
@@ -5542,27 +5535,41 @@
         "count": 3
       },
       {
+        "source": "Fox News",
+        "pos": 9.9,
+        "neu": 85.3,
+        "neg": 4.8,
+        "count": 2
+      },
+      {
         "source": "Bloomberg",
         "pos": 3,
         "neu": 88,
         "neg": 9,
+        "count": 2
+      },
+      {
+        "source": "ABC News",
+        "pos": 0,
+        "neu": 87.3,
+        "neg": 12.7,
         "count": 2
       }
     ],
     "topicSentiment": [
       {
         "topic": "Campaign / Politics",
-        "pos": 5.67,
-        "neu": 88.16,
-        "neg": 6.17,
-        "count": 18
+        "pos": 5.83,
+        "neu": 87.51,
+        "neg": 6.66,
+        "count": 16
       },
       {
         "topic": "Policy",
-        "pos": 6.08,
-        "neu": 83.91,
-        "neg": 10.01,
-        "count": 15
+        "pos": 7.35,
+        "neu": 81.93,
+        "neg": 10.72,
+        "count": 12
       },
       {
         "topic": "Foreign Policy",
@@ -5572,17 +5579,17 @@
         "count": 4
       },
       {
+        "topic": "Public Statements",
+        "pos": 4.83,
+        "neu": 93.07,
+        "neg": 2.1,
+        "count": 3
+      },
+      {
         "topic": "Economy",
         "pos": 9.5,
         "neu": 84.5,
         "neg": 6,
-        "count": 2
-      },
-      {
-        "topic": "Public Statements",
-        "pos": 7.25,
-        "neu": 89.6,
-        "neg": 3.15,
         "count": 2
       },
       {
@@ -5617,28 +5624,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-20T18:14:38.889Z",
+        "label": "2026-12-20T21:19:32.380Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T19:14:38.889Z",
+        "label": "2026-12-20T22:19:32.380Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T20:14:38.889Z",
+        "label": "2026-12-20T23:19:32.380Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T21:14:38.889Z",
+        "label": "2026-12-21T00:19:32.380Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5647,28 +5654,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-20T18:14:38.889Z",
+        "label": "2026-12-20T21:19:32.381Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T19:14:38.889Z",
+        "label": "2026-12-20T22:19:32.381Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T20:14:38.889Z",
+        "label": "2026-12-20T23:19:32.381Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-20T21:14:38.889Z",
+        "label": "2026-12-21T00:19:32.381Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5748,7 +5755,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-20T22:14:38.890Z",
+    "generatedAt": "2026-12-21T01:19:32.382Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5869,8 +5876,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 183,
-      "potusArticles": 42,
+      "usaArticles": 185,
+      "potusArticles": 38,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
