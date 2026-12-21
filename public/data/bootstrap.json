@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T07:22:13.041Z",
+  "generatedAt": "2026-12-21T16:58:35.918Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 183,
-    "potusArticles": 29
+    "usaArticles": 189,
+    "potusArticles": 31
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-21T03:22:13.041Z",
+          "label": "2026-12-21T12:58:35.918Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-21T04:22:13.041Z",
+          "label": "2026-12-21T13:58:35.918Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-21T05:22:13.041Z",
+          "label": "2026-12-21T14:58:35.918Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-21T06:22:13.041Z",
+          "label": "2026-12-21T15:58:35.918Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-21T03:22:13.042Z",
+          "label": "2026-12-21T12:58:35.918Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-21T04:22:13.042Z",
+          "label": "2026-12-21T13:58:35.918Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-21T05:22:13.042Z",
+          "label": "2026-12-21T14:58:35.918Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-21T06:22:13.042Z",
+          "label": "2026-12-21T15:58:35.918Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,39 +4555,39 @@
       }
     ],
     "sentiment": {
-      "pos": 8.04,
-      "neu": 82.1,
-      "neg": 9.86,
-      "count": 183
+      "pos": 8.13,
+      "neu": 82.19,
+      "neg": 9.68,
+      "count": 189
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 9.58,
-        "neu": 82.3,
-        "neg": 8.12,
-        "count": 38
+        "pos": 10.83,
+        "neu": 80.96,
+        "neg": 8.2,
+        "count": 41
       },
       {
         "source": "Fox News",
-        "pos": 10.15,
-        "neu": 76.33,
-        "neg": 13.51,
+        "pos": 9.85,
+        "neu": 78.78,
+        "neg": 11.37,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 7.77,
-        "neu": 85.27,
-        "neg": 6.96,
+        "pos": 6.38,
+        "neu": 83.55,
+        "neg": 10.07,
         "count": 26
       },
       {
         "source": "NYT",
-        "pos": 5.8,
-        "neu": 82.57,
-        "neg": 11.63,
-        "count": 21
+        "pos": 7.58,
+        "neu": 84.56,
+        "neg": 7.86,
+        "count": 24
       },
       {
         "source": "WSJ",
@@ -4598,16 +4598,16 @@
       },
       {
         "source": "ABC News",
-        "pos": 8.25,
-        "neu": 82.3,
-        "neg": 9.45,
+        "pos": 6.83,
+        "neu": 83.84,
+        "neg": 9.32,
         "count": 20
       },
       {
         "source": "Washington Post",
-        "pos": 6.99,
-        "neu": 86.23,
-        "neg": 6.78,
+        "pos": 6.84,
+        "neu": 84.86,
+        "neg": 8.29,
         "count": 20
       },
       {
@@ -4636,43 +4636,72 @@
       "rows": [
         {
           "name": "Communication",
-          "bias": -18.1,
-          "count": 2
-        },
-        {
-          "name": "Manufacturing",
-          "bias": 9,
-          "count": 2
-        },
-        {
-          "name": "Energy",
-          "bias": -5.47,
-          "count": 9
-        },
-        {
-          "name": "Healthcare",
-          "bias": -4.39,
-          "count": 14
+          "bias": -14,
+          "count": 1
         },
         {
           "name": "Utilities",
-          "bias": -3.1,
-          "count": 2
+          "bias": -11.43,
+          "count": 3
+        },
+        {
+          "name": "Healthcare",
+          "bias": -9.88,
+          "count": 9
         },
         {
           "name": "Real Estate",
-          "bias": 2.95,
-          "count": 2
+          "bias": 5.9,
+          "count": 1
+        },
+        {
+          "name": "Manufacturing",
+          "bias": 2.6,
+          "count": 3
         },
         {
           "name": "Technology",
-          "bias": -2.36,
-          "count": 140
+          "bias": -1.76,
+          "count": 143
+        },
+        {
+          "name": "Energy",
+          "bias": 1.59,
+          "count": 13
+        },
+        {
+          "name": "Materials",
+          "bias": -0.7,
+          "count": 1
         },
         {
           "name": "Finance",
-          "bias": -0.85,
-          "count": 18
+          "bias": -0.07,
+          "count": 19
+        }
+      ],
+      "pos": [
+        {
+          "name": "Real Estate",
+          "bias": 5.9,
+          "count": 1
+        },
+        {
+          "name": "Manufacturing",
+          "bias": 2.6,
+          "count": 3
+        }
+      ],
+      "neu": [
+        {
+          "name": "Technology",
+          "bias": -1.76,
+          "count": 143
+        },
+        {
+          "name": "Energy",
+          "bias": 1.59,
+          "count": 13
         },
         {
           "name": "Materials",
@@ -4680,82 +4709,53 @@
           "count": 1
         }
       ],
-      "pos": [
-        {
-          "name": "Manufacturing",
-          "bias": 9,
-          "count": 2
-        },
-        {
-          "name": "Real Estate",
-          "bias": 2.95,
-          "count": 2
-        }
-      ],
-      "neu": [
-        {
-          "name": "Utilities",
-          "bias": -3.1,
-          "count": 2
-        },
-        {
-          "name": "Technology",
-          "bias": -2.36,
-          "count": 140
-        },
-        {
-          "name": "Finance",
-          "bias": -0.85,
-          "count": 18
-        }
-      ],
       "neg": [
         {
           "name": "Communication",
-          "bias": -18.1,
-          "count": 2
+          "bias": -14,
+          "count": 1
         },
         {
-          "name": "Energy",
-          "bias": -5.47,
-          "count": 9
+          "name": "Utilities",
+          "bias": -11.43,
+          "count": 3
         },
         {
           "name": "Healthcare",
-          "bias": -4.39,
-          "count": 14
+          "bias": -9.88,
+          "count": 9
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-21T03:22:13.043Z",
-          "pos": 7,
-          "neu": 84,
-          "neg": 9,
-          "count": 5
+          "label": "2026-12-21T12:58:35.919Z",
+          "pos": 12,
+          "neu": 79,
+          "neg": 10,
+          "count": 13
         },
         {
-          "label": "2026-12-21T04:22:13.043Z",
-          "pos": 5,
+          "label": "2026-12-21T13:58:35.919Z",
+          "pos": 8,
           "neu": 82,
-          "neg": 14,
+          "neg": 10,
           "count": 8
         },
         {
-          "label": "2026-12-21T05:22:13.043Z",
-          "pos": 17,
-          "neu": 83,
-          "neg": 0,
-          "count": 2
+          "label": "2026-12-21T14:58:35.919Z",
+          "pos": 5,
+          "neu": 86,
+          "neg": 9,
+          "count": 25
         },
         {
-          "label": "2026-12-21T06:22:13.043Z",
-          "pos": 5,
-          "neu": 80,
-          "neg": 14,
-          "count": 3
+          "label": "2026-12-21T15:58:35.919Z",
+          "pos": 10,
+          "neu": 81,
+          "neg": 9,
+          "count": 33
         }
       ]
     }
@@ -4963,42 +4963,42 @@
         "category": "world"
       },
       {
-        "title": "Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It",
-        "link": "https://www.nytimes.com/2026/12/20/us/trump-immigration-economy.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "Trump brags that pro-impeachment Republicans and Thomas Massie are in 'Trump Graveyard'",
+        "link": "https://www.foxnews.com/politics/trump-brags-pro-impeachment-republicans-thomas-massie-trump-graveyard",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Officials including the White House chief of staff Stephen Miller exulted in news that more people had left the United States than arrived because of the recent immigration crackdown.",
+        "description": "President Donald Trump bragged that the GOP lawmakers who supported impeachment and Rep. Thomas Massie \"are now in THE TRUMP GRAVEYARD.\"",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-21T01:10:52.000Z",
+        "publishedAt": "2026-12-21T15:38:27.000Z",
         "sentiment": {
-          "posP": 14.6,
+          "posP": 6.7,
           "negP": 0,
-          "neuP": 85.4,
+          "neuP": 93.3,
           "label": "positive",
-          "confidence": 0.76
+          "confidence": 0.32
         },
         "category": "usa"
       },
       {
-        "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
-        "link": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "Senate balks at some Trump nominees, confirming dozens of others",
+        "link": "https://www.foxnews.com/politics/senate-balks-some-trump-nominees-confirming-dozens-others",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "In a document reviewed by The New York Times, the U.S. embassy asked the European Union to explain how it was cracking down on migration.",
+        "description": "The Senate blocked Donald Trump's picks for the FTC and Colombia ambassadorship after GOP defections, while confirming Brian Johnson to lead the CFPB.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-21T05:01:15.000Z",
+        "publishedAt": "2026-12-21T13:36:34.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 6.9,
-          "neuP": 93.1,
+          "negP": 12.9,
+          "neuP": 87.1,
           "label": "negative",
-          "confidence": 0.32
+          "confidence": 0.56
         },
         "category": "usa"
       }
@@ -5205,42 +5205,142 @@
         "category": "world"
       },
       {
-        "title": "Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It",
-        "link": "https://www.nytimes.com/2026/12/20/us/trump-immigration-economy.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "Trump brags that pro-impeachment Republicans and Thomas Massie are in 'Trump Graveyard'",
+        "link": "https://www.foxnews.com/politics/trump-brags-pro-impeachment-republicans-thomas-massie-trump-graveyard",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Officials including the White House chief of staff Stephen Miller exulted in news that more people had left the United States than arrived because of the recent immigration crackdown.",
+        "description": "President Donald Trump bragged that the GOP lawmakers who supported impeachment and Rep. Thomas Massie \"are now in THE TRUMP GRAVEYARD.\"",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-21T01:10:52.000Z",
+        "publishedAt": "2026-12-21T15:38:27.000Z",
         "sentiment": {
-          "posP": 14.6,
+          "posP": 6.7,
           "negP": 0,
-          "neuP": 85.4,
+          "neuP": 93.3,
           "label": "positive",
-          "confidence": 0.76
+          "confidence": 0.32
         },
         "category": "usa"
       },
       {
-        "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
-        "link": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
+        "title": "Senate balks at some Trump nominees, confirming dozens of others",
+        "link": "https://www.foxnews.com/politics/senate-balks-some-trump-nominees-confirming-dozens-others",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The Senate blocked Donald Trump's picks for the FTC and Colombia ambassadorship after GOP defections, while confirming Brian Johnson to lead the CFPB.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-21T13:36:34.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 12.9,
+          "neuP": 87.1,
+          "label": "negative",
+          "confidence": 0.56
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump Administration Proposes Paying Married Stay-at-Home Parents",
+        "link": "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "In a document reviewed by The New York Times, the U.S. embassy asked the European Union to explain how it was cracking down on migration.",
+        "description": "The rules, a priority for Vice President JD Vance, would use a fund for low-income working parents. They would also cut off American children with immigrant parents from the benefits.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-21T05:01:15.000Z",
+        "publishedAt": "2026-12-21T16:07:49.000Z",
         "sentiment": {
-          "posP": 0,
-          "negP": 6.9,
-          "neuP": 93.1,
+          "posP": 6.9,
+          "negP": 5.6,
+          "neuP": 87.5,
+          "label": "neutral",
+          "confidence": 0.13
+        },
+        "category": "usa"
+      },
+      {
+        "title": "One Way to Get a Climate Grant Back: Call It Something Else",
+        "link": "https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Billions of dollars in green funding is still frozen. But for some companies, winning back a grant from the Trump administration is a matter of labeling.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-21T16:43:37.000Z",
+        "sentiment": {
+          "posP": 23.5,
+          "negP": 0,
+          "neuP": 76.5,
+          "label": "positive",
+          "confidence": 0.82
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump’s Immigration Push Is ‘Crushing’ U.S. Attorneys’ Offices",
+        "link": "https://www.nytimes.com/2026/12/21/us/trump-immigration-doj-justice-department.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "An overwhelming caseload. Legal gridlock. A shift from traditional crime-fighting. The cost of President Trump’s mass deportation campaign is now coming into focus.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-21T16:10:06.000Z",
+        "sentiment": {
+          "posP": 4.9,
+          "negP": 0,
+          "neuP": 95.1,
+          "label": "neutral",
+          "confidence": 0.13
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Five Takeaways From the Times Investigation Into David Ellison’s Megamerger",
+        "link": "https://www.nytimes.com/2026/12/21/magazine/ellisons-skydance-takeaways.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "With help from his billionaire father and the Trump administration, he has created a media empire unlike any other.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-21T10:02:15.000Z",
+        "sentiment": {
+          "posP": 15.3,
+          "negP": 0,
+          "neuP": 84.7,
+          "label": "positive",
+          "confidence": 0.57
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Young Conservatives at Turning Point Conference See a ‘Betrayal’ by Trump",
+        "link": "https://www.nytimes.com/2026/12/21/us/politics/young-conservatives-trump-anger-turning-point.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Many blamed the president for sweeping midterm losses and a shift in their demographic away from the G.O.P. Now, they are looking to chart a new course for the party.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2026-12-21T13:11:47.000Z",
+        "sentiment": {
+          "posP": 6.2,
+          "negP": 13.3,
+          "neuP": 80.5,
           "label": "negative",
-          "confidence": 0.32
+          "confidence": 0.48
         },
         "category": "usa"
       },
@@ -5254,7 +5354,7 @@
         "description": "At Turning Point USA’s annual festival, the former Trump White House aide John McEntee created a stir, and far-right activists heckling the vice president later chanted his name.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T21:08:29.000Z",
+        "publishedAt": "2026-12-21T16:38:55.000Z",
         "sentiment": {
           "posP": 19.4,
           "negP": 0,
@@ -5265,102 +5365,22 @@
         "category": "usa"
       },
       {
-        "title": "South Africa’s U.S. Ambassador Dismisses Trump’s White Genocide Claims as ‘Nonsense’",
-        "link": "https://www.nytimes.com/2026/12/20/us/politics/south-africa-us-ambassador-trump.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
+        "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+        "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+        "source": "CNBC",
+        "sourceDomain": "cnbc.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "In interviews with The New York Times, Ambassador Roelf Meyer drew on his past to push back against President Trump’s talk of white “genocide.”",
+        "description": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T19:00:26.000Z",
+        "publishedAt": "2026-12-21T16:34:10.000Z",
         "sentiment": {
-          "posP": 0,
+          "posP": 16.7,
           "negP": 0,
-          "neuP": 100,
-          "label": "neutral",
-          "confidence": 0
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Giants' Cam Skattebo earns praise from Ivanka Trump for late-game decision to seal win: 'Love this smart play'",
-        "link": "https://www.foxnews.com/outkick-sports/giants-cam-skattebo-earns-praise-ivanka-trump-late-game-decision-seal-win-love-smart-play",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Cam Skattebo's late slide instead of a touchdown in the Giants' 21-13 win over the Cleveland Browns drew praise from Ivanka Trump on X Sunday.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-21T01:29:30.000Z",
-        "sentiment": {
-          "posP": 38.3,
-          "negP": 0,
-          "neuP": 61.7,
-          "label": "positive",
-          "confidence": 0.97
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump admin. launching online tool for name changes after marriage",
-        "link": "https://www.cbsnews.com/news/name-change-marriage-online-tool/",
-        "source": "CBS News",
-        "sourceDomain": "cbsnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The federal government on Monday will launch an online starting point for name changes with the goal of ending in-person visits to the Social Security office.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-21T00:26:01.000Z",
-        "sentiment": {
-          "posP": 6.4,
-          "negP": 0,
-          "neuP": 93.6,
-          "label": "positive",
-          "confidence": 0.34
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Thomas Massie dismisses Trump’s attacks on the new Epstein files law",
-        "link": "https://www.nbcnews.com/politics/congress/thomas-massie-trump-epstein-files-veto-override-rcna615611",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Rep. Thomas Massie, R-Ky., dismissed President Donald Trump’s claims that the new Epstein Files Transparency Act is unconstitutional.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-20T16:33:38.000Z",
-        "sentiment": {
-          "posP": 0,
-          "negP": 9.4,
-          "neuP": 90.6,
-          "label": "negative",
-          "confidence": 0.44
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Tim Scott says he’s unsure Howard Lutnick gave ‘the whole truth’ at hearing on chip diversion to China",
-        "link": "https://www.nbcnews.com/politics/congress/tim-scott-howard-lutnick-nvidia-megaspeed-chip-smuggling-china-rcna615593",
-        "source": "NBC News",
-        "sourceDomain": "nbcnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Sen. Tim Scott, R-S.C., said he isn’t sure whether Commerce Secretary Howard Lutnick was entirely truthful in his testimony at a Senate Banking Committee hearing last week that focused on the Trump administration’s regulation of U.S.-made computing chips.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-20T15:13:56.000Z",
-        "sentiment": {
-          "posP": 13.4,
-          "negP": 3.3,
           "neuP": 83.3,
           "label": "positive",
-          "confidence": 0.73
+          "confidence": 0.53
         },
         "category": "usa"
       },
@@ -5445,66 +5465,46 @@
         "category": "usa"
       },
       {
-        "title": "Trump’s son and daughter-in-law pitched this gold dealer. The SEC says it misled retirees.",
-        "link": "https://www.washingtonpost.com/politics/2026/12/20/trump-promoted-gold-dealer-goldco-reaches-61-million-sec-deal/",
+        "title": "Trump posts cartoon graveyard of Republican critics",
+        "link": "https://www.washingtonpost.com/politics/2026/12/21/trump-posts-cartoon-graveyard-republican-critics/",
         "source": "Washington Post",
         "sourceDomain": "washingtonpost.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "In an agreement former SEC attorneys called unusual, Goldco and its executives would pay $6.1 million in penalties, with none of the money going to investors.",
+        "description": "One of the tombstones named a former senator who has terminal cancer.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-20T23:05:07.000Z",
+        "publishedAt": "2026-12-21T16:30:00.000Z",
         "sentiment": {
-          "posP": 7.5,
-          "negP": 3.3,
-          "neuP": 89.2,
-          "label": "positive",
-          "confidence": 0.42
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Democrats block nominee who declined to say it’s illegal to fire pregnant women",
-        "link": "https://www.washingtonpost.com/politics/2026/12/20/democrats-block-nominee-who-declined-say-its-illegal-fire-pregnant-women/",
-        "source": "Washington Post",
-        "sourceDomain": "washingtonpost.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "President Donald Trump sought to put Matthew Zandi on the Equal Employment Opportunity Commission.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-20T21:00:00.000Z",
-        "sentiment": {
-          "posP": 8.1,
-          "negP": 25.6,
-          "neuP": 66.3,
+          "posP": 0,
+          "negP": 37,
+          "neuP": 63,
           "label": "negative",
-          "confidence": 0.73
+          "confidence": 0.83
         },
         "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 8.17,
-      "neu": 84.74,
-      "neg": 7.09,
-      "count": 29
+      "pos": 7.79,
+      "neu": 84.47,
+      "neg": 7.74,
+      "count": 31
     },
     "sourceLeaderboard": [
       {
-        "source": "Washington Post",
-        "pos": 9.91,
-        "neu": 79.86,
-        "neg": 10.23,
-        "count": 7
+        "source": "NYT",
+        "pos": 11.15,
+        "neu": 84.99,
+        "neg": 3.86,
+        "count": 8
       },
       {
-        "source": "NYT",
-        "pos": 7.83,
-        "neu": 89.02,
-        "neg": 3.15,
-        "count": 6
+        "source": "Washington Post",
+        "pos": 8.34,
+        "neu": 79.98,
+        "neg": 11.69,
+        "count": 8
       },
       {
         "source": "WSJ",
@@ -5521,24 +5521,17 @@
         "count": 3
       },
       {
-        "source": "NBC News",
-        "pos": 8.8,
-        "neu": 84.3,
-        "neg": 6.9,
+        "source": "Fox News",
+        "pos": 5.23,
+        "neu": 90.47,
+        "neg": 4.3,
         "count": 3
       },
       {
-        "source": "Fox News",
-        "pos": 23.65,
-        "neu": 76.35,
-        "neg": 0,
-        "count": 2
-      },
-      {
-        "source": "CBS News",
-        "pos": 5.2,
-        "neu": 87.8,
-        "neg": 7,
+        "source": "NBC News",
+        "pos": 14.85,
+        "neu": 81.15,
+        "neg": 4,
         "count": 2
       },
       {
@@ -5552,24 +5545,31 @@
     "topicSentiment": [
       {
         "topic": "Campaign / Politics",
-        "pos": 9.79,
-        "neu": 84.63,
-        "neg": 5.57,
-        "count": 12
+        "pos": 7.8,
+        "neu": 85.32,
+        "neg": 6.88,
+        "count": 13
       },
       {
         "topic": "Policy",
-        "pos": 7.78,
-        "neu": 85.38,
-        "neg": 6.85,
+        "pos": 10.28,
+        "neu": 85.96,
+        "neg": 3.76,
         "count": 8
       },
       {
         "topic": "Foreign Policy",
-        "pos": 4.63,
-        "neu": 85.35,
-        "neg": 10.03,
-        "count": 4
+        "pos": 3.7,
+        "neu": 80.88,
+        "neg": 15.42,
+        "count": 5
+      },
+      {
+        "topic": "Legal",
+        "pos": 6.83,
+        "neu": 82.8,
+        "neg": 10.37,
+        "count": 3
       },
       {
         "topic": "Economy",
@@ -5577,20 +5577,6 @@
         "neu": 84.5,
         "neg": 6,
         "count": 2
-      },
-      {
-        "topic": "Public Statements",
-        "pos": 5.75,
-        "neu": 91.1,
-        "neg": 3.15,
-        "count": 2
-      },
-      {
-        "topic": "Legal",
-        "pos": 8.1,
-        "neu": 66.3,
-        "neg": 25.6,
-        "count": 1
       }
     ]
   },
@@ -5617,28 +5603,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-21T03:22:13.045Z",
+        "label": "2026-12-21T12:58:35.921Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-21T04:22:13.045Z",
+        "label": "2026-12-21T13:58:35.921Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-21T05:22:13.045Z",
+        "label": "2026-12-21T14:58:35.921Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-21T06:22:13.045Z",
+        "label": "2026-12-21T15:58:35.921Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5647,28 +5633,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-21T03:22:13.045Z",
+        "label": "2026-12-21T12:58:35.921Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-21T04:22:13.045Z",
+        "label": "2026-12-21T13:58:35.921Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-21T05:22:13.045Z",
+        "label": "2026-12-21T14:58:35.921Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-21T06:22:13.045Z",
+        "label": "2026-12-21T15:58:35.921Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5748,7 +5734,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-21T07:22:13.046Z",
+    "generatedAt": "2026-12-21T16:58:35.921Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5869,8 +5855,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 183,
-      "potusArticles": 29,
+      "usaArticles": 189,
+      "potusArticles": 31,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
