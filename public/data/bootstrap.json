@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T16:58:35.918Z",
+  "generatedAt": "2027-01-02T09:38:17.430Z",
   "counts": {
     "articles": 120,
     "topics": 12,
     "stories": 8,
-    "usaArticles": 189,
-    "potusArticles": 31
+    "usaArticles": 180,
+    "potusArticles": 53
   },
   "version": 1,
   "topStories": [
@@ -3612,28 +3612,28 @@
     "plots": {
       "indiaSentimentTimeline": [
         {
-          "label": "2026-12-21T12:58:35.918Z",
+          "label": "2027-01-02T05:38:17.431Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-21T13:58:35.918Z",
+          "label": "2027-01-02T06:38:17.431Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-21T14:58:35.918Z",
+          "label": "2027-01-02T07:38:17.431Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-21T15:58:35.918Z",
+          "label": "2027-01-02T08:38:17.431Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -3642,28 +3642,28 @@
       ],
       "worldSentimentTimeline": [
         {
-          "label": "2026-12-21T12:58:35.918Z",
+          "label": "2027-01-02T05:38:17.431Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-21T13:58:35.918Z",
+          "label": "2027-01-02T06:38:17.431Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-21T14:58:35.918Z",
+          "label": "2027-01-02T07:38:17.431Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
           "count": 0
         },
         {
-          "label": "2026-12-21T15:58:35.918Z",
+          "label": "2027-01-02T08:38:17.431Z",
           "pos": 0,
           "neu": 0,
           "neg": 0,
@@ -4555,39 +4555,32 @@
       }
     ],
     "sentiment": {
-      "pos": 8.13,
-      "neu": 82.19,
-      "neg": 9.68,
-      "count": 189
+      "pos": 6.77,
+      "neu": 82.47,
+      "neg": 10.77,
+      "count": 180
     },
     "leaderboard": [
       {
         "source": "NBC News",
-        "pos": 10.83,
-        "neu": 80.96,
-        "neg": 8.2,
-        "count": 41
+        "pos": 5.87,
+        "neu": 82.91,
+        "neg": 11.22,
+        "count": 42
       },
       {
         "source": "Fox News",
-        "pos": 9.85,
-        "neu": 78.78,
-        "neg": 11.37,
+        "pos": 7.18,
+        "neu": 78.9,
+        "neg": 13.92,
         "count": 26
       },
       {
         "source": "CBS News",
-        "pos": 6.38,
-        "neu": 83.55,
-        "neg": 10.07,
+        "pos": 3.71,
+        "neu": 84.53,
+        "neg": 11.75,
         "count": 26
-      },
-      {
-        "source": "NYT",
-        "pos": 7.58,
-        "neu": 84.56,
-        "neg": 7.86,
-        "count": 24
       },
       {
         "source": "WSJ",
@@ -4598,17 +4591,24 @@
       },
       {
         "source": "ABC News",
-        "pos": 6.83,
-        "neu": 83.84,
-        "neg": 9.32,
+        "pos": 14.78,
+        "neu": 79.21,
+        "neg": 6.01,
         "count": 20
       },
       {
+        "source": "NYT",
+        "pos": 3.69,
+        "neu": 84.84,
+        "neg": 11.48,
+        "count": 17
+      },
+      {
         "source": "Washington Post",
-        "pos": 6.84,
-        "neu": 84.86,
-        "neg": 8.29,
-        "count": 20
+        "pos": 6.73,
+        "neu": 87.99,
+        "neg": 5.28,
+        "count": 17
       },
       {
         "source": "NPR",
@@ -4641,72 +4641,67 @@
         },
         {
           "name": "Utilities",
-          "bias": -11.43,
+          "bias": -13.6,
           "count": 3
-        },
-        {
-          "name": "Healthcare",
-          "bias": -9.88,
-          "count": 9
-        },
-        {
-          "name": "Real Estate",
-          "bias": 5.9,
-          "count": 1
-        },
-        {
-          "name": "Manufacturing",
-          "bias": 2.6,
-          "count": 3
-        },
-        {
-          "name": "Technology",
-          "bias": -1.76,
-          "count": 143
-        },
-        {
-          "name": "Energy",
-          "bias": 1.59,
-          "count": 13
         },
         {
           "name": "Materials",
-          "bias": -0.7,
+          "bias": -6.8,
           "count": 1
         },
         {
+          "name": "Energy",
+          "bias": -5.83,
+          "count": 11
+        },
+        {
+          "name": "Healthcare",
+          "bias": -4.76,
+          "count": 9
+        },
+        {
+          "name": "Technology",
+          "bias": -3.02,
+          "count": 142
+        },
+        {
           "name": "Finance",
-          "bias": -0.07,
-          "count": 19
+          "bias": -2.63,
+          "count": 16
+        },
+        {
+          "name": "Real Estate",
+          "bias": 2.55,
+          "count": 4
+        },
+        {
+          "name": "Manufacturing",
+          "bias": 1,
+          "count": 7
         }
       ],
       "pos": [
         {
           "name": "Real Estate",
-          "bias": 5.9,
-          "count": 1
-        },
-        {
-          "name": "Manufacturing",
-          "bias": 2.6,
-          "count": 3
+          "bias": 2.55,
+          "count": 4
         }
       ],
       "neu": [
         {
-          "name": "Technology",
-          "bias": -1.76,
-          "count": 143
-        },
-        {
           "name": "Energy",
-          "bias": 1.59,
-          "count": 13
+          "bias": -5.83,
+          "count": 11
         },
         {
-          "name": "Materials",
-          "bias": -0.7,
-          "count": 1
+          "name": "Healthcare",
+          "bias": -4.76,
+          "count": 9
+        },
+        {
+          "name": "Technology",
+          "bias": -3.02,
+          "count": 142
         }
       ],
       "neg": [
@@ -4717,45 +4712,45 @@
         },
         {
           "name": "Utilities",
-          "bias": -11.43,
+          "bias": -13.6,
           "count": 3
         },
         {
-          "name": "Healthcare",
-          "bias": -9.88,
-          "count": 9
+          "name": "Materials",
+          "bias": -6.8,
+          "count": 1
         }
       ]
     },
     "plots": {
       "sentimentTimeline": [
         {
-          "label": "2026-12-21T12:58:35.919Z",
-          "pos": 12,
-          "neu": 79,
-          "neg": 10,
-          "count": 13
-        },
-        {
-          "label": "2026-12-21T13:58:35.919Z",
-          "pos": 8,
-          "neu": 82,
-          "neg": 10,
-          "count": 8
-        },
-        {
-          "label": "2026-12-21T14:58:35.919Z",
-          "pos": 5,
-          "neu": 86,
-          "neg": 9,
-          "count": 25
-        },
-        {
-          "label": "2026-12-21T15:58:35.919Z",
+          "label": "2027-01-02T05:38:17.432Z",
           "pos": 10,
-          "neu": 81,
-          "neg": 9,
-          "count": 33
+          "neu": 90,
+          "neg": 0,
+          "count": 1
+        },
+        {
+          "label": "2027-01-02T06:38:17.432Z",
+          "pos": 0,
+          "neu": 94,
+          "neg": 6,
+          "count": 1
+        },
+        {
+          "label": "2027-01-02T07:38:17.432Z",
+          "pos": 0,
+          "neu": 0,
+          "neg": 0,
+          "count": 0
+        },
+        {
+          "label": "2027-01-02T08:38:17.432Z",
+          "pos": 9,
+          "neu": 76,
+          "neg": 14,
+          "count": 4
         }
       ]
     }
@@ -4963,42 +4958,42 @@
         "category": "world"
       },
       {
-        "title": "Trump brags that pro-impeachment Republicans and Thomas Massie are in 'Trump Graveyard'",
-        "link": "https://www.foxnews.com/politics/trump-brags-pro-impeachment-republicans-thomas-massie-trump-graveyard",
+        "title": "'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
+        "link": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Donald Trump bragged that the GOP lawmakers who supported impeachment and Rep. Thomas Massie \"are now in THE TRUMP GRAVEYARD.\"",
+        "description": "Donald Trump says the Iran campaign is \"not finished by a long shot\" as the U.S. drops the MOAB, the \"mother of all bombs,\" in a dramatic escalation.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-21T15:38:27.000Z",
+        "publishedAt": "2027-01-02T03:29:27.000Z",
         "sentiment": {
-          "posP": 6.7,
-          "negP": 0,
-          "neuP": 93.3,
-          "label": "positive",
-          "confidence": 0.32
+          "posP": 0,
+          "negP": 8.7,
+          "neuP": 91.3,
+          "label": "negative",
+          "confidence": 0.4
         },
         "category": "usa"
       },
       {
-        "title": "Senate balks at some Trump nominees, confirming dozens of others",
-        "link": "https://www.foxnews.com/politics/senate-balks-some-trump-nominees-confirming-dozens-others",
+        "title": "ASRA NOMANI: Pro-Cuba protest groups pivot to Iran nine minutes after word of new air strikes",
+        "link": "https://www.foxnews.com/world/asra-nomani-pro-cuba-protest-groups-pivot-iran-nine-minutes-after-word-new-air-strikes",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The Senate blocked Donald Trump's picks for the FTC and Colombia ambassadorship after GOP defections, while confirming Brian Johnson to lead the CFPB.",
+        "description": "Communist groups pivoted from \"HANDS OFF CUBA!\" to \"HANDS OFF IRAN!\" just nine minutes after Donald Trump announced new U.S. strikes on Iran.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-21T13:36:34.000Z",
+        "publishedAt": "2027-01-02T02:54:48.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 12.9,
-          "neuP": 87.1,
+          "negP": 17.4,
+          "neuP": 82.6,
           "label": "negative",
-          "confidence": 0.56
+          "confidence": 0.76
         },
         "category": "usa"
       }
@@ -5205,256 +5200,156 @@
         "category": "world"
       },
       {
-        "title": "Trump brags that pro-impeachment Republicans and Thomas Massie are in 'Trump Graveyard'",
-        "link": "https://www.foxnews.com/politics/trump-brags-pro-impeachment-republicans-thomas-massie-trump-graveyard",
+        "title": "'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
+        "link": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over",
         "source": "Fox News",
         "sourceDomain": "foxnews.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "President Donald Trump bragged that the GOP lawmakers who supported impeachment and Rep. Thomas Massie \"are now in THE TRUMP GRAVEYARD.\"",
+        "description": "Donald Trump says the Iran campaign is \"not finished by a long shot\" as the U.S. drops the MOAB, the \"mother of all bombs,\" in a dramatic escalation.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-21T15:38:27.000Z",
-        "sentiment": {
-          "posP": 6.7,
-          "negP": 0,
-          "neuP": 93.3,
-          "label": "positive",
-          "confidence": 0.32
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Senate balks at some Trump nominees, confirming dozens of others",
-        "link": "https://www.foxnews.com/politics/senate-balks-some-trump-nominees-confirming-dozens-others",
-        "source": "Fox News",
-        "sourceDomain": "foxnews.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The Senate blocked Donald Trump's picks for the FTC and Colombia ambassadorship after GOP defections, while confirming Brian Johnson to lead the CFPB.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-21T13:36:34.000Z",
+        "publishedAt": "2027-01-02T03:29:27.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 12.9,
-          "neuP": 87.1,
+          "negP": 8.7,
+          "neuP": 91.3,
           "label": "negative",
-          "confidence": 0.56
+          "confidence": 0.4
         },
         "category": "usa"
       },
       {
-        "title": "Trump Administration Proposes Paying Married Stay-at-Home Parents",
-        "link": "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html",
+        "title": "ASRA NOMANI: Pro-Cuba protest groups pivot to Iran nine minutes after word of new air strikes",
+        "link": "https://www.foxnews.com/world/asra-nomani-pro-cuba-protest-groups-pivot-iran-nine-minutes-after-word-new-air-strikes",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Communist groups pivoted from \"HANDS OFF CUBA!\" to \"HANDS OFF IRAN!\" just nine minutes after Donald Trump announced new U.S. strikes on Iran.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2027-01-02T02:54:48.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 17.4,
+          "neuP": 82.6,
+          "label": "negative",
+          "confidence": 0.76
+        },
+        "category": "usa"
+      },
+      {
+        "title": "‘Worrisome’ intelligence on Iran’s alleged fentanyl weapons plans preceded Trump’s new strikes",
+        "link": "https://www.foxnews.com/politics/very-serious-worrisome-intelligence-weeks-deliberations-preceded-trumps-new-iran-strikes",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Intelligence on Iran's chemical weapons push and IRGC orders to weaponize agents drove Donald Trump's renewed strikes, officials say, with no end date set.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2027-01-02T01:26:32.000Z",
+        "sentiment": {
+          "posP": 12.9,
+          "negP": 27,
+          "neuP": 60.1,
+          "label": "negative",
+          "confidence": 0.7
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Democrats furious, promise swift response after Trump renews Iran strikes",
+        "link": "https://www.foxnews.com/politics/democrats-furious-promise-swift-response-trump-renews-iran-strikes",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Donald Trump's new strikes on Iran sparked fury from Democrats, with Hakeem Jeffries vowing binding legislation to end the war early next week.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2027-01-02T00:23:08.000Z",
+        "sentiment": {
+          "posP": 8.8,
+          "negP": 35.1,
+          "neuP": 56.1,
+          "label": "negative",
+          "confidence": 0.92
+        },
+        "category": "usa"
+      },
+      {
+        "title": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran",
+        "link": "https://www.foxnews.com/world/us-launches-new-strikes-against-iran-after-trump-eisenkot-talks-escalating-pressure-tehran",
+        "source": "Fox News",
+        "sourceDomain": "foxnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Donald Trump ordered new strikes on Iran days after hosting Israeli Prime Minister Gadi Eisenkot, who warned chemical weapons use would exact a price.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2027-01-01T22:59:50.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 28.2,
+          "neuP": 71.8,
+          "label": "negative",
+          "confidence": 0.88
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Facing a New Political Order, Trump Shows That He Can Still Set the Agenda",
+        "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "The rules, a priority for Vice President JD Vance, would use a fund for low-income working parents. They would also cut off American children with immigrant parents from the benefits.",
+        "description": "Missiles began falling on Iran roughly 36 hours before a new Democratic Congress takes over on Capitol Hill, setting the stage for a clash over who is really in charge in Washington for the next two years.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-21T16:07:49.000Z",
+        "publishedAt": "2027-01-02T02:39:09.000Z",
         "sentiment": {
-          "posP": 6.9,
-          "negP": 5.6,
-          "neuP": 87.5,
+          "posP": 0,
+          "negP": 3.3,
+          "neuP": 96.7,
           "label": "neutral",
-          "confidence": 0.13
+          "confidence": 0.15
         },
         "category": "usa"
       },
       {
-        "title": "One Way to Get a Climate Grant Back: Call It Something Else",
-        "link": "https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html",
+        "title": "Massive Strikes in Iran and Trump’s Unclear End Game",
+        "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "Billions of dollars in green funding is still frozen. But for some companies, winning back a grant from the Trump administration is a matter of labeling.",
+        "description": "President Trump took the nation back to war against Iran without explaining how this round will achieve what previous bombing did not.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-21T16:43:37.000Z",
+        "publishedAt": "2027-01-02T05:03:33.000Z",
         "sentiment": {
-          "posP": 23.5,
-          "negP": 0,
-          "neuP": 76.5,
-          "label": "positive",
-          "confidence": 0.82
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump’s Immigration Push Is ‘Crushing’ U.S. Attorneys’ Offices",
-        "link": "https://www.nytimes.com/2026/12/21/us/trump-immigration-doj-justice-department.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "An overwhelming caseload. Legal gridlock. A shift from traditional crime-fighting. The cost of President Trump’s mass deportation campaign is now coming into focus.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-21T16:10:06.000Z",
-        "sentiment": {
-          "posP": 4.9,
-          "negP": 0,
-          "neuP": 95.1,
-          "label": "neutral",
-          "confidence": 0.13
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Five Takeaways From the Times Investigation Into David Ellison’s Megamerger",
-        "link": "https://www.nytimes.com/2026/12/21/magazine/ellisons-skydance-takeaways.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "With help from his billionaire father and the Trump administration, he has created a media empire unlike any other.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-21T10:02:15.000Z",
-        "sentiment": {
-          "posP": 15.3,
-          "negP": 0,
-          "neuP": 84.7,
-          "label": "positive",
-          "confidence": 0.57
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Young Conservatives at Turning Point Conference See a ‘Betrayal’ by Trump",
-        "link": "https://www.nytimes.com/2026/12/21/us/politics/young-conservatives-trump-anger-turning-point.html",
-        "source": "NYT",
-        "sourceDomain": "nytimes.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Many blamed the president for sweeping midterm losses and a shift in their demographic away from the G.O.P. Now, they are looking to chart a new course for the party.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-21T13:11:47.000Z",
-        "sentiment": {
-          "posP": 6.2,
-          "negP": 13.3,
-          "neuP": 80.5,
+          "posP": 0,
+          "negP": 23.1,
+          "neuP": 76.9,
           "label": "negative",
-          "confidence": 0.48
+          "confidence": 0.81
         },
         "category": "usa"
       },
       {
-        "title": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming",
-        "link": "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html",
+        "title": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
+        "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
         "source": "NYT",
         "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "At Turning Point USA’s annual festival, the former Trump White House aide John McEntee created a stir, and far-right activists heckling the vice president later chanted his name.",
+        "description": "“The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in,” Senator Chuck Schumer said in a statement.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-21T16:38:55.000Z",
-        "sentiment": {
-          "posP": 19.4,
-          "negP": 0,
-          "neuP": 80.6,
-          "label": "positive",
-          "confidence": 0.77
-        },
-        "category": "usa"
-      },
-      {
-        "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-        "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-        "source": "CNBC",
-        "sourceDomain": "cnbc.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2026-12-21T16:34:10.000Z",
-        "sentiment": {
-          "posP": 16.7,
-          "negP": 0,
-          "neuP": 83.3,
-          "label": "positive",
-          "confidence": 0.53
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump Says Colombia Will Accept Deportees, Ending Tariff Standoff",
-        "link": "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The president has made immigration an early priority to start second term, with ICE making more than 900 arrests Sunday.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2025-01-27T03:59:00.000Z",
-        "sentiment": {
-          "posP": 7.9,
-          "negP": 9.7,
-          "neuP": 82.4,
-          "label": "neutral",
-          "confidence": 0.14
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Trump Says He Wants to 'Clean Out' Gaza, Send Refugees to Egypt and Jordan",
-        "link": "https://www.wsj.com/articles/trump-says-he-wants-to-clean-out-gaza-send-refugees-to-egypt-and-jordan-d90beccc",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The president, calling the heavily bombed enclave “a demolition site,” proposed relocating Palestinians temporarily or long-term, a move rejected by Arab countries since the war began.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2025-01-26T23:30:00.000Z",
-        "sentiment": {
-          "posP": 5.9,
-          "negP": 15.7,
-          "neuP": 78.4,
-          "label": "negative",
-          "confidence": 0.67
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Beijing Signals Readiness to Talk to Trump's Team, Even Old Foes",
-        "link": "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The Chinese foreign minister spoke by phone with Marco Rubio, the new secretary of state who has been a critic of Beijing.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2025-01-25T00:58:00.000Z",
-        "sentiment": {
-          "posP": 5.5,
-          "negP": 14.1,
-          "neuP": 80.4,
-          "label": "negative",
-          "confidence": 0.48
-        },
-        "category": "usa"
-      },
-      {
-        "title": "Canada Is Becoming a Fentanyl Exporter, and a Target for Trump",
-        "link": "https://www.wsj.com/articles/canada-fentanyl-increase-organized-crime-00886863",
-        "source": "WSJ",
-        "sourceDomain": "wsj.com",
-        "sourceCredibility": "High",
-        "industry": "",
-        "description": "The drug is increasingly manufactured in and trafficked from the U.S.’s northern neighbor, though the numbers remain small compared with Mexico.",
-        "image": "",
-        "imageUrl": "",
-        "publishedAt": "2025-01-24T22:56:00.000Z",
+        "publishedAt": "2027-01-02T03:37:19.000Z",
         "sentiment": {
           "posP": 0,
           "negP": 0,
@@ -5465,46 +5360,167 @@
         "category": "usa"
       },
       {
-        "title": "Trump posts cartoon graveyard of Republican critics",
-        "link": "https://www.washingtonpost.com/politics/2026/12/21/trump-posts-cartoon-graveyard-republican-critics/",
-        "source": "Washington Post",
-        "sourceDomain": "washingtonpost.com",
+        "title": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
+        "link": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
         "sourceCredibility": "High",
         "industry": "",
-        "description": "One of the tombstones named a former senator who has terminal cancer.",
+        "description": "By law, the Kennedy Center’s board of trustees maintains and protects the institution. Instead the performing arts center and its board are in shambles.",
         "image": "",
         "imageUrl": "",
-        "publishedAt": "2026-12-21T16:30:00.000Z",
+        "publishedAt": "2027-01-01T18:18:52.000Z",
+        "sentiment": {
+          "posP": 12.7,
+          "negP": 9.6,
+          "neuP": 77.7,
+          "label": "negative",
+          "confidence": 0.2
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+        "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2027-01-01T21:28:27.000Z",
+        "sentiment": {
+          "posP": 6.3,
+          "negP": 9.2,
+          "neuP": 84.5,
+          "label": "negative",
+          "confidence": 0.3
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Trump’s War With Iran Has Weakened America",
+        "link": "https://www.nytimes.com/2026/04/12/opinion/trump-iran-war-incompetence-america.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The president should at long last recognize the ineptitude of his impulsive, go-it-alone approach.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2027-01-01T23:57:55.000Z",
         "sentiment": {
           "posP": 0,
-          "negP": 37,
-          "neuP": 63,
+          "negP": 24.6,
+          "neuP": 75.4,
           "label": "negative",
-          "confidence": 0.83
+          "confidence": 0.74
+        },
+        "category": "usa"
+      },
+      {
+        "title": "Chinese E.V.s Are Sleek, Cheap and Fuel-Efficient. Why Did Trump Just Ban Them?",
+        "link": "https://www.nytimes.com/2027/01/01/opinion/china-evs-cars-us-trump-auto.html",
+        "source": "NYT",
+        "sourceDomain": "nytimes.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "Banning Chinese E.V.s will put Detroit further behind the curve.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2027-01-01T20:49:56.000Z",
+        "sentiment": {
+          "posP": 0,
+          "negP": 14.1,
+          "neuP": 85.9,
+          "label": "negative",
+          "confidence": 0.56
+        },
+        "category": "usa"
+      },
+      {
+        "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+        "link": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2027-01-02T09:16:23.000Z",
+        "sentiment": {
+          "posP": 10.3,
+          "negP": 7.1,
+          "neuP": 82.6,
+          "label": "positive",
+          "confidence": 0.27
+        },
+        "category": "usa"
+      },
+      {
+        "title": "U.S. releases report on Iran's \"efforts to target US officials\"",
+        "link": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/",
+        "source": "CBS News",
+        "sourceDomain": "cbsnews.com",
+        "sourceCredibility": "High",
+        "industry": "",
+        "description": "The Trump administration released an intelligence analysis that alleged Iran is \"expanding its efforts to target US officials, military sites, and US and allied interests globally.\" It doesn't allege any specific future plot against the U.S.",
+        "image": "",
+        "imageUrl": "",
+        "publishedAt": "2027-01-02T05:52:24.000Z",
+        "sentiment": {
+          "posP": 10.4,
+          "negP": 0,
+          "neuP": 89.6,
+          "label": "positive",
+          "confidence": 0.62
         },
         "category": "usa"
       }
     ],
     "sentiment": {
-      "pos": 7.79,
-      "neu": 84.47,
-      "neg": 7.74,
-      "count": 31
+      "pos": 5.9,
+      "neu": 84.1,
+      "neg": 9.99,
+      "count": 53
     },
     "sourceLeaderboard": [
       {
-        "source": "NYT",
-        "pos": 11.15,
-        "neu": 84.99,
-        "neg": 3.86,
-        "count": 8
+        "source": "Washington Post",
+        "pos": 6.3,
+        "neu": 87.62,
+        "neg": 6.08,
+        "count": 11
       },
       {
-        "source": "Washington Post",
-        "pos": 8.34,
-        "neu": 79.98,
-        "neg": 11.69,
-        "count": 8
+        "source": "NBC News",
+        "pos": 7.05,
+        "neu": 82.58,
+        "neg": 10.37,
+        "count": 10
+      },
+      {
+        "source": "NYT",
+        "pos": 3.56,
+        "neu": 85.79,
+        "neg": 10.66,
+        "count": 9
+      },
+      {
+        "source": "Fox News",
+        "pos": 5.12,
+        "neu": 75.48,
+        "neg": 19.4,
+        "count": 6
+      },
+      {
+        "source": "CBS News",
+        "pos": 8.42,
+        "neu": 84.16,
+        "neg": 7.42,
+        "count": 5
       },
       {
         "source": "WSJ",
@@ -5521,18 +5537,11 @@
         "count": 3
       },
       {
-        "source": "Fox News",
-        "pos": 5.23,
-        "neu": 90.47,
-        "neg": 4.3,
+        "source": "ABC News",
+        "pos": 10.67,
+        "neu": 79.63,
+        "neg": 9.7,
         "count": 3
-      },
-      {
-        "source": "NBC News",
-        "pos": 14.85,
-        "neu": 81.15,
-        "neg": 4,
-        "count": 2
       },
       {
         "source": "Bloomberg",
@@ -5545,38 +5554,45 @@
     "topicSentiment": [
       {
         "topic": "Campaign / Politics",
-        "pos": 7.8,
-        "neu": 85.32,
-        "neg": 6.88,
-        "count": 13
+        "pos": 5.71,
+        "neu": 82.24,
+        "neg": 12.05,
+        "count": 33
       },
       {
         "topic": "Policy",
-        "pos": 10.28,
-        "neu": 85.96,
-        "neg": 3.76,
-        "count": 8
+        "pos": 5.36,
+        "neu": 90.73,
+        "neg": 3.91,
+        "count": 7
       },
       {
         "topic": "Foreign Policy",
-        "pos": 3.7,
-        "neu": 80.88,
-        "neg": 15.42,
-        "count": 5
-      },
-      {
-        "topic": "Legal",
-        "pos": 6.83,
-        "neu": 82.8,
-        "neg": 10.37,
-        "count": 3
+        "pos": 4.4,
+        "neu": 88.92,
+        "neg": 6.68,
+        "count": 6
       },
       {
         "topic": "Economy",
-        "pos": 9.5,
+        "pos": 8.43,
         "neu": 84.5,
-        "neg": 6,
-        "count": 2
+        "neg": 7.07,
+        "count": 3
+      },
+      {
+        "topic": "Public Statements",
+        "pos": 8.2,
+        "neu": 79.87,
+        "neg": 11.93,
+        "count": 3
+      },
+      {
+        "topic": "Legal",
+        "pos": 10.8,
+        "neu": 81.9,
+        "neg": 7.3,
+        "count": 1
       }
     ]
   },
@@ -5603,28 +5619,28 @@
   "plots": {
     "indiaSentimentTimeline": [
       {
-        "label": "2026-12-21T12:58:35.921Z",
+        "label": "2027-01-02T05:38:17.434Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-21T13:58:35.921Z",
+        "label": "2027-01-02T06:38:17.434Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-21T14:58:35.921Z",
+        "label": "2027-01-02T07:38:17.434Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-21T15:58:35.921Z",
+        "label": "2027-01-02T08:38:17.434Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5633,28 +5649,28 @@
     ],
     "worldSentimentTimeline": [
       {
-        "label": "2026-12-21T12:58:35.921Z",
+        "label": "2027-01-02T05:38:17.434Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-21T13:58:35.921Z",
+        "label": "2027-01-02T06:38:17.434Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-21T14:58:35.921Z",
+        "label": "2027-01-02T07:38:17.434Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
         "count": 0
       },
       {
-        "label": "2026-12-21T15:58:35.921Z",
+        "label": "2027-01-02T08:38:17.434Z",
         "pos": 0,
         "neu": 0,
         "neg": 0,
@@ -5734,7 +5750,7 @@
   "meta": {
     "source": "bootstrap-cache",
     "schemaVersion": 1,
-    "generatedAt": "2026-12-21T16:58:35.921Z",
+    "generatedAt": "2027-01-02T09:38:17.435Z",
     "sourceCount": 55,
     "enabledSourceCount": 54,
     "healthySourceCount": 0,
@@ -5855,8 +5871,8 @@
     "counts": {
       "articles": 120,
       "latestNews": 36,
-      "usaArticles": 189,
-      "potusArticles": 31,
+      "usaArticles": 180,
+      "potusArticles": 53,
       "sourceRows": 12,
       "industryRows": 6,
       "trendingPoints": 12
